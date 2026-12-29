@@ -403,6 +403,26 @@
       1997
     ],
     [
+      "Gonjiam: Haunted Asylum",
+      2018
+    ],
+    [
+      "The Taking of Deborah Logan",
+      2014
+    ],
+    [
+      "IT Chapter Two",
+      2019
+    ],
+    [
+      "Paranormal Activity 2",
+      2010
+    ],
+    [
+      "Paranormal Activity 3",
+      2011
+    ],
+    [
       "Ginger Snaps",
       2000
     ],
@@ -609,6 +629,26 @@
     [
       "Cat People",
       1942
+    ],
+    [
+      "Paranormal Activity 4",
+      2012
+    ],
+    [
+      "Paranormal Activity: The Marked Ones",
+      2014
+    ],
+    [
+      "Paranormal Activity: The Ghost Dimension",
+      2015
+    ],
+    [
+      "Paranormal Activity: Next of Kin",
+      2021
+    ],
+    [
+      "Ghost Adventures",
+      2004
     ]
   ],
   "excluded_examples": [
@@ -622,7 +662,7 @@
     "Resident Evil: Extinction",
     "Gremlins 2"
   ],
-  "middle_end": 100,
+  "middle_end": 105,
   "imdb_overrides": {
     "The Evil Dead|1981": "tt0083907",
     "Aliens|1986": "tt0090605",
@@ -631,6 +671,16 @@
     "Paranormal Activity|2007": "tt1179904",
     "Tucker & Dale vs. Evil|2010": "tt1465522",
     "You're Next|2011": "tt1853739",
-    "Terrifier|2016": "tt4281724"
+    "Terrifier|2016": "tt4281724",
+    "Gonjiam: Haunted Asylum|2018": "tt8119752",
+    "The Taking of Deborah Logan|2014": "tt3387648",
+    "IT Chapter Two|2019": "tt7349950",
+    "Paranormal Activity 2|2010": "tt1536044",
+    "Paranormal Activity 3|2011": "tt1778304",
+    "Paranormal Activity 4|2012": "tt2109184",
+    "Paranormal Activity: The Marked Ones|2014": "tt2473682",
+    "Paranormal Activity: The Ghost Dimension|2015": "tt2473510",
+    "Paranormal Activity: Next of Kin|2021": "tt10515988",
+    "Ghost Adventures|2004": "tt2637720"
   }
 }

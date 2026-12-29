@@ -133,7 +133,7 @@ GORE_CORE=set("martyrs|inside|frontier s|frontiers|high tension|haute tension|a 
 ROW_DENY={
 "gore":"dawn of the dead|night of the living dead|day of the dead|land of the dead|return of the living dead|the return of the living dead|zombieland|resident evil|the faculty|split|black swan|eraserhead|ready or not|the descent|silent hill|talk to me|backrooms|clayface|ravenous|smile|possession",
 "found-footage":"talk to me|backrooms|exit 8|pulse|vacancy|the endless|good boy|the cleansing hour",
-"slasher":"suspiria|the black phone|black phone 2|the burbs|final destination|final destination 2|final destination 3|final destination 5|final destination bloodlines|the final destination|m3gan",
+"slasher":"severance|suspiria|the black phone|black phone 2|the burbs|final destination|final destination 2|final destination 3|final destination 5|final destination bloodlines|the final destination|m3gan",
 "zombies":"the evil dead|evil dead|evil dead ii|evil dead rise|evil dead burn|the wailing|suspiria|slither|shivers|the stuff|ravenous|the bay",
 "psychological":"a quiet place|a quiet place part ii|a quiet place day one|nope",
 "sci-fi-horror":"blade|blade ii|the rocky horror picture show|eraserhead",

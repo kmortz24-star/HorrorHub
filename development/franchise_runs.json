@@ -611,7 +611,7 @@
       ]
     },
     {
-      "name": "[REC]",
+      "name": "[REC] and Quarantine adaptations",
       "allow_two": false,
       "titles": [
         {
@@ -632,6 +632,16 @@
           "title": "[REC]⁴ Apocalypse",
           "year": 2014,
           "imdb": "tt1649443"
+        },
+        {
+          "title": "Quarantine",
+          "year": 2008,
+          "imdb": "tt1082868"
+        },
+        {
+          "title": "Quarantine 2: Terminal",
+          "year": 2011,
+          "imdb": "tt1699231"
         }
       ]
     },
