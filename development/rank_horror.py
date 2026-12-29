@@ -19,7 +19,9 @@ TERMS={
 "zombies":"zombie|zombies|zombie apocalypse|living dead|rage virus|zombie infection",
 "psychological":"psychological horror|psychological thriller|paranoia|hallucination|psychosis|unreliable narrator|mental breakdown|psychological terror|gaslighting|descent into madness",
 "family-halloween":"halloween|witch|ghost|monster|haunted house|vampire|werewolf|spooky|trick or treat|frankenstein"}
-CAMP="b movie|camp|campy|camp classic|cult film|cult classic|low budget|exploitation|grindhouse|cheesy|schlock|splatter|monster movie|creature feature|killer animal|giant monster|killer clown|shark|mutant creature"
+CAMP="b movie|campy|camp classic|cult film|cult classic|low budget|exploitation|grindhouse|cheesy|schlock|splatter|monster movie|creature feature|killer animal|giant monster|killer clown|shark|mutant creature"
+B_STYLE="b movie|campy|camp classic|cheesy|schlock|grindhouse|low budget|direct to video|mockbuster|independent film|exploitation"
+B_CREATURE="creature feature|killer animal|giant monster|mutant creature|monster movie|shark|giant insect"
 def norm(s):return normalize(s).strip()
 def yr(x):
     try:return int(x.get("date","")[:4])
@@ -90,6 +92,24 @@ def feature_eligible(x):
     return True
 # Explicit user favorites affect B Horror ranking, not the weekly presentation order.
 B_USER_FAVORITES={("thankskilling",2009)}
+# B Horror is an editorial style category, not a low-rating category.
+B_EXAMPLES={("house of 1000 corpses",2003),("wrong turn 4 bloody beginnings",2011)}
+B_MAINSTREAM_PREFIXES=("saw","halloween","the texas chainsaw massacre","the texas chain saw massacre","texas chainsaw","leatherface","friday the 13th","hostel","a nightmare on elm street","the conjuring","insidious","paranormal activity","scream","final destination","the purge","resident evil","child s play","jaws")
+B_DENY_TITLES={"terrifier 3","terrifier 2","until dawn","a serbian film","deep blue sea","underwater","the meg","meg 2 the trench","the shallows","shark night 3d","happy death day 2u","death of a unicorn","heart eyes","the dead don t die","godzilla minus zero","godzilla minus one","godzilla","anaconda","the ruins","mimic","under paris","the human centipede first sequence","the human centipede 2 full sequence","the human centipede 3 final sequence","men behind the sun","attack on titan","attack on titan ii end of the world"}
+def b_example(x):
+    return any(norm(x["title"])==t and abs(yr(x)-y)<=1 for t,y in B_EXAMPLES)
+def b_blocked(x):
+    t=norm(x["title"])
+    # Mainstream series don't become B movies merely because a sequel was poorly received.
+    if t in B_DENY_TITLES:return True
+    col=x.get("collection")
+    collection=norm(col.get("name","")) if isinstance(col,dict) else ""
+    if any(t==p or t.startswith(p+" ") or collection==p or collection.startswith(p+" ") for p in B_MAINSTREAM_PREFIXES):return True
+    budget=x.get("budget") or 0
+    revenue=x.get("revenue") or 0
+    if budget>=10000000:return True
+    if revenue>=100000000:return True
+    return False
 def b_user_favorite(x):
     return any(norm(x["title"])==title and abs(yr(x)-year)<=1 for title,year in B_USER_FAVORITES)
 EXCLUDE={
@@ -122,7 +142,7 @@ def classify(x):
         if x["id"]=="tt1142977" or (family and n>=10 and v>=4.8):
             fit["family-halloween"]=min(1,.5+match_terms(x,TERMS["family-halloween"])[0]*.05)
         return fit,why
-    horror=27 in g or general>0 or b>0 or editorial>0 or manual or b_user_favorite(x)
+    horror=27 in g or general>0 or b>0 or editorial>0 or manual or b_user_favorite(x) or b_example(x) or x["id"] in B_ONLY
     if family and n>=10 and v>=4.8:
         fit["family-halloween"]=min(1,.5+match_terms(x,TERMS["family-halloween"])[0]*.05)
     if not horror:return fit,why
@@ -144,17 +164,28 @@ def classify(x):
         if 53 in g or 9648 in g:fit["thriller-mystery"]=.88
         if x.get("collection"):fit["franchises"]=.95
     cp,h=match_terms(x,CAMP)
-    low=x.get("budget") or 0
-    # A budget is supporting evidence only; zero means unknown.
-    niche=(cp>=5 and (v<=6.6 or cp>=10)) or b>0 or editorial>0 or manual
-    approved_low=(b>=2 or (b>0 and editorial>0) or manual)
-    if niche and ((v>=3 and n>=10) or (approved_low and n>=5)):
-        if b+editorial+int(manual)>0 or cp>=7 or (cp>=5 and n>=25 and 4<=v<=6.4):
-            cf=min(1,.43+min(.38,cp*.035)+(.22 if b or editorial or manual else 0)+(.04 if 0<low<3000000 else 0))
-            # Low-budget but conventional franchise/award horror is not the target.
-            if general and not b and not manual and cp<10:cf-=.17
-            if v<4 and not (b or editorial or manual) and cp<12:pass
-            else:fit["b-horror"]=max(.2,cf);why["b-horror"]=h
+    style,style_hits=match_terms(x,B_STYLE)
+    creature,creature_hits=match_terms(x,B_CREATURE)
+    budget=x.get("budget") or 0
+    revenue=x.get("revenue") or 0
+    explicit=b+editorial+int(manual)>0
+    small=0<budget<5000000
+    modest=0<budget<10000000
+    curated=b_example(x) or x["id"] in B_ONLY
+    # Generic gore, a summer-camp setting, low ratings, or a shark keyword alone are not enough.
+    # Unknown budget is not treated as low budget; require positive style/evidence instead.
+    genuine=(explicit or curated or style>=5 or
+             (small and cp>=5) or
+             (modest and creature>=5 and cp>=8) or
+             (budget==0 and creature>=5 and (cp>=10 or style>=3)) or
+             (budget==0 and yr(x)<1980 and creature>=5 and cp>=5))
+    approved_low=(b>=2 or (b>0 and editorial>0) or manual or curated)
+    if not b_blocked(x) and genuine and ((v>=3 and n>=10) or (approved_low and n>=5)):
+        cf=min(1,.46+min(.28,style*.035)+min(.12,cp*.012)+(.19 if explicit else 0)+(.08 if small else 0)+(.12 if curated else 0))
+        if general and not explicit and not curated and style<5:cf-=.12
+        if v>=4 or explicit or curated or style>=5 or (small and cp>=8):
+            fit["b-horror"]=max(.2,cf)
+            why["b-horror"]=sorted(set(h+style_hits+creature_hits+(["editorial B Horror crossover"] if curated else [])))
     if b_user_favorite(x):
         fit["b-horror"]=1.0
         why["b-horror"]=["user-curated B Horror favorite"]
@@ -216,6 +247,8 @@ def main():
     pools["franchises"]=[x for group in sorted(groups.values(),key=lambda a:-max(score(x,.95) for x in a)) if len(group)>=2 for x in sorted(group,key=lambda z:(yr(z),z["id"]))]
     # B Horror has no fixed head. Preserve ranking for review, not presentation.
     b_ranked=list(pools["b-horror"])
+    assert all(not b_blocked(x) for x in b_ranked)
+    assert len(b_ranked)>=10
     assert any(b_user_favorite(x) for x in b_ranked[:10]),"User B Horror favorite must rank in top 10"
     b_rng=random.Random("b-discovery:"+str(dt.date.today().isocalendar()[:2]))
     b_rng.shuffle(pools["b-horror"])
@@ -331,7 +364,7 @@ def main():
     preview={k:[{"id":x["id"],"title":x["title"],"year":yr(x),"rating":x["vote_average"],"votes":x["vote_count"],"score":round(era_score(x) if k in ERAS else score(x,x["fits"].get(k,1),k=="b-horror"),4),"fit_evidence":x["fit_evidence"].get(k,[]),"fan_sources":[f for f in x["evidence"] if f.startswith(("fan-poll:","b-fan:","general:","b:","b-editorial:","editorial-"))]} for x in row[:50]] for k,row in rows.items()}
     (out/"must-watch-full-review.json").write_text(json.dumps([{"id":x["id"],"title":x["title"],"year":yr(x),"rating":x["vote_average"]} for x in must],ensure_ascii=False,indent=2))
     (out/"top50-review.json").write_text(json.dumps(preview,ensure_ascii=False,indent=2))
-    audit={"master":len(data),"global_exclusions":GLOBAL_EXCLUDE,"b_only":B_ONLY,"family_animation_only":True,"demon_slayer_franchise_excluded":True,"feature_min_runtime":60,"era_weights":{"rating":40,"vote_volume":25,"fan_evidence":25,"cult":10},"genre_weights":{"rating":30,"vote_volume":20,"fit":25,"fan_evidence":20,"cult":5},"excluded_from_master":len(excluded),"unique_visible":len({x["id"] for r in rows.values() for x in r}),"counts":{k:len(r) for k,r in rows.items()},"b_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in pools["b-horror"]),"b_ranked_top50_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in b_ranked[:50]),"b_discovery_top50_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in pools["b-horror"][:50]),"b_shuffle_from_below_ranked_top22pct":sum(x["id"] in {z["id"] for z in b_ranked[math.ceil(len(b_ranked)*.22):]} for x in daily),"b_horror_weekly_rotation":True,"b_daily_shuffle_count":sum(x["id"] in b_ids for x in daily),"daily_shuffle_movie_only":True,"daily_shuffle_series_count":sum(x["type"]=="series" for x in daily),"b_user_favorites":[{"title":x["title"],"rank":i+1} for i,x in enumerate(b_ranked) if b_user_favorite(x)],"b_daily_shuffle_target":10,"b_daily_top25_count":sum(x["id"] in b_top_ids for x in daily),"b_daily_lower75_count":sum(x["id"] in b_deep_ids for x in daily),"must_watch_admission":"curated_essentials","must_watch_missing":must_missing,"must_watch_requested":len(must_config["titles"]),"must_watch_protected":len(head),"must_watch_tier_counts":[len(t) for t in selected],"new_trending_max_age_days":183,"new_trending_target":100,"home_release_held":held,"unresolved_supplemental":unresolved,"general_source_titles":sum(source_counts(x)[0]>0 for x in data)}
+    audit={"master":len(data),"global_exclusions":GLOBAL_EXCLUDE,"b_only":B_ONLY,"family_animation_only":True,"demon_slayer_franchise_excluded":True,"feature_min_runtime":60,"era_weights":{"rating":40,"vote_volume":25,"fan_evidence":25,"cult":10},"genre_weights":{"rating":30,"vote_volume":20,"fit":25,"fan_evidence":20,"cult":5},"excluded_from_master":len(excluded),"unique_visible":len({x["id"] for r in rows.values() for x in r}),"counts":{k:len(r) for k,r in rows.items()},"b_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in pools["b-horror"]),"b_ranked_top50_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in b_ranked[:50]),"b_discovery_top50_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in pools["b-horror"][:50]),"b_shuffle_from_below_ranked_top22pct":sum(x["id"] in {z["id"] for z in b_ranked[math.ceil(len(b_ranked)*.22):]} for x in daily),"b_horror_weekly_rotation":True,"b_daily_shuffle_count":sum(x["id"] in b_ids for x in daily),"daily_shuffle_movie_only":True,"daily_shuffle_series_count":sum(x["type"]=="series" for x in daily),"b_style_filter":True,"b_pool_size":len(b_ranked),"b_examples_in_pool":[x["title"] for x in b_ranked if b_example(x)],"b_user_favorites":[{"title":x["title"],"rank":i+1} for i,x in enumerate(b_ranked) if b_user_favorite(x)],"b_daily_shuffle_target":10,"b_daily_top25_count":sum(x["id"] in b_top_ids for x in daily),"b_daily_lower75_count":sum(x["id"] in b_deep_ids for x in daily),"must_watch_admission":"curated_essentials","must_watch_missing":must_missing,"must_watch_requested":len(must_config["titles"]),"must_watch_protected":len(head),"must_watch_tier_counts":[len(t) for t in selected],"new_trending_max_age_days":183,"new_trending_target":100,"home_release_held":held,"unresolved_supplemental":unresolved,"general_source_titles":sum(source_counts(x)[0]>0 for x in data)}
     (out/"b-horror-ranked-review.json").write_text(json.dumps([{"id":x["id"],"title":x["title"],"rating":x["vote_average"],"score":round(score(x,x["fits"]["b-horror"],True),4)} for x in b_ranked],indent=2))
     (out/"audit.json").write_text(json.dumps(audit,indent=2))
     print(json.dumps(audit,indent=2))
