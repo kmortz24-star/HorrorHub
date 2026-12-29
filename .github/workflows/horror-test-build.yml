@@ -1,11 +1,14 @@
 name: Horror Hub - TEST build
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "27 9 * * *"
   push:
     branches: [main]
     paths:
       - development/build_horror_test_addon.py
       - development/rank_horror.py
+      - development/scan_horror.py
       - development/must_watch_essentials.json
       - development/franchise_runs.json
       - development/expand_recent_horror.py
@@ -34,8 +37,10 @@ jobs:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: |
           test -s data/horror-master.json.gz
-          python development/expand_recent_horror.py --source data/horror-master.json.gz --out expanded/horror-master.json.gz
-          python development/rank_horror.py --source expanded/horror-master.json.gz --out refined
+          args=()
+          if [ "${{ github.event_name }}" = "schedule" ]; then args+=(--scheduled); fi
+          python development/expand_recent_horror.py --source data/horror-master.json.gz --out expanded/horror-master.json.gz "${args[@]}"
+          python development/rank_horror.py --source expanded/horror-master.json.gz --out refined "${args[@]}"
       - name: Build validated TEST site
         run: python development/build_horror_test_addon.py --source refined --out site
       - name: Persist reviewed data
