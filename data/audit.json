@@ -8,7 +8,7 @@
   "counts": {
     "new-trending": 84,
     "daily-shuffle": 200,
-    "must-watch": 200,
+    "must-watch": 79,
     "horror-series": 137,
     "pre-1970": 200,
     "1970-1994": 450,
@@ -45,6 +45,31 @@
   "b_daily_shuffle_target": 10,
   "b_daily_top25_count": 6,
   "b_daily_lower75_count": 4,
+  "must_watch_admission": "curated_essentials",
+  "must_watch_missing": [
+    [
+      "The Evil Dead",
+      1981
+    ],
+    [
+      "Aliens",
+      1986
+    ],
+    [
+      "The Sixth Sense",
+      1999
+    ],
+    [
+      "Misery",
+      1990
+    ],
+    [
+      "Paranormal Activity",
+      2007
+    ]
+  ],
+  "must_watch_requested": 84,
+  "must_watch_protected": 35,
   "new_trending_max_age_days": 183,
   "new_trending_target": 100,
   "home_release_held": [
