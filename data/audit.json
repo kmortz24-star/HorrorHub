@@ -1,14 +1,14 @@
 {
-  "master": 4971,
+  "master": 4976,
   "global_exclusions": {
     "tt28535715": "Whalefall: survival thriller, not the intended horror viewing mood."
   },
   "excluded_from_master": 0,
-  "unique_visible": 2759,
+  "unique_visible": 2764,
   "counts": {
     "new-trending": 84,
     "daily-shuffle": 200,
-    "must-watch": 79,
+    "must-watch": 149,
     "horror-series": 137,
     "pre-1970": 200,
     "1970-1994": 450,
@@ -48,28 +48,25 @@
   "must_watch_admission": "curated_essentials",
   "must_watch_missing": [
     [
-      "The Evil Dead",
-      1981
+      "Tucker & Dale vs. Evil",
+      2010
     ],
     [
-      "Aliens",
-      1986
+      "You're Next",
+      2011
     ],
     [
-      "The Sixth Sense",
-      1999
-    ],
-    [
-      "Misery",
-      1990
-    ],
-    [
-      "Paranormal Activity",
-      2007
+      "Terrifier",
+      2016
     ]
   ],
-  "must_watch_requested": 84,
+  "must_watch_requested": 152,
   "must_watch_protected": 35,
+  "must_watch_tier_counts": [
+    35,
+    65,
+    49
+  ],
   "new_trending_max_age_days": 183,
   "new_trending_target": 100,
   "home_release_held": [
