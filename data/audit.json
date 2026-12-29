@@ -1,5 +1,5 @@
 {
-  "master": 4975,
+  "master": 4973,
   "global_exclusions": {
     "tt28535715": "Whalefall: survival thriller, not the intended horror viewing mood.",
     "tt0088263": "Michael Jackson's Thriller: music video, not a feature film."
@@ -7,6 +7,8 @@
   "b_only": {
     "tt0102293": "Riki-Oh: The Story of Ricky: martial arts and splatter cult crossover, not general horror."
   },
+  "family_animation_only": true,
+  "demon_slayer_franchise_excluded": true,
   "feature_min_runtime": 60,
   "era_weights": {
     "rating": 40,
@@ -21,7 +23,7 @@
     "fan_evidence": 20,
     "cult": 5
   },
-  "excluded_from_master": 0,
+  "excluded_from_master": 2,
   "unique_visible": 2537,
   "counts": {
     "new-trending": 82,
@@ -30,17 +32,17 @@
     "horror-series": 137,
     "pre-1970": 200,
     "1970-1994": 450,
-    "1995-2009": 447,
+    "1995-2009": 441,
     "2010-present": 650,
     "b-horror": 300,
-    "franchises": 301,
+    "franchises": 300,
     "slasher": 192,
     "supernatural": 400,
     "found-footage": 113,
     "monsters": 350,
     "gore": 250,
     "sci-fi-horror": 300,
-    "zombies": 159,
+    "zombies": 156,
     "thriller-mystery": 400,
     "comedy-horror": 300,
     "psychological": 192,
@@ -96,7 +98,6 @@
     "Inherit",
     "Ferine",
     "The Nameless Ballad",
-    "The Revenge of the Black Charro",
     "Dead Howling",
     "Species",
     "Dominion of Darkness: Rephaim",
