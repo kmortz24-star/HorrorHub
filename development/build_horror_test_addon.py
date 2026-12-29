@@ -1,7 +1,7 @@
 """Build and validate catalog-only Horror Hub TEST from reviewed catalogs."""
 import argparse, gzip, json, re, shutil
 from pathlib import Path
-from rank_horror import ROWS, GLOBAL_EXCLUDE, B_ONLY, feature_eligible, blocked_horror_title, family_only, b_blocked
+from rank_horror import ROWS, GLOBAL_EXCLUDE, B_ONLY, feature_eligible, blocked_horror_title, family_only, b_blocked, DAILY_TARGET, DAILY_B_TARGET, DAILY_B_TOP, DAILY_B_DEEP
 PAGE=100
 POSTER="https://btttr.cc/poster-a/imdb/poster-default/{id}.jpg?tag=none&rs=IM"
 def write(path,obj):
@@ -15,7 +15,7 @@ def build(source,out):
     assert list(catalogs)==[k for k,_ in ROWS]
     assert not any(i in GLOBAL_EXCLUDE for ids in catalogs.values() for i in ids)
     root=out/"test"
-    manifest={"id":"com.kevin.horrorhub.test","version":"0.2.1","name":"Horror Hub TEST","description":"Curated horror discovery catalogs. No streams. This product uses the TMDB API but is not endorsed or certified by TMDB.","resources":["catalog"],"types":["movie","series","all"],"idPrefixes":["tt"],"catalogs":[]}
+    manifest={"id":"com.kevin.horrorhub.test","version":"0.2.2","name":"Horror Hub TEST","description":"Curated horror discovery catalogs. No streams. This product uses the TMDB API but is not endorsed or certified by TMDB.","resources":["catalog"],"types":["movie","series","all"],"idPrefixes":["tt"],"catalogs":[]}
     artwork=Path("ChatGPT Image Sep 7, 2026, 08_24_49 PM.png")
     if artwork.is_file():
         root.mkdir(parents=True,exist_ok=True)
@@ -53,20 +53,20 @@ def build(source,out):
     assert catalogs["franchises"]==[x["id"] for group in f_review["groups"] for x in group["titles"]]
     assert all(g["count"]>=3 or g["name"] in {"IT – two-part adaptation","The Shining – direct sequel"} for g in f_review["groups"])
     assert len(manifest["catalogs"])==21
-    assert audit["daily-shuffle"]["count"]==200
+    assert audit["daily-shuffle"]["count"]==DAILY_TARGET
     must_config=json.loads(Path(__file__).with_name("must_watch_essentials.json").read_text())
     assert 130<=audit["must-watch"]["count"]<=len(must_config["titles"])
     assert audit["must-watch"]["series"]==0
-    assert audit["daily-shuffle"]["movies"]==200 and audit["daily-shuffle"]["series"]==0
+    assert audit["daily-shuffle"]["movies"]==DAILY_TARGET and audit["daily-shuffle"]["series"]==0
     # Retain the existing all/daily-shuffle endpoint for installed Nuvio profiles.
     assert audit["new-trending"]["count"]<=100
-    assert len(set(catalogs["b-horror"]) & set(catalogs["daily-shuffle"]))==10
+    assert len(set(catalogs["b-horror"]) & set(catalogs["daily-shuffle"]))==DAILY_B_TARGET
     b_ranked=json.loads((source/"b-horror-ranked-review.json").read_text())
     from math import ceil
     top={x["id"] for x in b_ranked[:ceil(len(b_ranked)*.25)]}
     deep={x["id"] for x in b_ranked[ceil(len(b_ranked)*.25):]}
-    assert len(set(catalogs["daily-shuffle"]) & top)==6
-    assert len(set(catalogs["daily-shuffle"]) & deep)==4
+    assert len(set(catalogs["daily-shuffle"]) & top)==DAILY_B_TOP
+    assert len(set(catalogs["daily-shuffle"]) & deep)==DAILY_B_DEEP
     print("PASS: Daily Shuffle exactly 190 general + 6 top-quarter B Horror + 4 deeper B Horror")
     write(root/"manifest.json",manifest)
     write(root/"audit.json",{"catalogs":audit,"master":len(master),"unique_visible":len({i for ids in catalogs.values() for i in ids}),"client_compatibility_untested":True})
