@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - development/build_horror_test_addon.py
+      - development/rank_horror.py
+      - development/supplemental_fan_sources.json
       - .github/workflows/horror-test-build.yml
 permissions:
   contents: read
@@ -24,37 +26,24 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Check durable reviewed state
-        id: state
+      - name: Rerank from durable reviewed master
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: |
-          if test -s data/horror-master.json.gz && test -s data/catalogs.json && python -c 'import json; a=json.load(open("data/audit.json")); assert a.get("b_daily_shuffle_count")==10'; then
-            echo "bootstrap=false" >> "$GITHUB_OUTPUT"
-          else
-            echo "bootstrap=true" >> "$GITHUB_OUTPUT"
-          fi
-      - name: Bootstrap from successful ranking review
-        if: steps.state.outputs.bootstrap == 'true'
-        uses: actions/download-artifact@v4
-        with:
-          name: horror-hub-ranking-review
-          run-id: 52566023209
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-          path: migrated
-      - name: Install verified 5 percent review state
-        if: steps.state.outputs.bootstrap == 'true'
-        run: |
-          mkdir -p data
-          cp migrated/* data/
+          test -s data/horror-master.json.gz
+          python development/rank_horror.py --source data/horror-master.json.gz --out refined
       - name: Build validated TEST site
-        run: python development/build_horror_test_addon.py --source data --out site
+        run: python development/build_horror_test_addon.py --source refined --out site
       - name: Persist reviewed data
-        if: steps.state.outputs.bootstrap == 'true'
         run: |
+          cp refined/* data/
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/
-          git commit -m "Persist verified Horror Hub review state [skip ci]"
-          git push origin HEAD:main
+          if ! git diff --cached --quiet; then
+            git commit -m "Persist verified Horror Hub rankings [skip ci]"
+            git push origin HEAD:main
+          fi
       - uses: actions/upload-artifact@v4
         with:
           name: horror-hub-test-site
