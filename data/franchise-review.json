@@ -181,8 +181,8 @@
       ]
     },
     {
-      "name": "Alien – original run",
-      "count": 4,
+      "name": "Alien – main films",
+      "count": 7,
       "titles": [
         {
           "id": "tt0078748",
@@ -203,6 +203,72 @@
           "id": "tt0118583",
           "title": "Alien Resurrection",
           "year": 1997
+        },
+        {
+          "id": "tt1446714",
+          "title": "Prometheus",
+          "year": 2012
+        },
+        {
+          "id": "tt2316204",
+          "title": "Alien: Covenant",
+          "year": 2017
+        },
+        {
+          "id": "tt18412256",
+          "title": "Alien: Romulus",
+          "year": 2024
+        }
+      ]
+    },
+    {
+      "name": "Predator and AVP crossovers",
+      "count": 9,
+      "titles": [
+        {
+          "id": "tt0093773",
+          "title": "Predator",
+          "year": 1987
+        },
+        {
+          "id": "tt0100403",
+          "title": "Predator 2",
+          "year": 1990
+        },
+        {
+          "id": "tt0370263",
+          "title": "AVP: Alien vs. Predator",
+          "year": 2004
+        },
+        {
+          "id": "tt0758730",
+          "title": "Aliens vs Predator: Requiem",
+          "year": 2007
+        },
+        {
+          "id": "tt1424381",
+          "title": "Predators",
+          "year": 2010
+        },
+        {
+          "id": "tt3829266",
+          "title": "The Predator",
+          "year": 2018
+        },
+        {
+          "id": "tt11866324",
+          "title": "Prey",
+          "year": 2022
+        },
+        {
+          "id": "tt36463894",
+          "title": "Predator: Killer of Killers",
+          "year": 2025
+        },
+        {
+          "id": "tt31227572",
+          "title": "Predator: Badlands",
+          "year": 2025
         }
       ]
     },
@@ -714,6 +780,27 @@
           "id": "tt0116514",
           "title": "Hellraiser: Bloodline",
           "year": 1996
+        }
+      ]
+    },
+    {
+      "name": "X trilogy",
+      "count": 3,
+      "titles": [
+        {
+          "id": "tt13560574",
+          "title": "X",
+          "year": 2022
+        },
+        {
+          "id": "tt18925334",
+          "title": "Pearl",
+          "year": 2022
+        },
+        {
+          "id": "tt22048412",
+          "title": "MaXXXine",
+          "year": 2024
         }
       ]
     },

@@ -5227,6 +5227,140 @@
       "fan_sources": []
     },
     {
+      "id": "tt1446714",
+      "title": "Prometheus",
+      "year": 2012,
+      "rating": 6.618,
+      "votes": 13978,
+      "score": 0.6976,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt2316204",
+      "title": "Alien: Covenant",
+      "year": 2017,
+      "rating": 6.199,
+      "votes": 9932,
+      "score": 0.6639,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt18412256",
+      "title": "Alien: Romulus",
+      "year": 2024,
+      "rating": 7.2,
+      "votes": 5201,
+      "score": 0.7068,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0093773",
+      "title": "Predator",
+      "year": 1987,
+      "rating": 7.588,
+      "votes": 9842,
+      "score": 0.7652,
+      "fit_evidence": [],
+      "fan_sources": [
+        "editorial-franchise-member"
+      ]
+    },
+    {
+      "id": "tt0100403",
+      "title": "Predator 2",
+      "year": 1990,
+      "rating": 6.337,
+      "votes": 4166,
+      "score": 0.6731,
+      "fit_evidence": [],
+      "fan_sources": [
+        "editorial-franchise-member"
+      ]
+    },
+    {
+      "id": "tt0370263",
+      "title": "AVP: Alien vs. Predator",
+      "year": 2004,
+      "rating": 5.971,
+      "votes": 5310,
+      "score": 0.6429,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0758730",
+      "title": "Aliens vs Predator: Requiem",
+      "year": 2007,
+      "rating": 5.166,
+      "votes": 3552,
+      "score": 0.5991,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt1424381",
+      "title": "Predators",
+      "year": 2010,
+      "rating": 6.316,
+      "votes": 4922,
+      "score": 0.6718,
+      "fit_evidence": [],
+      "fan_sources": [
+        "editorial-franchise-member"
+      ]
+    },
+    {
+      "id": "tt3829266",
+      "title": "The Predator",
+      "year": 2018,
+      "rating": 5.613,
+      "votes": 5403,
+      "score": 0.6291,
+      "fit_evidence": [],
+      "fan_sources": [
+        "editorial-franchise-member"
+      ]
+    },
+    {
+      "id": "tt11866324",
+      "title": "Prey",
+      "year": 2022,
+      "rating": 7.635,
+      "votes": 8238,
+      "score": 0.7558,
+      "fit_evidence": [],
+      "fan_sources": [
+        "editorial-franchise-member"
+      ]
+    },
+    {
+      "id": "tt36463894",
+      "title": "Predator: Killer of Killers",
+      "year": 2025,
+      "rating": 7.747,
+      "votes": 1430,
+      "score": 0.7198,
+      "fit_evidence": [],
+      "fan_sources": [
+        "editorial-franchise-member"
+      ]
+    },
+    {
+      "id": "tt31227572",
+      "title": "Predator: Badlands",
+      "year": 2025,
+      "rating": 7.826,
+      "votes": 4056,
+      "score": 0.7502,
+      "fit_evidence": [],
+      "fan_sources": [
+        "editorial-franchise-member"
+      ]
+    },
+    {
       "id": "tt1457767",
       "title": "The Conjuring",
       "year": 2013,
@@ -5266,126 +5400,6 @@
       "rating": 6.938,
       "votes": 2328,
       "score": 0.6733,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt3322940",
-      "title": "Annabelle",
-      "year": 2014,
-      "rating": 5.788,
-      "votes": 6778,
-      "score": 0.633,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt5140878",
-      "title": "Annabelle: Creation",
-      "year": 2017,
-      "rating": 6.608,
-      "votes": 6221,
-      "score": 0.6785,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt8350360",
-      "title": "Annabelle Comes Home",
-      "year": 2019,
-      "rating": 6.384,
-      "votes": 4028,
-      "score": 0.6555,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt1591095",
-      "title": "Insidious",
-      "year": 2011,
-      "rating": 6.957,
-      "votes": 7867,
-      "score": 0.7065,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt2226417",
-      "title": "Insidious: Chapter 2",
-      "year": 2013,
-      "rating": 6.706,
-      "votes": 4925,
-      "score": 0.681,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt3195644",
-      "title": "Insidious: Chapter 3",
-      "year": 2015,
-      "rating": 6.305,
-      "votes": 3883,
-      "score": 0.6517,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt5726086",
-      "title": "Insidious: The Last Key",
-      "year": 2018,
-      "rating": 6.288,
-      "votes": 3397,
-      "score": 0.6467,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt13405778",
-      "title": "Insidious: The Red Door",
-      "year": 2023,
-      "rating": 6.538,
-      "votes": 2249,
-      "score": 0.6504,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0195714",
-      "title": "Final Destination",
-      "year": 2000,
-      "rating": 6.657,
-      "votes": 7230,
-      "score": 0.691,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0309593",
-      "title": "Final Destination 2",
-      "year": 2003,
-      "rating": 6.331,
-      "votes": 5229,
-      "score": 0.6642,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0414982",
-      "title": "Final Destination 3",
-      "year": 2006,
-      "rating": 6.171,
-      "votes": 4914,
-      "score": 0.6523,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt1144884",
-      "title": "The Final Destination",
-      "year": 2009,
-      "rating": 5.598,
-      "votes": 4210,
-      "score": 0.6143,
       "fit_evidence": [],
       "fan_sources": []
     }

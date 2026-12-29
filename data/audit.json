@@ -1,5 +1,5 @@
 {
-  "master": 4974,
+  "master": 4981,
   "global_exclusions": {
     "tt28535715": "Whalefall: survival thriller, not the intended horror viewing mood.",
     "tt0088263": "Michael Jackson's Thriller: music video, not a feature film."
@@ -24,7 +24,7 @@
     "cult": 5
   },
   "excluded_from_master": 0,
-  "unique_visible": 2580,
+  "unique_visible": 2588,
   "counts": {
     "new-trending": 82,
     "daily-shuffle": 200,
@@ -35,7 +35,7 @@
     "1995-2009": 441,
     "2010-present": 650,
     "b-horror": 300,
-    "franchises": 121,
+    "franchises": 136,
     "slasher": 192,
     "supernatural": 400,
     "found-footage": 113,
@@ -57,7 +57,7 @@
   "daily_shuffle_movie_only": true,
   "daily_shuffle_series_count": 0,
   "b_style_filter": true,
-  "franchise_group_count": 24,
+  "franchise_group_count": 26,
   "franchise_missing": [],
   "franchise_counts": {
     "Hannibal Lecter": 5,
@@ -65,7 +65,8 @@
     "Saw": 10,
     "Halloween \u2013 original continuity": 5,
     "Halloween \u2013 modern trilogy": 3,
-    "Alien \u2013 original run": 4,
+    "Alien \u2013 main films": 7,
+    "Predator and AVP crossovers": 9,
     "The Conjuring": 4,
     "Annabelle": 3,
     "Insidious": 5,
@@ -82,6 +83,7 @@
     "Paranormal Activity \u2013 original story": 6,
     "28 Days Later": 4,
     "Hellraiser \u2013 early continuity": 4,
+    "X trilogy": 3,
     "IT \u2013 two-part adaptation": 2,
     "The Shining \u2013 direct sequel": 2
   },
