@@ -23,8 +23,8 @@
     "fan_evidence": 20,
     "cult": 5
   },
-  "excluded_from_master": 2,
-  "unique_visible": 2537,
+  "excluded_from_master": 0,
+  "unique_visible": 2564,
   "counts": {
     "new-trending": 82,
     "daily-shuffle": 200,
@@ -49,13 +49,19 @@
     "family-halloween": 172
   },
   "b_fan_or_editorial": 44,
-  "b_ranked_top50_fan_or_editorial": 41,
-  "b_discovery_top50_fan_or_editorial": 4,
+  "b_ranked_top50_fan_or_editorial": 40,
+  "b_discovery_top50_fan_or_editorial": 6,
   "b_shuffle_from_below_ranked_top22pct": 5,
   "b_horror_weekly_rotation": true,
   "b_daily_shuffle_count": 10,
   "daily_shuffle_movie_only": true,
   "daily_shuffle_series_count": 0,
+  "b_style_filter": true,
+  "b_pool_size": 300,
+  "b_examples_in_pool": [
+    "House of 1000 Corpses",
+    "Wrong Turn 4: Bloody Beginnings"
+  ],
   "b_user_favorites": [
     {
       "title": "ThanksKilling",
