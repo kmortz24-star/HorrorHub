@@ -1,0 +1,360 @@
+{
+  "description": "Hand-curated essentials for Kevin's Horror Hub. Fixed first 35; remaining admitted titles rotate weekly. No automatic filler. Older classics restricted to a few iconic films. Editorial choices, not claims of universal fan consensus.",
+  "protected_count": 35,
+  "titles": [
+    [
+      "The Thing",
+      1982
+    ],
+    [
+      "Halloween",
+      1978
+    ],
+    [
+      "Scream",
+      1996
+    ],
+    [
+      "The Exorcist",
+      1973
+    ],
+    [
+      "The Shining",
+      1980
+    ],
+    [
+      "A Nightmare on Elm Street",
+      1984
+    ],
+    [
+      "The Texas Chain Saw Massacre",
+      1974
+    ],
+    [
+      "Alien",
+      1979
+    ],
+    [
+      "Psycho",
+      1960
+    ],
+    [
+      "The Conjuring",
+      2013
+    ],
+    [
+      "The Silence of the Lambs",
+      1991
+    ],
+    [
+      "The Blair Witch Project",
+      1999
+    ],
+    [
+      "Get Out",
+      2017
+    ],
+    [
+      "Saw",
+      2004
+    ],
+    [
+      "Friday the 13th",
+      1980
+    ],
+    [
+      "IT",
+      2017
+    ],
+    [
+      "The Evil Dead",
+      1981
+    ],
+    [
+      "28 Days Later",
+      2002
+    ],
+    [
+      "Night of the Living Dead",
+      1968
+    ],
+    [
+      "Hereditary",
+      2018
+    ],
+    [
+      "The Ring",
+      2002
+    ],
+    [
+      "Jaws",
+      1975
+    ],
+    [
+      "Poltergeist",
+      1982
+    ],
+    [
+      "Carrie",
+      1976
+    ],
+    [
+      "Hellraiser",
+      1987
+    ],
+    [
+      "The Fly",
+      1986
+    ],
+    [
+      "The Descent",
+      2005
+    ],
+    [
+      "Dawn of the Dead",
+      1978
+    ],
+    [
+      "Evil Dead II",
+      1987
+    ],
+    [
+      "Shaun of the Dead",
+      2004
+    ],
+    [
+      "Sinister",
+      2012
+    ],
+    [
+      "Rosemary's Baby",
+      1968
+    ],
+    [
+      "The Cabin in the Woods",
+      2012
+    ],
+    [
+      "An American Werewolf in London",
+      1981
+    ],
+    [
+      "[REC]",
+      2007
+    ],
+    [
+      "The Grudge",
+      2004
+    ],
+    [
+      "Aliens",
+      1986
+    ],
+    [
+      "Final Destination",
+      2000
+    ],
+    [
+      "The Omen",
+      1976
+    ],
+    [
+      "Train to Busan",
+      2016
+    ],
+    [
+      "Child's Play",
+      1988
+    ],
+    [
+      "It Follows",
+      2014
+    ],
+    [
+      "The Babadook",
+      2014
+    ],
+    [
+      "A Quiet Place",
+      2018
+    ],
+    [
+      "The Sixth Sense",
+      1999
+    ],
+    [
+      "Misery",
+      1990
+    ],
+    [
+      "The Mist",
+      2007
+    ],
+    [
+      "Candyman",
+      1992
+    ],
+    [
+      "The Strangers",
+      2008
+    ],
+    [
+      "The Hills Have Eyes",
+      2006
+    ],
+    [
+      "Suspiria",
+      1977
+    ],
+    [
+      "The Return of the Living Dead",
+      1985
+    ],
+    [
+      "The Lost Boys",
+      1987
+    ],
+    [
+      "The Wicker Man",
+      1973
+    ],
+    [
+      "The Others",
+      2001
+    ],
+    [
+      "Dawn of the Dead",
+      2004
+    ],
+    [
+      "The Orphanage",
+      2007
+    ],
+    [
+      "Paranormal Activity",
+      2007
+    ],
+    [
+      "Insidious",
+      2010
+    ],
+    [
+      "The Witch",
+      2015
+    ],
+    [
+      "Midsommar",
+      2019
+    ],
+    [
+      "Us",
+      2019
+    ],
+    [
+      "The Invisible Man",
+      2020
+    ],
+    [
+      "Barbarian",
+      2022
+    ],
+    [
+      "Talk to Me",
+      2022
+    ],
+    [
+      "Smile",
+      2022
+    ],
+    [
+      "The Conjuring 2",
+      2016
+    ],
+    [
+      "Evil Dead",
+      2013
+    ],
+    [
+      "Evil Dead Rise",
+      2023
+    ],
+    [
+      "Ready or Not",
+      2019
+    ],
+    [
+      "Trick 'r Treat",
+      2007
+    ],
+    [
+      "Scream 2",
+      1997
+    ],
+    [
+      "28 Weeks Later",
+      2007
+    ],
+    [
+      "The Texas Chainsaw Massacre",
+      2003
+    ],
+    [
+      "Hostel",
+      2005
+    ],
+    [
+      "The Devil's Rejects",
+      2005
+    ],
+    [
+      "Jacob's Ladder",
+      1990
+    ],
+    [
+      "Se7en",
+      1995
+    ],
+    [
+      "Ju-on: The Grudge",
+      2002
+    ],
+    [
+      "The Haunting",
+      1963
+    ],
+    [
+      "Nosferatu",
+      1922
+    ],
+    [
+      "Frankenstein",
+      1931
+    ],
+    [
+      "The Wolf Man",
+      1941
+    ],
+    [
+      "Black Swan",
+      2010
+    ]
+  ],
+  "excluded_examples": [
+    "Cat People",
+    "Ghosts (Michael Jackson)",
+    "Brain Damage",
+    "Alien franchise entries other than Alien and Aliens",
+    "Raw",
+    "Nightmare Alley",
+    "Slither",
+    "Demon Slayer",
+    "The Witches",
+    "Hansel & Gretel",
+    "The Toxic Avenger",
+    "Gremlins 2",
+    "Peeping Tom",
+    "Frankenweenie",
+    "Resident Evil: Extinction",
+    "The Bird with the Crystal Plumage"
+  ]
+}

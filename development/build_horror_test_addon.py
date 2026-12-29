@@ -15,7 +15,7 @@ def build(source,out):
     assert list(catalogs)==[k for k,_ in ROWS]
     assert not any(i in GLOBAL_EXCLUDE for ids in catalogs.values() for i in ids)
     root=out/"test"
-    manifest={"id":"com.kevin.horrorhub.test","version":"0.1.5","name":"Horror Hub TEST","description":"Curated horror discovery catalogs. No streams. This product uses the TMDB API but is not endorsed or certified by TMDB.","resources":["catalog"],"types":["movie","series","all"],"idPrefixes":["tt"],"catalogs":[]}
+    manifest={"id":"com.kevin.horrorhub.test","version":"0.1.6","name":"Horror Hub TEST","description":"Curated horror discovery catalogs. No streams. This product uses the TMDB API but is not endorsed or certified by TMDB.","resources":["catalog"],"types":["movie","series","all"],"idPrefixes":["tt"],"catalogs":[]}
     artwork=Path("ChatGPT Image Sep 7, 2026, 08_24_49 PM.png")
     if artwork.is_file():
         root.mkdir(parents=True,exist_ok=True)
@@ -45,7 +45,10 @@ def build(source,out):
         assert reconstructed==metas
         audit[slug]={"count":len(metas),"movies":sum(m["type"]=="movie" for m in metas),"series":sum(m["type"]=="series" for m in metas),"first_five":[m["name"] for m in metas[:5]]}
     assert len(manifest["catalogs"])==21
-    assert audit["daily-shuffle"]["count"]==audit["must-watch"]["count"]==200
+    assert audit["daily-shuffle"]["count"]==200
+    must_config=json.loads(Path(__file__).with_name("must_watch_essentials.json").read_text())
+    assert 65<=audit["must-watch"]["count"]<=len(must_config["titles"])
+    assert audit["must-watch"]["series"]==0
     assert audit["daily-shuffle"]["movies"]==200 and audit["daily-shuffle"]["series"]==0
     # Retain the existing all/daily-shuffle endpoint for installed Nuvio profiles.
     assert audit["new-trending"]["count"]<=100
