@@ -167,7 +167,7 @@
       ]
     },
     {
-      "name": "Alien – original run",
+      "name": "Alien – main films",
       "allow_two": false,
       "titles": [
         {
@@ -187,6 +187,70 @@
         {
           "title": "Alien Resurrection",
           "year": 1997
+        },
+        {
+          "title": "Prometheus",
+          "year": 2012,
+          "imdb": "tt1446714"
+        },
+        {
+          "title": "Alien: Covenant",
+          "year": 2017,
+          "imdb": "tt2316204"
+        },
+        {
+          "title": "Alien: Romulus",
+          "year": 2024,
+          "imdb": "tt18412256"
+        }
+      ]
+    },
+    {
+      "name": "Predator and AVP crossovers",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "Predator",
+          "year": 1987,
+          "imdb": "tt0093773"
+        },
+        {
+          "title": "Predator 2",
+          "year": 1990,
+          "imdb": "tt0100403"
+        },
+        {
+          "title": "AVP: Alien vs. Predator",
+          "year": 2004,
+          "imdb": "tt0370263"
+        },
+        {
+          "title": "Aliens vs. Predator: Requiem",
+          "year": 2007,
+          "imdb": "tt0758730"
+        },
+        {
+          "title": "Predators",
+          "year": 2010,
+          "imdb": "tt1424381"
+        },
+        {
+          "title": "The Predator",
+          "year": 2018,
+          "imdb": "tt3829266"
+        },
+        {
+          "title": "Prey",
+          "year": 2022,
+          "imdb": "tt11866324"
+        },
+        {
+          "title": "Predator: Killer of Killers",
+          "year": 2025
+        },
+        {
+          "title": "Predator: Badlands",
+          "year": 2025
         }
       ]
     },
@@ -625,6 +689,27 @@
         {
           "title": "Hellraiser: Bloodline",
           "year": 1996
+        }
+      ]
+    },
+    {
+      "name": "X trilogy",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "X",
+          "year": 2022,
+          "imdb": "tt13560574"
+        },
+        {
+          "title": "Pearl",
+          "year": 2022,
+          "imdb": "tt18925334"
+        },
+        {
+          "title": "MaXXXine",
+          "year": 2024,
+          "imdb": "tt22048412"
         }
       ]
     },
