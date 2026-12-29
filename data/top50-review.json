@@ -4869,6 +4869,16 @@
   ],
   "franchises": [
     {
+      "id": "tt0091474",
+      "title": "Manhunter",
+      "year": 1986,
+      "rating": 7.006,
+      "votes": 1674,
+      "score": 0.6916,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
       "id": "tt0102926",
       "title": "The Silence of the Lambs",
       "year": 1991,
@@ -4882,6 +4892,18 @@
       ]
     },
     {
+      "id": "tt0212985",
+      "title": "Hannibal",
+      "year": 2001,
+      "rating": 6.779,
+      "votes": 5510,
+      "score": 0.705,
+      "fit_evidence": [],
+      "fan_sources": [
+        "editorial-franchise-member"
+      ]
+    },
+    {
       "id": "tt0289765",
       "title": "Red Dragon",
       "year": 2002,
@@ -4892,144 +4914,12 @@
       "fan_sources": []
     },
     {
-      "id": "tt0084787",
-      "title": "The Thing",
-      "year": 1982,
-      "rating": 8.079,
-      "votes": 8604,
-      "score": 0.8669,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-2",
-        "general:https://www.reddit.com/r/horror/comments/j318wd"
-      ]
-    },
-    {
-      "id": "tt0905372",
-      "title": "The Thing",
-      "year": 2011,
-      "rating": 6.274,
-      "votes": 3442,
-      "score": 0.649,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0054215",
-      "title": "Psycho",
-      "year": 1960,
-      "rating": 8.401,
-      "votes": 11601,
-      "score": 0.8484,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-20"
-      ]
-    },
-    {
-      "id": "tt0086154",
-      "title": "Psycho II",
-      "year": 1983,
-      "rating": 6.516,
-      "votes": 796,
-      "score": 0.6341,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0081505",
-      "title": "The Shining",
-      "year": 1980,
-      "rating": 8.198,
-      "votes": 19945,
-      "score": 0.8473,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-1"
-      ]
-    },
-    {
-      "id": "tt5606664",
-      "title": "Doctor Sleep",
-      "year": 2019,
-      "rating": 7.152,
-      "votes": 5209,
-      "score": 0.7061,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0078748",
-      "title": "Alien",
-      "year": 1979,
-      "rating": 8.178,
-      "votes": 17393,
-      "score": 0.8433,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-4"
-      ]
-    },
-    {
-      "id": "tt0103644",
-      "title": "Alien³",
-      "year": 1992,
-      "rating": 6.4,
-      "votes": 6823,
-      "score": 0.6746,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0118583",
-      "title": "Alien Resurrection",
-      "year": 1997,
-      "rating": 6.172,
-      "votes": 5956,
-      "score": 0.6583,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt1457767",
-      "title": "The Conjuring",
-      "year": 2013,
-      "rating": 7.541,
-      "votes": 13444,
-      "score": 0.8394,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-19",
-        "general:https://www.reddit.com/r/horror/comments/ufqeyz"
-      ]
-    },
-    {
-      "id": "tt3065204",
-      "title": "The Conjuring 2",
-      "year": 2016,
-      "rating": 7.296,
-      "votes": 9646,
-      "score": 0.7289,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt7069210",
-      "title": "The Conjuring: The Devil Made Me Do It",
-      "year": 2021,
-      "rating": 7.311,
-      "votes": 6870,
-      "score": 0.7206,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt22898462",
-      "title": "The Conjuring: Last Rites",
-      "year": 2025,
-      "rating": 6.938,
-      "votes": 2328,
-      "score": 0.6733,
+      "id": "tt0367959",
+      "title": "Hannibal Rising",
+      "year": 2007,
+      "rating": 6.268,
+      "votes": 2535,
+      "score": 0.6563,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -5104,180 +4994,6 @@
       "rating": 6.2,
       "votes": 1516,
       "score": 0.6214,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0077651",
-      "title": "Halloween",
-      "year": 1978,
-      "rating": 7.5,
-      "votes": 6639,
-      "score": 0.827,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-3",
-        "general:https://www.reddit.com/r/horror/comments/ufqeyz"
-      ]
-    },
-    {
-      "id": "tt0082495",
-      "title": "Halloween II",
-      "year": 1981,
-      "rating": 6.589,
-      "votes": 2411,
-      "score": 0.6636,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0095271",
-      "title": "Halloween 4: The Return of Michael Myers",
-      "year": 1988,
-      "rating": 6.172,
-      "votes": 2166,
-      "score": 0.6374,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0120694",
-      "title": "Halloween H20: 20 Years Later",
-      "year": 1998,
-      "rating": 6.035,
-      "votes": 1943,
-      "score": 0.6272,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt1502407",
-      "title": "Halloween",
-      "year": 2018,
-      "rating": 6.557,
-      "votes": 5302,
-      "score": 0.6718,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt10665338",
-      "title": "Halloween Kills",
-      "year": 2021,
-      "rating": 6.393,
-      "votes": 3098,
-      "score": 0.6497,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt10665342",
-      "title": "Halloween Ends",
-      "year": 2022,
-      "rating": 6.003,
-      "votes": 2190,
-      "score": 0.6195,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0073195",
-      "title": "Jaws",
-      "year": 1975,
-      "rating": 7.7,
-      "votes": 12206,
-      "score": 0.8077,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-28"
-      ]
-    },
-    {
-      "id": "tt0077766",
-      "title": "Jaws 2",
-      "year": 1978,
-      "rating": 6.0,
-      "votes": 2243,
-      "score": 0.6282,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0070047",
-      "title": "The Exorcist",
-      "year": 1973,
-      "rating": 7.748,
-      "votes": 9165,
-      "score": 0.8046,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-6"
-      ]
-    },
-    {
-      "id": "tt0099528",
-      "title": "The Exorcist III",
-      "year": 1990,
-      "rating": 6.299,
-      "votes": 941,
-      "score": 0.6703,
-      "fit_evidence": [],
-      "fan_sources": [
-        "general:https://www.reddit.com/r/horror/comments/ufqeyz"
-      ]
-    },
-    {
-      "id": "tt12921446",
-      "title": "The Exorcist: Believer",
-      "year": 2023,
-      "rating": 5.775,
-      "votes": 1377,
-      "score": 0.5967,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0063350",
-      "title": "Night of the Living Dead",
-      "year": 1968,
-      "rating": 7.6,
-      "votes": 2944,
-      "score": 0.7946,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-27",
-        "b-editorial:https://www.slashfilm.com/2170054/best-b-horror-movies-ranked/"
-      ]
-    },
-    {
-      "id": "tt0077402",
-      "title": "Dawn of the Dead",
-      "year": 1978,
-      "rating": 7.5,
-      "votes": 2463,
-      "score": 0.7606,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-38"
-      ]
-    },
-    {
-      "id": "tt0088993",
-      "title": "Day of the Dead",
-      "year": 1985,
-      "rating": 7.022,
-      "votes": 1501,
-      "score": 0.6774,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0418819",
-      "title": "Land of the Dead",
-      "year": 2005,
-      "rating": 6.277,
-      "votes": 1965,
-      "score": 0.6397,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -5384,24 +5100,292 @@
       "fan_sources": []
     },
     {
-      "id": "tt1396484",
-      "title": "IT",
-      "year": 2017,
-      "rating": 7.2,
-      "votes": 21067,
-      "score": 0.7824,
+      "id": "tt0077651",
+      "title": "Halloween",
+      "year": 1978,
+      "rating": 7.5,
+      "votes": 6639,
+      "score": 0.827,
       "fit_evidence": [],
       "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-24"
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-3",
+        "general:https://www.reddit.com/r/horror/comments/ufqeyz"
       ]
     },
     {
-      "id": "tt7349950",
-      "title": "IT Chapter Two",
+      "id": "tt0082495",
+      "title": "Halloween II",
+      "year": 1981,
+      "rating": 6.589,
+      "votes": 2411,
+      "score": 0.6636,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0095271",
+      "title": "Halloween 4: The Return of Michael Myers",
+      "year": 1988,
+      "rating": 6.172,
+      "votes": 2166,
+      "score": 0.6374,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0097474",
+      "title": "Halloween 5: The Revenge of Michael Myers",
+      "year": 1989,
+      "rating": 5.321,
+      "votes": 1428,
+      "score": 0.5933,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0113253",
+      "title": "Halloween: The Curse of Michael Myers",
+      "year": 1995,
+      "rating": 5.145,
+      "votes": 1320,
+      "score": 0.582,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt1502407",
+      "title": "Halloween",
+      "year": 2018,
+      "rating": 6.557,
+      "votes": 5302,
+      "score": 0.6718,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt10665338",
+      "title": "Halloween Kills",
+      "year": 2021,
+      "rating": 6.393,
+      "votes": 3098,
+      "score": 0.6497,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt10665342",
+      "title": "Halloween Ends",
+      "year": 2022,
+      "rating": 6.003,
+      "votes": 2190,
+      "score": 0.6195,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0078748",
+      "title": "Alien",
+      "year": 1979,
+      "rating": 8.178,
+      "votes": 17393,
+      "score": 0.8433,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-4"
+      ]
+    },
+    {
+      "id": "tt0090605",
+      "title": "Aliens",
+      "year": 1986,
+      "rating": 7.969,
+      "votes": 11563,
+      "score": 0.7911,
+      "fit_evidence": [],
+      "fan_sources": [
+        "editorial-must-watch"
+      ]
+    },
+    {
+      "id": "tt0103644",
+      "title": "Alien³",
+      "year": 1992,
+      "rating": 6.4,
+      "votes": 6823,
+      "score": 0.6746,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0118583",
+      "title": "Alien Resurrection",
+      "year": 1997,
+      "rating": 6.172,
+      "votes": 5956,
+      "score": 0.6583,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt1457767",
+      "title": "The Conjuring",
+      "year": 2013,
+      "rating": 7.541,
+      "votes": 13444,
+      "score": 0.8394,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-19",
+        "general:https://www.reddit.com/r/horror/comments/ufqeyz"
+      ]
+    },
+    {
+      "id": "tt3065204",
+      "title": "The Conjuring 2",
+      "year": 2016,
+      "rating": 7.296,
+      "votes": 9646,
+      "score": 0.7289,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt7069210",
+      "title": "The Conjuring: The Devil Made Me Do It",
+      "year": 2021,
+      "rating": 7.311,
+      "votes": 6870,
+      "score": 0.7206,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt22898462",
+      "title": "The Conjuring: Last Rites",
+      "year": 2025,
+      "rating": 6.938,
+      "votes": 2328,
+      "score": 0.6733,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt3322940",
+      "title": "Annabelle",
+      "year": 2014,
+      "rating": 5.788,
+      "votes": 6778,
+      "score": 0.633,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt5140878",
+      "title": "Annabelle: Creation",
+      "year": 2017,
+      "rating": 6.608,
+      "votes": 6221,
+      "score": 0.6785,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt8350360",
+      "title": "Annabelle Comes Home",
       "year": 2019,
-      "rating": 6.823,
-      "votes": 10103,
-      "score": 0.7006,
+      "rating": 6.384,
+      "votes": 4028,
+      "score": 0.6555,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt1591095",
+      "title": "Insidious",
+      "year": 2011,
+      "rating": 6.957,
+      "votes": 7867,
+      "score": 0.7065,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt2226417",
+      "title": "Insidious: Chapter 2",
+      "year": 2013,
+      "rating": 6.706,
+      "votes": 4925,
+      "score": 0.681,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt3195644",
+      "title": "Insidious: Chapter 3",
+      "year": 2015,
+      "rating": 6.305,
+      "votes": 3883,
+      "score": 0.6517,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt5726086",
+      "title": "Insidious: The Last Key",
+      "year": 2018,
+      "rating": 6.288,
+      "votes": 3397,
+      "score": 0.6467,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt13405778",
+      "title": "Insidious: The Red Door",
+      "year": 2023,
+      "rating": 6.538,
+      "votes": 2249,
+      "score": 0.6504,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0195714",
+      "title": "Final Destination",
+      "year": 2000,
+      "rating": 6.657,
+      "votes": 7230,
+      "score": 0.691,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0309593",
+      "title": "Final Destination 2",
+      "year": 2003,
+      "rating": 6.331,
+      "votes": 5229,
+      "score": 0.6642,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0414982",
+      "title": "Final Destination 3",
+      "year": 2006,
+      "rating": 6.171,
+      "votes": 4914,
+      "score": 0.6523,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt1144884",
+      "title": "The Final Destination",
+      "year": 2009,
+      "rating": 5.598,
+      "votes": 4210,
+      "score": 0.6143,
       "fit_evidence": [],
       "fan_sources": []
     }

@@ -1,5 +1,5 @@
 {
-  "master": 4973,
+  "master": 4974,
   "global_exclusions": {
     "tt28535715": "Whalefall: survival thriller, not the intended horror viewing mood.",
     "tt0088263": "Michael Jackson's Thriller: music video, not a feature film."
@@ -24,7 +24,7 @@
     "cult": 5
   },
   "excluded_from_master": 0,
-  "unique_visible": 2564,
+  "unique_visible": 2574,
   "counts": {
     "new-trending": 82,
     "daily-shuffle": 200,
@@ -35,7 +35,7 @@
     "1995-2009": 441,
     "2010-present": 650,
     "b-horror": 300,
-    "franchises": 300,
+    "franchises": 104,
     "slasher": 192,
     "supernatural": 400,
     "found-footage": 113,
@@ -57,6 +57,51 @@
   "daily_shuffle_movie_only": true,
   "daily_shuffle_series_count": 0,
   "b_style_filter": true,
+  "franchise_group_count": 22,
+  "franchise_missing": [
+    {
+      "group": "Friday the 13th \u2013 original run",
+      "unresolved": [
+        "Friday the 13th Part VI: Jason Lives"
+      ],
+      "resolved_count": 9,
+      "expected_count": 10
+    },
+    {
+      "group": "A Nightmare on Elm Street \u2013 original run",
+      "unresolved": [
+        "A Nightmare on Elm Street 2: Freddy's Revenge",
+        "A Nightmare on Elm Street 5: The Dream Child",
+        "New Nightmare"
+      ],
+      "resolved_count": 4,
+      "expected_count": 7
+    }
+  ],
+  "franchise_counts": {
+    "Hannibal Lecter": 5,
+    "Scream": 7,
+    "Saw": 10,
+    "Halloween \u2013 original continuity": 5,
+    "Halloween \u2013 modern trilogy": 3,
+    "Alien \u2013 original run": 4,
+    "The Conjuring": 4,
+    "Annabelle": 3,
+    "Insidious": 5,
+    "Final Destination": 6,
+    "Child's Play \u2013 original continuity": 7,
+    "Evil Dead \u2013 original trilogy": 3,
+    "Terrifier": 3,
+    "The Purge": 5,
+    "[REC]": 4,
+    "Resident Evil \u2013 original continuity": 6,
+    "Wrong Turn \u2013 original run": 6,
+    "Paranormal Activity \u2013 original story": 6,
+    "28 Days Later": 4,
+    "Hellraiser \u2013 early continuity": 4,
+    "IT \u2013 two-part adaptation": 2,
+    "The Shining \u2013 direct sequel": 2
+  },
   "b_pool_size": 300,
   "b_examples_in_pool": [
     "House of 1000 Corpses",
