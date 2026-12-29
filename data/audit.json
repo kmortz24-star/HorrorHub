@@ -123,6 +123,8 @@
   "must_watch_missing": [],
   "must_watch_requested": 166,
   "must_watch_protected": 35,
+  "must_watch_protected_window": 60,
+  "must_watch_fixed_positions": 0,
   "must_watch_tier_counts": [
     35,
     76,

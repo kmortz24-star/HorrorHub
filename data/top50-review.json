@@ -1022,16 +1022,80 @@
   ],
   "must-watch": [
     {
-      "id": "tt0084787",
-      "title": "The Thing",
-      "year": 1982,
-      "rating": 8.079,
-      "votes": 8604,
-      "score": 0.9029,
+      "id": "tt0365748",
+      "title": "Shaun of the Dead",
+      "year": 2004,
+      "rating": 7.546,
+      "votes": 9979,
+      "score": 0.8545,
       "fit_evidence": [],
       "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-2",
-        "general:https://www.reddit.com/r/horror/comments/j318wd"
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-30"
+      ]
+    },
+    {
+      "id": "tt1591095",
+      "title": "Insidious",
+      "year": 2011,
+      "rating": 6.957,
+      "votes": 7867,
+      "score": 0.7936,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0116367",
+      "title": "From Dusk Till Dawn",
+      "year": 1996,
+      "rating": 7.052,
+      "votes": 6923,
+      "score": 0.7996,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt1457767",
+      "title": "The Conjuring",
+      "year": 2013,
+      "rating": 7.541,
+      "votes": 13444,
+      "score": 0.8806,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-19",
+        "general:https://www.reddit.com/r/horror/comments/ufqeyz"
+      ]
+    },
+    {
+      "id": "tt0077745",
+      "title": "Invasion of the Body Snatchers",
+      "year": 1978,
+      "rating": 7.218,
+      "votes": 1476,
+      "score": 0.7732,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0103919",
+      "title": "Candyman",
+      "year": 1992,
+      "rating": 6.678,
+      "votes": 1953,
+      "score": 0.7542,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0435625",
+      "title": "The Descent",
+      "year": 2005,
+      "rating": 6.992,
+      "votes": 4752,
+      "score": 0.8111,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-17"
       ]
     },
     {
@@ -1045,6 +1109,277 @@
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-3",
         "general:https://www.reddit.com/r/horror/comments/ufqeyz"
+      ]
+    },
+    {
+      "id": "tt15474916",
+      "title": "Smile",
+      "year": 2022,
+      "rating": 6.663,
+      "votes": 4492,
+      "score": 0.763,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0081505",
+      "title": "The Shining",
+      "year": 1980,
+      "rating": 8.198,
+      "votes": 19945,
+      "score": 0.9019,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-1"
+      ]
+    },
+    {
+      "id": "tt0185937",
+      "title": "The Blair Witch Project",
+      "year": 1999,
+      "rating": 6.364,
+      "votes": 5889,
+      "score": 0.8104,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-18",
+        "general:https://www.reddit.com/r/horror/comments/ufqeyz"
+      ]
+    },
+    {
+      "id": "tt0082533",
+      "title": "The Howling",
+      "year": 1981,
+      "rating": 6.6,
+      "votes": 957,
+      "score": 0.7343,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt1259521",
+      "title": "The Cabin in the Woods",
+      "year": 2012,
+      "rating": 6.676,
+      "votes": 9090,
+      "score": 0.8063,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-12"
+      ]
+    },
+    {
+      "id": "tt0083907",
+      "title": "The Evil Dead",
+      "year": 1983,
+      "rating": 7.256,
+      "votes": 4909,
+      "score": 0.8023,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0072271",
+      "title": "The Texas Chain Saw Massacre",
+      "year": 1974,
+      "rating": 7.29,
+      "votes": 4170,
+      "score": 0.8244,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-9"
+      ]
+    },
+    {
+      "id": "tt0105121",
+      "title": "The People Under the Stairs",
+      "year": 1991,
+      "rating": 6.578,
+      "votes": 830,
+      "score": 0.73,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0063350",
+      "title": "Night of the Living Dead",
+      "year": 1968,
+      "rating": 7.6,
+      "votes": 2944,
+      "score": 0.8457,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-27",
+        "b-editorial:https://www.slashfilm.com/2170054/best-b-horror-movies-ranked/"
+      ]
+    },
+    {
+      "id": "tt0070047",
+      "title": "The Exorcist",
+      "year": 1973,
+      "rating": 7.748,
+      "votes": 9165,
+      "score": 0.8639,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-6"
+      ]
+    },
+    {
+      "id": "tt0082010",
+      "title": "An American Werewolf in London",
+      "year": 1981,
+      "rating": 7.394,
+      "votes": 2912,
+      "score": 0.8215,
+      "fit_evidence": [],
+      "fan_sources": [
+        "general:https://www.reddit.com/r/horror/comments/ufqeyz"
+      ]
+    },
+    {
+      "id": "tt1465522",
+      "title": "Tucker and Dale vs. Evil",
+      "year": 2010,
+      "rating": 7.408,
+      "votes": 3449,
+      "score": 0.7984,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0084516",
+      "title": "Poltergeist",
+      "year": 1982,
+      "rating": 7.168,
+      "votes": 3584,
+      "score": 0.8152,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-39"
+      ]
+    },
+    {
+      "id": "tt0084787",
+      "title": "The Thing",
+      "year": 1982,
+      "rating": 8.079,
+      "votes": 8604,
+      "score": 0.9029,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-2",
+        "general:https://www.reddit.com/r/horror/comments/j318wd"
+      ]
+    },
+    {
+      "id": "tt1922777",
+      "title": "Sinister",
+      "year": 2012,
+      "rating": 6.874,
+      "votes": 6428,
+      "score": 0.8089,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-40"
+      ]
+    },
+    {
+      "id": "tt0324216",
+      "title": "The Texas Chainsaw Massacre",
+      "year": 2003,
+      "rating": 6.325,
+      "votes": 3108,
+      "score": 0.7464,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0063522",
+      "title": "Rosemary's Baby",
+      "year": 1968,
+      "rating": 7.817,
+      "votes": 4658,
+      "score": 0.8526,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-21"
+      ]
+    },
+    {
+      "id": "tt0074285",
+      "title": "Carrie",
+      "year": 1976,
+      "rating": 7.344,
+      "votes": 4691,
+      "score": 0.8296,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-34"
+      ]
+    },
+    {
+      "id": "tt0450278",
+      "title": "Hostel",
+      "year": 2006,
+      "rating": 6.0,
+      "votes": 4213,
+      "score": 0.7357,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0080516",
+      "title": "The Changeling",
+      "year": 1980,
+      "rating": 6.994,
+      "votes": 780,
+      "score": 0.7469,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt7349950",
+      "title": "IT Chapter Two",
+      "year": 2019,
+      "rating": 6.823,
+      "votes": 10103,
+      "score": 0.7889,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0387564",
+      "title": "Saw",
+      "year": 2004,
+      "rating": 7.429,
+      "votes": 10642,
+      "score": 0.85,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-31"
+      ]
+    },
+    {
+      "id": "tt0464141",
+      "title": "The Orphanage",
+      "year": 2007,
+      "rating": 7.225,
+      "votes": 3311,
+      "score": 0.7898,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt7784604",
+      "title": "Hereditary",
+      "year": 2018,
+      "rating": 7.296,
+      "votes": 9265,
+      "score": 0.8349,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-5"
       ]
     },
     {
@@ -1062,113 +1397,134 @@
       ]
     },
     {
-      "id": "tt0070047",
-      "title": "The Exorcist",
-      "year": 1973,
-      "rating": 7.748,
-      "votes": 9165,
-      "score": 0.8639,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-6"
-      ]
-    },
-    {
-      "id": "tt0081505",
-      "title": "The Shining",
-      "year": 1980,
-      "rating": 8.198,
-      "votes": 19945,
-      "score": 0.9019,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-1"
-      ]
-    },
-    {
-      "id": "tt0087800",
-      "title": "A Nightmare on Elm Street",
-      "year": 1984,
-      "rating": 7.4,
-      "votes": 6166,
-      "score": 0.8383,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-15"
-      ]
-    },
-    {
-      "id": "tt0072271",
-      "title": "The Texas Chain Saw Massacre",
-      "year": 1974,
-      "rating": 7.29,
-      "votes": 4170,
-      "score": 0.8244,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-9"
-      ]
-    },
-    {
-      "id": "tt0078748",
-      "title": "Alien",
+      "id": "tt0078767",
+      "title": "The Amityville Horror",
       "year": 1979,
-      "rating": 8.178,
-      "votes": 17393,
-      "score": 0.8982,
+      "rating": 6.293,
+      "votes": 1107,
+      "score": 0.7236,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt2321549",
+      "title": "The Babadook",
+      "year": 2014,
+      "rating": 6.537,
+      "votes": 6712,
+      "score": 0.7924,
       "fit_evidence": [],
       "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-4"
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-23"
       ]
     },
     {
-      "id": "tt0054215",
-      "title": "Psycho",
-      "year": 1960,
-      "rating": 8.401,
-      "votes": 11601,
-      "score": 0.9011,
+      "id": "tt0395584",
+      "title": "The Devil's Rejects",
+      "year": 2005,
+      "rating": 6.719,
+      "votes": 1651,
+      "score": 0.7508,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt3387648",
+      "title": "The Taking of Deborah Logan",
+      "year": 2014,
+      "rating": 6.552,
+      "votes": 1609,
+      "score": 0.7387,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt8772262",
+      "title": "Midsommar",
+      "year": 2019,
+      "rating": 7.1,
+      "votes": 8801,
+      "score": 0.7998,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0093437",
+      "title": "The Lost Boys",
+      "year": 1987,
+      "rating": 7.121,
+      "votes": 2491,
+      "score": 0.7808,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0114369",
+      "title": "Se7en",
+      "year": 1995,
+      "rating": 8.383,
+      "votes": 24563,
+      "score": 0.9153,
       "fit_evidence": [],
       "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-20"
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-33"
       ]
     },
     {
-      "id": "tt1457767",
-      "title": "The Conjuring",
-      "year": 2013,
-      "rating": 7.541,
-      "votes": 13444,
-      "score": 0.8806,
+      "id": "tt1038988",
+      "title": "[REC]",
+      "year": 2007,
+      "rating": 7.236,
+      "votes": 5196,
+      "score": 0.8242,
       "fit_evidence": [],
       "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-19",
-        "general:https://www.reddit.com/r/horror/comments/ufqeyz"
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-35"
       ]
     },
     {
-      "id": "tt0102926",
-      "title": "The Silence of the Lambs",
-      "year": 1991,
-      "rating": 8.3,
-      "votes": 19125,
-      "score": 0.9301,
+      "id": "tt0195714",
+      "title": "Final Destination",
+      "year": 2000,
+      "rating": 6.657,
+      "votes": 7230,
+      "score": 0.781,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt1396484",
+      "title": "IT",
+      "year": 2017,
+      "rating": 7.2,
+      "votes": 21067,
+      "score": 0.8469,
       "fit_evidence": [],
       "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-11",
-        "general:https://www.reddit.com/r/horror/comments/ufqeyz"
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-24"
       ]
     },
     {
-      "id": "tt0185937",
-      "title": "The Blair Witch Project",
-      "year": 1999,
-      "rating": 6.364,
-      "votes": 5889,
-      "score": 0.8104,
+      "id": "tt0092991",
+      "title": "Evil Dead II",
+      "year": 1987,
+      "rating": 7.531,
+      "votes": 3810,
+      "score": 0.8342,
       "fit_evidence": [],
       "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-18",
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-22"
+      ]
+    },
+    {
+      "id": "tt7798634",
+      "title": "Ready or Not",
+      "year": 2019,
+      "rating": 7.087,
+      "votes": 6161,
+      "score": 0.8157,
+      "fit_evidence": [],
+      "fan_sources": [
         "general:https://www.reddit.com/r/horror/comments/ufqeyz"
       ]
     },
@@ -1186,52 +1542,6 @@
       ]
     },
     {
-      "id": "tt0387564",
-      "title": "Saw",
-      "year": 2004,
-      "rating": 7.429,
-      "votes": 10642,
-      "score": 0.85,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-31"
-      ]
-    },
-    {
-      "id": "tt0080761",
-      "title": "Friday the 13th",
-      "year": 1980,
-      "rating": 6.4,
-      "votes": 3677,
-      "score": 0.7784,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-37"
-      ]
-    },
-    {
-      "id": "tt1396484",
-      "title": "IT",
-      "year": 2017,
-      "rating": 7.2,
-      "votes": 21067,
-      "score": 0.8469,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-24"
-      ]
-    },
-    {
-      "id": "tt0083907",
-      "title": "The Evil Dead",
-      "year": 1983,
-      "rating": 7.256,
-      "votes": 4909,
-      "score": 0.8023,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
       "id": "tt0289043",
       "title": "28 Days Later",
       "year": 2002,
@@ -1241,79 +1551,6 @@
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-16"
-      ]
-    },
-    {
-      "id": "tt0063350",
-      "title": "Night of the Living Dead",
-      "year": 1968,
-      "rating": 7.6,
-      "votes": 2944,
-      "score": 0.8457,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-27",
-        "b-editorial:https://www.slashfilm.com/2170054/best-b-horror-movies-ranked/"
-      ]
-    },
-    {
-      "id": "tt7784604",
-      "title": "Hereditary",
-      "year": 2018,
-      "rating": 7.296,
-      "votes": 9265,
-      "score": 0.8349,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-5"
-      ]
-    },
-    {
-      "id": "tt0298130",
-      "title": "The Ring",
-      "year": 2002,
-      "rating": 6.712,
-      "votes": 7068,
-      "score": 0.8069,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-36"
-      ]
-    },
-    {
-      "id": "tt0073195",
-      "title": "Jaws",
-      "year": 1975,
-      "rating": 7.7,
-      "votes": 12206,
-      "score": 0.8674,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-28"
-      ]
-    },
-    {
-      "id": "tt0084516",
-      "title": "Poltergeist",
-      "year": 1982,
-      "rating": 7.168,
-      "votes": 3584,
-      "score": 0.8152,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-39"
-      ]
-    },
-    {
-      "id": "tt0074285",
-      "title": "Carrie",
-      "year": 1976,
-      "rating": 7.344,
-      "votes": 4691,
-      "score": 0.8296,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-34"
       ]
     },
     {
@@ -1329,280 +1566,29 @@
       ]
     },
     {
-      "id": "tt0091064",
-      "title": "The Fly",
-      "year": 1986,
-      "rating": 7.457,
-      "votes": 5353,
-      "score": 0.838,
+      "id": "tt0080761",
+      "title": "Friday the 13th",
+      "year": 1980,
+      "rating": 6.4,
+      "votes": 3677,
+      "score": 0.7784,
       "fit_evidence": [],
       "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-32"
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-37"
       ]
     },
     {
-      "id": "tt0435625",
-      "title": "The Descent",
-      "year": 2005,
-      "rating": 6.992,
-      "votes": 4752,
-      "score": 0.8111,
+      "id": "tt0102926",
+      "title": "The Silence of the Lambs",
+      "year": 1991,
+      "rating": 8.3,
+      "votes": 19125,
+      "score": 0.9301,
       "fit_evidence": [],
       "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-17"
-      ]
-    },
-    {
-      "id": "tt0077402",
-      "title": "Dawn of the Dead",
-      "year": 1978,
-      "rating": 7.5,
-      "votes": 2463,
-      "score": 0.8228,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-38"
-      ]
-    },
-    {
-      "id": "tt0092991",
-      "title": "Evil Dead II",
-      "year": 1987,
-      "rating": 7.531,
-      "votes": 3810,
-      "score": 0.8342,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-22"
-      ]
-    },
-    {
-      "id": "tt0365748",
-      "title": "Shaun of the Dead",
-      "year": 2004,
-      "rating": 7.546,
-      "votes": 9979,
-      "score": 0.8545,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-30"
-      ]
-    },
-    {
-      "id": "tt1922777",
-      "title": "Sinister",
-      "year": 2012,
-      "rating": 6.874,
-      "votes": 6428,
-      "score": 0.8089,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-40"
-      ]
-    },
-    {
-      "id": "tt0063522",
-      "title": "Rosemary's Baby",
-      "year": 1968,
-      "rating": 7.817,
-      "votes": 4658,
-      "score": 0.8526,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-21"
-      ]
-    },
-    {
-      "id": "tt1259521",
-      "title": "The Cabin in the Woods",
-      "year": 2012,
-      "rating": 6.676,
-      "votes": 9090,
-      "score": 0.8063,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-12"
-      ]
-    },
-    {
-      "id": "tt0082010",
-      "title": "An American Werewolf in London",
-      "year": 1981,
-      "rating": 7.394,
-      "votes": 2912,
-      "score": 0.8215,
-      "fit_evidence": [],
-      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-11",
         "general:https://www.reddit.com/r/horror/comments/ufqeyz"
       ]
-    },
-    {
-      "id": "tt1038988",
-      "title": "[REC]",
-      "year": 2007,
-      "rating": 7.236,
-      "votes": 5196,
-      "score": 0.8242,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-35"
-      ]
-    },
-    {
-      "id": "tt0235198",
-      "title": "Audition",
-      "year": 2000,
-      "rating": 7.101,
-      "votes": 1935,
-      "score": 0.7741,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0862856",
-      "title": "Trick 'r Treat",
-      "year": 2007,
-      "rating": 6.995,
-      "votes": 2239,
-      "score": 0.794,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-29"
-      ]
-    },
-    {
-      "id": "tt10638522",
-      "title": "Talk to Me",
-      "year": 2023,
-      "rating": 7.1,
-      "votes": 4201,
-      "score": 0.7825,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0115963",
-      "title": "The Craft",
-      "year": 1996,
-      "rating": 6.778,
-      "votes": 2216,
-      "score": 0.7618,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt3387648",
-      "title": "The Taking of Deborah Logan",
-      "year": 2014,
-      "rating": 6.552,
-      "votes": 1609,
-      "score": 0.7387,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0119081",
-      "title": "Event Horizon",
-      "year": 1997,
-      "rating": 6.598,
-      "votes": 3643,
-      "score": 0.7638,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0464141",
-      "title": "The Orphanage",
-      "year": 2007,
-      "rating": 7.225,
-      "votes": 3311,
-      "score": 0.7898,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt15791034",
-      "title": "Barbarian",
-      "year": 2022,
-      "rating": 6.888,
-      "votes": 3840,
-      "score": 0.7706,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0114369",
-      "title": "Se7en",
-      "year": 1995,
-      "rating": 8.383,
-      "votes": 24563,
-      "score": 0.9153,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-33"
-      ]
-    },
-    {
-      "id": "tt0080516",
-      "title": "The Changeling",
-      "year": 1980,
-      "rating": 6.994,
-      "votes": 780,
-      "score": 0.7469,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0100157",
-      "title": "Misery",
-      "year": 1990,
-      "rating": 7.754,
-      "votes": 5625,
-      "score": 0.8297,
-      "fit_evidence": [],
-      "fan_sources": [
-        "editorial-must-watch"
-      ]
-    },
-    {
-      "id": "tt0120082",
-      "title": "Scream 2",
-      "year": 1997,
-      "rating": 6.5,
-      "votes": 5071,
-      "score": 0.7659,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0455407",
-      "title": "The Crazies",
-      "year": 2010,
-      "rating": 6.315,
-      "votes": 2438,
-      "score": 0.738,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0363547",
-      "title": "Dawn of the Dead",
-      "year": 2004,
-      "rating": 7.098,
-      "votes": 4903,
-      "score": 0.7933,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0106308",
-      "title": "Army of Darkness",
-      "year": 1992,
-      "rating": 7.249,
-      "votes": 3826,
-      "score": 0.7966,
-      "fit_evidence": [],
-      "fan_sources": []
     }
   ],
   "horror-series": [
