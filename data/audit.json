@@ -28,11 +28,11 @@
   "counts": {
     "new-trending": 82,
     "daily-shuffle": 250,
-    "must-watch": 162,
+    "must-watch": 159,
     "horror-series": 137,
     "pre-1970": 200,
     "1970-1994": 450,
-    "1995-2009": 438,
+    "1995-2009": 439,
     "2010-present": 650,
     "b-horror": 300,
     "franchises": 198,
@@ -44,8 +44,8 @@
     "sci-fi-horror": 300,
     "zombies": 144,
     "thriller-mystery": 400,
-    "comedy-horror": 300,
     "psychological": 137,
+    "comedy-horror": 300,
     "family-halloween": 124
   },
   "b_fan_or_editorial": 44,
@@ -117,12 +117,12 @@
   "b_daily_lower75_count": 5,
   "must_watch_admission": "curated_essentials",
   "must_watch_missing": [],
-  "must_watch_requested": 162,
+  "must_watch_requested": 159,
   "must_watch_protected": 35,
   "must_watch_tier_counts": [
     35,
-    70,
-    57
+    73,
+    51
   ],
   "new_trending_max_age_days": 183,
   "new_trending_target": 100,
