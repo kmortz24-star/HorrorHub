@@ -88,7 +88,7 @@ def blocked_horror_title(x):
     return x["id"] in GLOBAL_EXCLUDE or any("demon slayer" in t or "kimetsu no yaiba" in t or t.startswith(("naruto","neon genesis evangelion","the end of evangelion")) or t in {"come and see","ninja scroll"} for t in names)
 def family_only(x):
     g=set(x.get("genres",[]))
-    return x["id"]=="tt1142977" or (x["type"]=="movie" and {16,10751}.issubset(g))
+    return norm(x["title"]).startswith("scooby doo") or x["id"]=="tt1142977" or (x["type"]=="movie" and {16,10751}.issubset(g))
 def feature_eligible(x):
     if x["type"]!="movie":return True
     if (x.get("runtime") or 0)<60:return False
@@ -134,7 +134,7 @@ ROW_DENY={
 "gore":"dawn of the dead|night of the living dead|day of the dead|land of the dead|return of the living dead|the return of the living dead|zombieland|resident evil|the faculty|split|black swan|eraserhead|ready or not|the descent|silent hill|talk to me|backrooms|clayface|ravenous|smile|possession",
 "found-footage":"talk to me|backrooms|exit 8|pulse|vacancy|the endless|good boy|the cleansing hour",
 "slasher":"suspiria|the black phone|black phone 2|the burbs|final destination|final destination 2|final destination 3|final destination 5|final destination bloodlines|the final destination|m3gan",
-"zombies":"the evil dead|evil dead|evil dead ii|evil dead rise|evil dead burn|the wailing|suspiria",
+"zombies":"the evil dead|evil dead|evil dead ii|evil dead rise|evil dead burn|the wailing|suspiria|slither|shivers|the stuff|ravenous|the bay",
 "psychological":"a quiet place|a quiet place part ii|a quiet place day one|nope",
 "sci-fi-horror":"blade|blade ii|the rocky horror picture show|eraserhead",
 "thriller-mystery":"halloween|a nightmare on elm street|train to busan|hellraiser|friday the 13th|28 days later|a quiet place part ii|the blair witch project|the conjuring",
@@ -178,7 +178,7 @@ def kw_thriller(x):
 def family_fit(x):
     t=norm(x["title"]);g=set(x.get("genres",[]))
     if row_denied(x,"family-halloween"):return 0
-    if t in ROW_KEEP["family-halloween"].split("|"):return 1
+    if t in ROW_KEEP["family-halloween"].split("|") or t.startswith("scooby doo"):return 1
     if 10751 not in g:return 0
     kw={norm(v) for v in x.get("keywords",[])}
     p,h=match_terms(x,"halloween|haunted house|witch|ghost|vampire|werewolf|spooky|trick or treat|frankenstein|scooby doo")
@@ -218,7 +218,7 @@ def classify(x):
             gf,h=genre_fit(x,key,terms)
             if gf:
                 fit[key]=gf;why[key]=h
-        if 878 in g and t not in EXCLUDE["sci-fi-horror"] and not row_denied(x,"sci-fi-horror"):fit["sci-fi-horror"]=.95
+        if 878 in g and t not in EXCLUDE["sci-fi-horror"] and not row_denied(x,"sci-fi-horror") and "zombies" not in fit and not t.startswith("resident evil"):fit["sci-fi-horror"]=.95
         if 35 in g:fit["comedy-horror"]=.95
         if (53 in g or 9648 in g) and not row_denied(x,"thriller-mystery"):fit["thriller-mystery"]=.88 if 9648 in g or kw_thriller(x) else .65
         if x.get("collection"):fit["franchises"]=.95
@@ -466,6 +466,7 @@ def main():
         (out/"category-review"/(k+".json")).write_text(json.dumps([{"title":x["title"],"id":x["id"],"year":yr(x),"rating":x["vote_average"],"votes":x["vote_count"],"genres":x.get("genres",[]),"fit":x["fits"].get(k,0),"evidence":x["fit_evidence"].get(k,[])} for x in row],ensure_ascii=False,separators=(",",":")))
     assert not any(row_denied(x,k) for k,row in rows.items() for x in row if k in ROW_DENY)
     assert all(genre_fit(x,"gore",TERMS["gore"])[0]>0 for x in rows["gore"])
+    assert not ({x["id"] for x in rows["zombies"]} & {x["id"] for x in rows["sci-fi-horror"]})
     (out/"franchise-review.json").write_text(json.dumps({"groups":franchise_groups,"omitted_incomplete_groups":franchise_missing},ensure_ascii=False,indent=2))
     (out/"must-watch-full-review.json").write_text(json.dumps([{"id":x["id"],"title":x["title"],"year":yr(x),"rating":x["vote_average"]} for x in must],ensure_ascii=False,indent=2))
     (out/"top50-review.json").write_text(json.dumps(preview,ensure_ascii=False,indent=2))
