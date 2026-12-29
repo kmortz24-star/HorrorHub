@@ -234,10 +234,10 @@
     "rating": 6.778
   },
   {
-    "id": "tt8119752",
-    "title": "Gonjiam: Haunted Asylum",
-    "year": 2018,
-    "rating": 7.284
+    "id": "tt3387648",
+    "title": "The Taking of Deborah Logan",
+    "year": 2014,
+    "rating": 6.552
   },
   {
     "id": "tt0119081",
@@ -282,10 +282,10 @@
     "rating": 6.5
   },
   {
-    "id": "tt0106308",
-    "title": "Army of Darkness",
-    "year": 1992,
-    "rating": 7.249
+    "id": "tt0455407",
+    "title": "The Crazies",
+    "year": 2010,
+    "rating": 6.315
   },
   {
     "id": "tt0363547",
@@ -294,10 +294,10 @@
     "rating": 7.098
   },
   {
-    "id": "tt1778304",
-    "title": "Paranormal Activity 3",
-    "year": 2011,
-    "rating": 5.921
+    "id": "tt0106308",
+    "title": "Army of Darkness",
+    "year": 1992,
+    "rating": 7.249
   },
   {
     "id": "tt0364385",
@@ -384,10 +384,10 @@
     "rating": 7.539
   },
   {
-    "id": "tt1536044",
-    "title": "Paranormal Activity 2",
-    "year": 2010,
-    "rating": 5.797
+    "id": "tt5638642",
+    "title": "The Ritual",
+    "year": 2017,
+    "rating": 6.318
   },
   {
     "id": "tt0087363",
@@ -420,10 +420,10 @@
     "rating": 6.845
   },
   {
-    "id": "tt1703199",
-    "title": "Grave Encounters",
-    "year": 2011,
-    "rating": 6.348
+    "id": "tt37287335",
+    "title": "Obsession",
+    "year": 2026,
+    "rating": 8.128
   },
   {
     "id": "tt0454841",
@@ -444,16 +444,16 @@
     "rating": 6.676
   },
   {
-    "id": "tt7349950",
-    "title": "IT Chapter Two",
-    "year": 2019,
-    "rating": 6.823
+    "id": "tt1778304",
+    "title": "Paranormal Activity 3",
+    "year": 2011,
+    "rating": 5.921
   },
   {
-    "id": "tt0119345",
-    "title": "I Know What You Did Last Summer",
-    "year": 1997,
-    "rating": 5.977
+    "id": "tt8119752",
+    "title": "Gonjiam: Haunted Asylum",
+    "year": 2018,
+    "rating": 7.284
   },
   {
     "id": "tt0077745",
@@ -486,10 +486,10 @@
     "rating": 7.073
   },
   {
-    "id": "tt3387648",
-    "title": "The Taking of Deborah Logan",
-    "year": 2014,
-    "rating": 6.552
+    "id": "tt1703199",
+    "title": "Grave Encounters",
+    "year": 2011,
+    "rating": 6.348
   },
   {
     "id": "tt1051906",
@@ -594,6 +594,12 @@
     "rating": 6.657
   },
   {
+    "id": "tt0119345",
+    "title": "I Know What You Did Last Summer",
+    "year": 1997,
+    "rating": 5.977
+  },
+  {
     "id": "tt0080749",
     "title": "The Fog",
     "year": 1980,
@@ -606,6 +612,12 @@
     "rating": 6.7
   },
   {
+    "id": "tt7349950",
+    "title": "IT Chapter Two",
+    "year": 2019,
+    "rating": 6.823
+  },
+  {
     "id": "tt0324216",
     "title": "The Texas Chainsaw Massacre",
     "year": 2003,
@@ -616,6 +628,12 @@
     "title": "Paranormal Activity",
     "year": 2009,
     "rating": 6.062
+  },
+  {
+    "id": "tt1536044",
+    "title": "Paranormal Activity 2",
+    "year": 2010,
+    "rating": 5.797
   },
   {
     "id": "tt0884328",
@@ -648,100 +666,10 @@
     "rating": 7.408
   },
   {
-    "id": "tt0034398",
-    "title": "The Wolf Man",
-    "year": 1941,
-    "rating": 7.022
-  },
-  {
-    "id": "tt0021884",
-    "title": "Frankenstein",
-    "year": 1931,
-    "rating": 7.46
-  },
-  {
-    "id": "tt0338095",
-    "title": "High Tension",
-    "year": 2003,
-    "rating": 6.8
-  },
-  {
-    "id": "tt0075005",
-    "title": "The Omen",
-    "year": 1976,
-    "rating": 7.399
-  },
-  {
-    "id": "tt4062536",
-    "title": "Green Room",
+    "id": "tt5022702",
+    "title": "Hush",
     "year": 2016,
-    "rating": 6.725
-  },
-  {
-    "id": "tt10403420",
-    "title": "Terrifier 2",
-    "year": 2022,
-    "rating": 6.645
-  },
-  {
-    "id": "tt0057129",
-    "title": "The Haunting",
-    "year": 1963,
-    "rating": 7.099
-  },
-  {
-    "id": "tt1060277",
-    "title": "Cloverfield",
-    "year": 2008,
-    "rating": 6.7
-  },
-  {
-    "id": "tt26470109",
-    "title": "Oddity",
-    "year": 2024,
-    "rating": 6.714
-  },
-  {
-    "id": "tt4267026",
-    "title": "Hell House LLC",
-    "year": 2015,
-    "rating": 6.488
-  },
-  {
-    "id": "tt4281724",
-    "title": "Terrifier",
-    "year": 2018,
-    "rating": 6.283
-  },
-  {
-    "id": "tt0034587",
-    "title": "Cat People",
-    "year": 1942,
-    "rating": 6.91
-  },
-  {
-    "id": "tt0389722",
-    "title": "30 Days of Night",
-    "year": 2007,
-    "rating": 6.45
-  },
-  {
-    "id": "tt0947798",
-    "title": "Black Swan",
-    "year": 2010,
-    "rating": 7.686
-  },
-  {
-    "id": "tt13560574",
-    "title": "X",
-    "year": 2022,
-    "rating": 6.685
-  },
-  {
-    "id": "tt2388715",
-    "title": "Oculus",
-    "year": 2014,
-    "rating": 6.499
+    "rating": 6.723
   },
   {
     "id": "tt3567288",
@@ -750,70 +678,34 @@
     "rating": 6.316
   },
   {
+    "id": "tt26470109",
+    "title": "Oddity",
+    "year": 2024,
+    "rating": 6.714
+  },
+  {
+    "id": "tt0338095",
+    "title": "High Tension",
+    "year": 2003,
+    "rating": 6.8
+  },
+  {
+    "id": "tt0389722",
+    "title": "30 Days of Night",
+    "year": 2007,
+    "rating": 6.45
+  },
+  {
+    "id": "tt10403420",
+    "title": "Terrifier 2",
+    "year": 2022,
+    "rating": 6.645
+  },
+  {
     "id": "tt7144666",
     "title": "The Black Phone",
     "year": 2022,
     "rating": 7.491
-  },
-  {
-    "id": "tt0076786",
-    "title": "Suspiria",
-    "year": 1977,
-    "rating": 7.436
-  },
-  {
-    "id": "tt5022702",
-    "title": "Hush",
-    "year": 2016,
-    "rating": 6.723
-  },
-  {
-    "id": "tt16300962",
-    "title": "When Evil Lurks",
-    "year": 2023,
-    "rating": 7.152
-  },
-  {
-    "id": "tt0251736",
-    "title": "House of 1000 Corpses",
-    "year": 2003,
-    "rating": 6.2
-  },
-  {
-    "id": "tt0054167",
-    "title": "Peeping Tom",
-    "year": 1960,
-    "rating": 7.441
-  },
-  {
-    "id": "tt0256009",
-    "title": "The Devil's Backbone",
-    "year": 2001,
-    "rating": 7.306
-  },
-  {
-    "id": "tt0070917",
-    "title": "The Wicker Man",
-    "year": 1973,
-    "rating": 7.329
-  },
-  {
-    "id": "tt0439815",
-    "title": "Slither",
-    "year": 2006,
-    "rating": 6.548
-  },
-  {
-    "id": "tt4160708",
-    "title": "Don't Breathe",
-    "year": 2016,
-    "rating": 7.018
-  },
-  {
-    "id": "tt18412256",
-    "title": "Alien: Romulus",
-    "year": 2024,
-    "rating": 7.2
   },
   {
     "id": "tt1156398",
@@ -828,10 +720,64 @@
     "rating": 7.401
   },
   {
-    "id": "tt17526714",
-    "title": "The Substance",
+    "id": "tt4281724",
+    "title": "Terrifier",
+    "year": 2018,
+    "rating": 6.283
+  },
+  {
+    "id": "tt0057129",
+    "title": "The Haunting",
+    "year": 1963,
+    "rating": 7.099
+  },
+  {
+    "id": "tt2388715",
+    "title": "Oculus",
+    "year": 2014,
+    "rating": 6.499
+  },
+  {
+    "id": "tt0054167",
+    "title": "Peeping Tom",
+    "year": 1960,
+    "rating": 7.441
+  },
+  {
+    "id": "tt10229558",
+    "title": "The Dark and the Wicked",
+    "year": 2020,
+    "rating": 6.123
+  },
+  {
+    "id": "tt1060277",
+    "title": "Cloverfield",
+    "year": 2008,
+    "rating": 6.7
+  },
+  {
+    "id": "tt16300962",
+    "title": "When Evil Lurks",
+    "year": 2023,
+    "rating": 7.152
+  },
+  {
+    "id": "tt18412256",
+    "title": "Alien: Romulus",
     "year": 2024,
-    "rating": 7.133
+    "rating": 7.2
+  },
+  {
+    "id": "tt13560574",
+    "title": "X",
+    "year": 2022,
+    "rating": 6.685
+  },
+  {
+    "id": "tt0070917",
+    "title": "The Wicker Man",
+    "year": 1973,
+    "rating": 7.329
   },
   {
     "id": "tt4954522",
@@ -840,16 +786,106 @@
     "rating": 7.021
   },
   {
-    "id": "tt0404032",
-    "title": "The Exorcism of Emily Rose",
-    "year": 2005,
-    "rating": 6.605
+    "id": "tt4062536",
+    "title": "Green Room",
+    "year": 2016,
+    "rating": 6.725
+  },
+  {
+    "id": "tt5215952",
+    "title": "The Wailing",
+    "year": 2016,
+    "rating": 7.401
+  },
+  {
+    "id": "tt0439815",
+    "title": "Slither",
+    "year": 2006,
+    "rating": 6.548
+  },
+  {
+    "id": "tt0075005",
+    "title": "The Omen",
+    "year": 1976,
+    "rating": 7.399
+  },
+  {
+    "id": "tt0251736",
+    "title": "House of 1000 Corpses",
+    "year": 2003,
+    "rating": 6.2
+  },
+  {
+    "id": "tt26581740",
+    "title": "Weapons",
+    "year": 2025,
+    "rating": 7.245
+  },
+  {
+    "id": "tt0256009",
+    "title": "The Devil's Backbone",
+    "year": 2001,
+    "rating": 7.306
+  },
+  {
+    "id": "tt0021884",
+    "title": "Frankenstein",
+    "year": 1931,
+    "rating": 7.46
+  },
+  {
+    "id": "tt4267026",
+    "title": "Hell House LLC",
+    "year": 2015,
+    "rating": 6.488
+  },
+  {
+    "id": "tt17526714",
+    "title": "The Substance",
+    "year": 2024,
+    "rating": 7.133
+  },
+  {
+    "id": "tt4160708",
+    "title": "Don't Breathe",
+    "year": 2016,
+    "rating": 7.018
+  },
+  {
+    "id": "tt0034398",
+    "title": "The Wolf Man",
+    "year": 1941,
+    "rating": 7.022
+  },
+  {
+    "id": "tt0076786",
+    "title": "Suspiria",
+    "year": 1977,
+    "rating": 7.436
+  },
+  {
+    "id": "tt0034587",
+    "title": "Cat People",
+    "year": 1942,
+    "rating": 6.91
   },
   {
     "id": "tt0090190",
     "title": "The Toxic Avenger",
     "year": 1984,
     "rating": 6.258
+  },
+  {
+    "id": "tt0404032",
+    "title": "The Exorcism of Emily Rose",
+    "year": 2005,
+    "rating": 6.605
+  },
+  {
+    "id": "tt0947798",
+    "title": "Black Swan",
+    "year": 2010,
+    "rating": 7.686
   },
   {
     "id": "tt14966898",
@@ -918,16 +954,22 @@
     "rating": 6.976
   },
   {
+    "id": "tt0065143",
+    "title": "The Bird with the Crystal Plumage",
+    "year": 1970,
+    "rating": 7.139
+  },
+  {
     "id": "tt3289956",
     "title": "The Autopsy of Jane Doe",
     "year": 2016,
     "rating": 6.855
   },
   {
-    "id": "tt0065143",
-    "title": "The Bird with the Crystal Plumage",
-    "year": 1970,
-    "rating": 7.139
+    "id": "tt9731534",
+    "title": "The Night House",
+    "year": 2021,
+    "rating": 6.549
   },
   {
     "id": "tt1029234",

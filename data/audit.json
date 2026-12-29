@@ -32,7 +32,7 @@
   "counts": {
     "new-trending": 82,
     "daily-shuffle": 250,
-    "must-watch": 159,
+    "must-watch": 166,
     "horror-series": 137,
     "pre-1970": 200,
     "1970-1994": 450,
@@ -121,12 +121,12 @@
   "b_daily_lower75_count": 5,
   "must_watch_admission": "curated_essentials",
   "must_watch_missing": [],
-  "must_watch_requested": 159,
+  "must_watch_requested": 166,
   "must_watch_protected": 35,
   "must_watch_tier_counts": [
     35,
-    73,
-    51
+    76,
+    55
   ],
   "new_trending_max_age_days": 183,
   "new_trending_target": 100,

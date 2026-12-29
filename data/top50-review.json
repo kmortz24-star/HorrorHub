@@ -441,6 +441,16 @@
       "fan_sources": []
     },
     {
+      "id": "tt32268691",
+      "title": "Onslaught",
+      "year": 2026,
+      "rating": 5.845,
+      "votes": 238,
+      "score": 0.6618,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
       "id": "tt35180305",
       "title": "Last Chance Motel",
       "year": 2026,
@@ -457,16 +467,6 @@
       "rating": 7.667,
       "votes": 6,
       "score": 0.5944,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt32268691",
-      "title": "Onslaught",
-      "year": 2026,
-      "rating": 5.809,
-      "votes": 236,
-      "score": 0.6603,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1491,12 +1491,12 @@
       "fan_sources": []
     },
     {
-      "id": "tt8119752",
-      "title": "Gonjiam: Haunted Asylum",
-      "year": 2018,
-      "rating": 7.284,
-      "votes": 1110,
-      "score": 0.7623,
+      "id": "tt3387648",
+      "title": "The Taking of Deborah Logan",
+      "year": 2014,
+      "rating": 6.552,
+      "votes": 1609,
+      "score": 0.7387,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1575,12 +1575,12 @@
       "fan_sources": []
     },
     {
-      "id": "tt0106308",
-      "title": "Army of Darkness",
-      "year": 1992,
-      "rating": 7.249,
-      "votes": 3826,
-      "score": 0.7966,
+      "id": "tt0455407",
+      "title": "The Crazies",
+      "year": 2010,
+      "rating": 6.315,
+      "votes": 2438,
+      "score": 0.738,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1595,12 +1595,12 @@
       "fan_sources": []
     },
     {
-      "id": "tt1778304",
-      "title": "Paranormal Activity 3",
-      "year": 2011,
-      "rating": 5.921,
-      "votes": 2503,
-      "score": 0.7192,
+      "id": "tt0106308",
+      "title": "Army of Darkness",
+      "year": 1992,
+      "rating": 7.249,
+      "votes": 3826,
+      "score": 0.7966,
       "fit_evidence": [],
       "fan_sources": []
     }
