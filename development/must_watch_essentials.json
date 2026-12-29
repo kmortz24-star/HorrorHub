@@ -1,5 +1,5 @@
 {
-  "description": "Hand-curated essentials for Kevin's Horror Hub. Fixed first 35; remaining admitted titles rotate weekly. No automatic filler. Older classics restricted to a few iconic films. Editorial choices, not claims of universal fan consensus.",
+  "description": "Curated Must Watch: top 35 essentials fixed; ranks 36-100 strong accessible horror and established favorites; remainder niche, historical or cult favorites and newer standouts. Shuffle weekly within tiers, not between tiers. No automatic filler. User examples are tentative, not a blanket exclusion.",
   "protected_count": 35,
   "titles": [
     [
@@ -155,10 +155,6 @@
       2000
     ],
     [
-      "The Omen",
-      1976
-    ],
-    [
       "Train to Busan",
       2016
     ],
@@ -203,20 +199,12 @@
       2006
     ],
     [
-      "Suspiria",
-      1977
-    ],
-    [
       "The Return of the Living Dead",
       1985
     ],
     [
       "The Lost Boys",
       1987
-    ],
-    [
-      "The Wicker Man",
-      1973
     ],
     [
       "The Others",
@@ -319,6 +307,258 @@
       2002
     ],
     [
+      "Let the Right One In",
+      2008
+    ],
+    [
+      "The Birds",
+      1963
+    ],
+    [
+      "Invasion of the Body Snatchers",
+      1978
+    ],
+    [
+      "The Blob",
+      1988
+    ],
+    [
+      "The Changeling",
+      1980
+    ],
+    [
+      "The Amityville Horror",
+      1979
+    ],
+    [
+      "Re-Animator",
+      1985
+    ],
+    [
+      "Killer Klowns from Outer Space",
+      1988
+    ],
+    [
+      "Pet Sematary",
+      1989
+    ],
+    [
+      "Gremlins",
+      1984
+    ],
+    [
+      "Fright Night",
+      1985
+    ],
+    [
+      "Creepshow",
+      1982
+    ],
+    [
+      "The Fog",
+      1980
+    ],
+    [
+      "The Howling",
+      1981
+    ],
+    [
+      "Near Dark",
+      1987
+    ],
+    [
+      "The People Under the Stairs",
+      1991
+    ],
+    [
+      "From Dusk Till Dawn",
+      1996
+    ],
+    [
+      "Event Horizon",
+      1997
+    ],
+    [
+      "The Faculty",
+      1998
+    ],
+    [
+      "Audition",
+      1999
+    ],
+    [
+      "Sleepy Hollow",
+      1999
+    ],
+    [
+      "The Craft",
+      1996
+    ],
+    [
+      "Urban Legend",
+      1998
+    ],
+    [
+      "I Know What You Did Last Summer",
+      1997
+    ],
+    [
+      "Ginger Snaps",
+      2000
+    ],
+    [
+      "American Psycho",
+      2000
+    ],
+    [
+      "Jeepers Creepers",
+      2001
+    ],
+    [
+      "The Devil's Backbone",
+      2001
+    ],
+    [
+      "Wrong Turn",
+      2003
+    ],
+    [
+      "House of 1000 Corpses",
+      2003
+    ],
+    [
+      "High Tension",
+      2003
+    ],
+    [
+      "Wolf Creek",
+      2005
+    ],
+    [
+      "The Exorcism of Emily Rose",
+      2005
+    ],
+    [
+      "The Host",
+      2006
+    ],
+    [
+      "1408",
+      2007
+    ],
+    [
+      "30 Days of Night",
+      2007
+    ],
+    [
+      "Cloverfield",
+      2008
+    ],
+    [
+      "Martyrs",
+      2008
+    ],
+    [
+      "Drag Me to Hell",
+      2009
+    ],
+    [
+      "Zombieland",
+      2009
+    ],
+    [
+      "The Collector",
+      2009
+    ],
+    [
+      "Tucker & Dale vs. Evil",
+      2010
+    ],
+    [
+      "Oculus",
+      2013
+    ],
+    [
+      "You're Next",
+      2011
+    ],
+    [
+      "The Autopsy of Jane Doe",
+      2016
+    ],
+    [
+      "Don't Breathe",
+      2016
+    ],
+    [
+      "Hush",
+      2016
+    ],
+    [
+      "Green Room",
+      2015
+    ],
+    [
+      "The Visit",
+      2015
+    ],
+    [
+      "Happy Death Day",
+      2017
+    ],
+    [
+      "Hell House LLC",
+      2015
+    ],
+    [
+      "As Above, So Below",
+      2014
+    ],
+    [
+      "Terrifier",
+      2016
+    ],
+    [
+      "Terrifier 2",
+      2022
+    ],
+    [
+      "X",
+      2022
+    ],
+    [
+      "Pearl",
+      2022
+    ],
+    [
+      "The Black Phone",
+      2021
+    ],
+    [
+      "Late Night with the Devil",
+      2023
+    ],
+    [
+      "The Substance",
+      2024
+    ],
+    [
+      "When Evil Lurks",
+      2023
+    ],
+    [
+      "The Omen",
+      1976
+    ],
+    [
+      "Suspiria",
+      1977
+    ],
+    [
+      "The Wicker Man",
+      1973
+    ],
+    [
       "The Haunting",
       1963
     ],
@@ -337,24 +577,57 @@
     [
       "Black Swan",
       2010
+    ],
+    [
+      "Oddity",
+      2024
+    ],
+    [
+      "Alien: Romulus",
+      2024
+    ],
+    [
+      "Raw",
+      2016
+    ],
+    [
+      "Slither",
+      2006
+    ],
+    [
+      "Peeping Tom",
+      1960
+    ],
+    [
+      "The Bird with the Crystal Plumage",
+      1970
+    ],
+    [
+      "The Toxic Avenger",
+      1984
+    ],
+    [
+      "Cat People",
+      1942
     ]
   ],
   "excluded_examples": [
-    "Cat People",
     "Ghosts (Michael Jackson)",
     "Brain Damage",
-    "Alien franchise entries other than Alien and Aliens",
-    "Raw",
     "Nightmare Alley",
-    "Slither",
     "Demon Slayer",
     "The Witches",
     "Hansel & Gretel",
-    "The Toxic Avenger",
-    "Gremlins 2",
-    "Peeping Tom",
     "Frankenweenie",
     "Resident Evil: Extinction",
-    "The Bird with the Crystal Plumage"
-  ]
+    "Gremlins 2"
+  ],
+  "middle_end": 100,
+  "imdb_overrides": {
+    "The Evil Dead|1981": "tt0083907",
+    "Aliens|1986": "tt0090605",
+    "The Sixth Sense|1999": "tt0167404",
+    "Misery|1990": "tt0100157",
+    "Paranormal Activity|2007": "tt1179904"
+  }
 }

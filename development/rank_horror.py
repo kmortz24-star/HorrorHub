@@ -213,25 +213,42 @@ def main():
     assert sum(x["id"] in b_ids for x in daily)==10
     assert sum(x["id"] in b_top_ids for x in daily)==6
     assert sum(x["id"] in b_deep_ids for x in daily)==4
-    # Curated admission is independent of weekly presentation order.
+    # Curated admission and weekly shuffle within editorial tiers.
     must_config=json.loads(Path(__file__).with_name("must_watch_essentials.json").read_text())
-    selected=[];must_missing=[];used=set()
-    for title,year in must_config["titles"]:
-        candidates=[x for x in data if x["type"]=="movie" and x["id"] not in GLOBAL_EXCLUDE and norm(title) in {norm(x["title"]),norm(x.get("original_title") or x["title"])} and abs(yr(x)-year)<=1]
+    selected=[[],[],[]];must_missing=[];used=set()
+    for i,(title,year) in enumerate(must_config["titles"]):
+        imdb=must_config.get("imdb_overrides",{}).get(f"{title}|{year}")
+        candidates=[x for x in data if x["type"]=="movie" and x["id"] not in GLOBAL_EXCLUDE and (x["id"]==imdb if imdb else norm(title) in {norm(x["title"]),norm(x.get("original_title") or x["title"])} and abs(yr(x)-year)<=1)]
         exact=[x for x in candidates if yr(x)==year]
         if len(exact)==1:candidates=exact
         if len(candidates)!=1:
+            if imdb:
+                found=(api(f"find/{imdb}",external_source="imdb_id") or {}).get("movie_results",[])
+            else:
+                found=[x for x in (api("search/movie",query=title) or {}).get("results",[]) if norm(x.get("title",""))==norm(title) and str(x.get("release_date",""))[:4].isdigit() and abs(int(x["release_date"][:4])-year)<=1]
+            exact=[x for x in found if str(x["release_date"])[:4]==str(year)]
+            if len(exact)==1:found=exact
+            if len(found)==1:
+                z=detail("movie",found[0],["editorial-must-watch"])
+                if z and z["id"] not in GLOBAL_EXCLUDE and (not imdb or z["id"]==imdb):
+                    existing=next((x for x in data if x["id"]==z["id"]),None)
+                    if existing:candidates=[existing]
+                    else:
+                        z["fits"],z["fit_evidence"]=classify(z)
+                        data.append(z);candidates=[z]
+        if len(candidates)!=1:
             must_missing.append([title,year]);continue
         x=candidates[0]
-        if x["id"] in used:continue
-        if not x.get("poster") or not x.get("overview"):
+        if x["id"] in used or not x.get("poster") or not x.get("overview"):
             must_missing.append([title,year]);continue
-        used.add(x["id"]);selected.append(x)
-    head=selected[:must_config["protected_count"]]
-    tail=selected[must_config["protected_count"]:]
+        used.add(x["id"])
+        tier=0 if i<must_config["protected_count"] else 1 if i<must_config["middle_end"] else 2
+        selected[tier].append(x)
+    head=selected[0]
     week=random.Random("must-essential:"+str(dt.date.today().isocalendar()[:2]))
-    week.shuffle(tail);must=head+tail
-    assert 65<=len(must)<=len(must_config["titles"])
+    week.shuffle(selected[1]);week.shuffle(selected[2])
+    must=head+selected[1]+selected[2]
+    assert 130<=len(must)<=len(must_config["titles"])
     assert all(x["type"]=="movie" for x in must)
     def recent(x):
         if x["type"]=="series" and "horror-series" not in x["fits"]:return None
@@ -271,7 +288,7 @@ def main():
     rows={"new-trending":new,"daily-shuffle":daily,"must-watch":must,**pools}
     assert list(rows)==[k for k,_ in ROWS] and all(rows.values())
     assert not any(x["id"] in GLOBAL_EXCLUDE for row in rows.values() for x in row)
-    assert len(daily)==200 and 65<=len(must)<=len(must_config["titles"])
+    assert len(daily)==200 and 130<=len(must)<=len(must_config["titles"])
     assert all(len(r)==len({x["id"] for x in r}) for r in rows.values())
     out=Path(a.out);out.mkdir(parents=True,exist_ok=True)
     with gzip.open(out/"horror-master.json.gz","wt",encoding="utf-8") as f:json.dump(data,f,ensure_ascii=False,separators=(",",":"))
@@ -279,7 +296,7 @@ def main():
     preview={k:[{"id":x["id"],"title":x["title"],"year":yr(x),"rating":x["vote_average"],"votes":x["vote_count"],"score":round(score(x,x["fits"].get(k,1),k=="b-horror"),4),"fit_evidence":x["fit_evidence"].get(k,[]),"fan_sources":[f for f in x["evidence"] if f.startswith(("fan-poll:","b-fan:","general:","b:","b-editorial:","editorial-"))]} for x in row[:50]] for k,row in rows.items()}
     (out/"must-watch-full-review.json").write_text(json.dumps([{"id":x["id"],"title":x["title"],"year":yr(x),"rating":x["vote_average"]} for x in must],ensure_ascii=False,indent=2))
     (out/"top50-review.json").write_text(json.dumps(preview,ensure_ascii=False,indent=2))
-    audit={"master":len(data),"global_exclusions":GLOBAL_EXCLUDE,"excluded_from_master":len(excluded),"unique_visible":len({x["id"] for r in rows.values() for x in r}),"counts":{k:len(r) for k,r in rows.items()},"b_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in pools["b-horror"]),"b_ranked_top50_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in b_ranked[:50]),"b_discovery_top50_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in pools["b-horror"][:50]),"b_shuffle_from_below_ranked_top22pct":sum(x["id"] in {z["id"] for z in b_ranked[math.ceil(len(b_ranked)*.22):]} for x in daily),"b_horror_weekly_rotation":True,"b_daily_shuffle_count":sum(x["id"] in b_ids for x in daily),"daily_shuffle_movie_only":True,"daily_shuffle_series_count":sum(x["type"]=="series" for x in daily),"b_user_favorites":[{"title":x["title"],"rank":i+1} for i,x in enumerate(b_ranked) if b_user_favorite(x)],"b_daily_shuffle_target":10,"b_daily_top25_count":sum(x["id"] in b_top_ids for x in daily),"b_daily_lower75_count":sum(x["id"] in b_deep_ids for x in daily),"must_watch_admission":"curated_essentials","must_watch_missing":must_missing,"must_watch_requested":len(must_config["titles"]),"must_watch_protected":len(head),"new_trending_max_age_days":183,"new_trending_target":100,"home_release_held":held,"unresolved_supplemental":unresolved,"general_source_titles":sum(source_counts(x)[0]>0 for x in data)}
+    audit={"master":len(data),"global_exclusions":GLOBAL_EXCLUDE,"excluded_from_master":len(excluded),"unique_visible":len({x["id"] for r in rows.values() for x in r}),"counts":{k:len(r) for k,r in rows.items()},"b_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in pools["b-horror"]),"b_ranked_top50_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in b_ranked[:50]),"b_discovery_top50_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in pools["b-horror"][:50]),"b_shuffle_from_below_ranked_top22pct":sum(x["id"] in {z["id"] for z in b_ranked[math.ceil(len(b_ranked)*.22):]} for x in daily),"b_horror_weekly_rotation":True,"b_daily_shuffle_count":sum(x["id"] in b_ids for x in daily),"daily_shuffle_movie_only":True,"daily_shuffle_series_count":sum(x["type"]=="series" for x in daily),"b_user_favorites":[{"title":x["title"],"rank":i+1} for i,x in enumerate(b_ranked) if b_user_favorite(x)],"b_daily_shuffle_target":10,"b_daily_top25_count":sum(x["id"] in b_top_ids for x in daily),"b_daily_lower75_count":sum(x["id"] in b_deep_ids for x in daily),"must_watch_admission":"curated_essentials","must_watch_missing":must_missing,"must_watch_requested":len(must_config["titles"]),"must_watch_protected":len(head),"must_watch_tier_counts":[len(t) for t in selected],"new_trending_max_age_days":183,"new_trending_target":100,"home_release_held":held,"unresolved_supplemental":unresolved,"general_source_titles":sum(source_counts(x)[0]>0 for x in data)}
     (out/"b-horror-ranked-review.json").write_text(json.dumps([{"id":x["id"],"title":x["title"],"rating":x["vote_average"],"score":round(score(x,x["fits"]["b-horror"],True),4)} for x in b_ranked],indent=2))
     (out/"audit.json").write_text(json.dumps(audit,indent=2))
     print(json.dumps(audit,indent=2))
