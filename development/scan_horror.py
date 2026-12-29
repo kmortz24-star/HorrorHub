@@ -30,8 +30,7 @@ def detail(kind,item,flags):
     if not d or d.get("adult"):return None
     genres={g["id"] for g in d.get("genres",[])}
     imdb=(d.get("external_ids") or {}).get("imdb_id") or d.get("imdb_id")
-    # User-requested feature documentary exception; never admit documentary TV generally.
-    if genres.intersection({99,10763,10767,10764}) and not (kind=="movie" and imdb=="tt2637720" and "editorial-must-watch" in flags):return None
+    if genres.intersection({99,10763,10767,10764}):return None
     if not imdb or not re.fullmatch(r"tt\d+",imdb):return None
     title=d.get("title") or d.get("name")
     if not title:return None

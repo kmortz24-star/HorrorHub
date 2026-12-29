@@ -423,6 +423,18 @@
       2011
     ],
     [
+      "Grave Encounters",
+      2011
+    ],
+    [
+      "Tucker & Dale vs. Evil",
+      2010
+    ],
+    [
+      "Army of Darkness",
+      1992
+    ],
+    [
       "Ginger Snaps",
       2000
     ],
@@ -489,10 +501,6 @@
     [
       "The Collector",
       2009
-    ],
-    [
-      "Tucker & Dale vs. Evil",
-      2010
     ],
     [
       "Oculus",
@@ -629,26 +637,6 @@
     [
       "Cat People",
       1942
-    ],
-    [
-      "Paranormal Activity 4",
-      2012
-    ],
-    [
-      "Paranormal Activity: The Marked Ones",
-      2014
-    ],
-    [
-      "Paranormal Activity: The Ghost Dimension",
-      2015
-    ],
-    [
-      "Paranormal Activity: Next of Kin",
-      2021
-    ],
-    [
-      "Ghost Adventures",
-      2004
     ]
   ],
   "excluded_examples": [
@@ -662,7 +650,7 @@
     "Resident Evil: Extinction",
     "Gremlins 2"
   ],
-  "middle_end": 105,
+  "middle_end": 108,
   "imdb_overrides": {
     "The Evil Dead|1981": "tt0083907",
     "Aliens|1986": "tt0090605",
@@ -677,10 +665,7 @@
     "IT Chapter Two|2019": "tt7349950",
     "Paranormal Activity 2|2010": "tt1536044",
     "Paranormal Activity 3|2011": "tt1778304",
-    "Paranormal Activity 4|2012": "tt2109184",
-    "Paranormal Activity: The Marked Ones|2014": "tt2473682",
-    "Paranormal Activity: The Ghost Dimension|2015": "tt2473510",
-    "Paranormal Activity: Next of Kin|2021": "tt10515988",
-    "Ghost Adventures|2004": "tt2637720"
+    "Grave Encounters|2011": "tt1703199",
+    "Army of Darkness|1992": "tt0106308"
   }
 }

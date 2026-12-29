@@ -9,7 +9,7 @@ ROWS=[
 ("franchises","Franchises"),("slasher","Slasher"),("supernatural","Supernatural"),
 ("found-footage","Found Footage"),("monsters","Monsters & Creatures"),("gore","Gore / Torture"),
 ("sci-fi-horror","Sci-Fi Horror"),("zombies","Zombies"),("thriller-mystery","Thriller & Mystery"),
-("comedy-horror","Comedy Horror"),("psychological","Psychological Horror"),("family-halloween","Family Halloween")]
+("psychological","Psychological Horror"),("comedy-horror","Comedy Horror"),("family-halloween","Family Halloween")]
 TERMS={
 "slasher":"slasher|masked killer|killer clown|stalk and slash|slasher killer",
 "supernatural":"supernatural horror|ghost|haunted house|haunting|demonic possession|demon|exorcism|evil spirit|paranormal|witchcraft|curse|possessed",
