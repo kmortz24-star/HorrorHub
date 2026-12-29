@@ -84,9 +84,9 @@
       "id": "tt34890576",
       "title": "Clayface",
       "year": 2026,
-      "rating": 7.721,
-      "votes": 1366,
-      "score": 0.7847,
+      "rating": 7.723,
+      "votes": 1370,
+      "score": 0.7849,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -523,12 +523,12 @@
       "fan_sources": []
     },
     {
-      "id": "tt0075342",
-      "title": "The Town That Dreaded Sundown",
-      "year": 1976,
-      "rating": 5.761,
-      "votes": 243,
-      "score": 0.6692,
+      "id": "tt1179056",
+      "title": "A Nightmare on Elm Street",
+      "year": 2010,
+      "rating": 5.522,
+      "votes": 3056,
+      "score": 0.7044,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1005,12 +1005,12 @@
       "fan_sources": []
     },
     {
-      "id": "tt2561546",
-      "title": "The Town That Dreaded Sundown",
-      "year": 2014,
-      "rating": 5.858,
-      "votes": 579,
-      "score": 0.6853,
+      "id": "tt10665342",
+      "title": "Halloween Ends",
+      "year": 2022,
+      "rating": 6.003,
+      "votes": 2190,
+      "score": 0.716,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1454,6 +1454,46 @@
       ]
     },
     {
+      "id": "tt0464141",
+      "title": "The Orphanage",
+      "year": 2007,
+      "rating": 7.225,
+      "votes": 3311,
+      "score": 0.7898,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0115963",
+      "title": "The Craft",
+      "year": 1996,
+      "rating": 6.778,
+      "votes": 2216,
+      "score": 0.7618,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0099871",
+      "title": "Jacob's Ladder",
+      "year": 1990,
+      "rating": 7.358,
+      "votes": 2094,
+      "score": 0.7882,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt7349950",
+      "title": "IT Chapter Two",
+      "year": 2019,
+      "rating": 6.823,
+      "votes": 10103,
+      "score": 0.7889,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
       "id": "tt0089885",
       "title": "Re-Animator",
       "year": 1985,
@@ -1467,97 +1507,65 @@
       ]
     },
     {
-      "id": "tt1139797",
-      "title": "Let the Right One In",
-      "year": 2008,
-      "rating": 7.539,
-      "votes": 3469,
-      "score": 0.8057,
+      "id": "tt0093605",
+      "title": "Near Dark",
+      "year": 1987,
+      "rating": 6.845,
+      "votes": 952,
+      "score": 0.7453,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt0116367",
-      "title": "From Dusk Till Dawn",
-      "year": 1996,
-      "rating": 7.052,
-      "votes": 6923,
-      "score": 0.7996,
+      "id": "tt0363547",
+      "title": "Dawn of the Dead",
+      "year": 2004,
+      "rating": 7.098,
+      "votes": 4903,
+      "score": 0.7933,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt15474916",
-      "title": "Smile",
+      "id": "tt0094761",
+      "title": "The Blob",
+      "year": 1988,
+      "rating": 6.879,
+      "votes": 1177,
+      "score": 0.752,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt1778304",
+      "title": "Paranormal Activity 3",
+      "year": 2011,
+      "rating": 5.921,
+      "votes": 2503,
+      "score": 0.7192,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt15791034",
+      "title": "Barbarian",
       "year": 2022,
-      "rating": 6.663,
-      "votes": 4492,
-      "score": 0.763,
+      "rating": 6.888,
+      "votes": 3840,
+      "score": 0.7706,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt0114369",
-      "title": "Se7en",
-      "year": 1995,
-      "rating": 8.383,
-      "votes": 24563,
-      "score": 0.9153,
+      "id": "tt0100157",
+      "title": "Misery",
+      "year": 1990,
+      "rating": 7.754,
+      "votes": 5625,
+      "score": 0.8297,
       "fit_evidence": [],
       "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-33"
-      ]
-    },
-    {
-      "id": "tt0105121",
-      "title": "The People Under the Stairs",
-      "year": 1991,
-      "rating": 6.578,
-      "votes": 830,
-      "score": 0.73,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0119345",
-      "title": "I Know What You Did Last Summer",
-      "year": 1997,
-      "rating": 5.977,
-      "votes": 3540,
-      "score": 0.733,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0464141",
-      "title": "The Orphanage",
-      "year": 2007,
-      "rating": 7.225,
-      "votes": 3311,
-      "score": 0.7898,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0454841",
-      "title": "The Hills Have Eyes",
-      "year": 2006,
-      "rating": 6.488,
-      "votes": 3597,
-      "score": 0.7562,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt1288558",
-      "title": "Evil Dead",
-      "year": 2013,
-      "rating": 6.676,
-      "votes": 5533,
-      "score": 0.7956,
-      "fit_evidence": [],
-      "fan_sources": [
-        "general:https://www.reddit.com/r/horror/comments/ufqeyz"
+        "editorial-must-watch"
       ]
     },
     {
@@ -1573,42 +1581,32 @@
       ]
     },
     {
-      "id": "tt0195714",
-      "title": "Final Destination",
+      "id": "tt0105121",
+      "title": "The People Under the Stairs",
+      "year": 1991,
+      "rating": 6.578,
+      "votes": 830,
+      "score": 0.73,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0119081",
+      "title": "Event Horizon",
+      "year": 1997,
+      "rating": 6.598,
+      "votes": 3643,
+      "score": 0.7638,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0235198",
+      "title": "Audition",
       "year": 2000,
-      "rating": 6.657,
-      "votes": 7230,
-      "score": 0.781,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt8772262",
-      "title": "Midsommar",
-      "year": 2019,
-      "rating": 7.1,
-      "votes": 8801,
-      "score": 0.7998,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0162661",
-      "title": "Sleepy Hollow",
-      "year": 1999,
-      "rating": 7.207,
-      "votes": 7818,
-      "score": 0.8098,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0078767",
-      "title": "The Amityville Horror",
-      "year": 1979,
-      "rating": 6.293,
-      "votes": 1107,
-      "score": 0.7236,
+      "rating": 7.101,
+      "votes": 1935,
+      "score": 0.7741,
       "fit_evidence": [],
       "fan_sources": []
     }
@@ -1838,9 +1836,9 @@
       "id": "tt13062500",
       "title": "The Walking Dead: Daryl Dixon",
       "year": 2023,
-      "rating": 8.0,
-      "votes": 958,
-      "score": 0.7889,
+      "rating": 7.992,
+      "votes": 959,
+      "score": 0.7886,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -4218,9 +4216,9 @@
       "id": "tt34890576",
       "title": "Clayface",
       "year": 2026,
-      "rating": 7.721,
-      "votes": 1366,
-      "score": 0.6162,
+      "rating": 7.723,
+      "votes": 1370,
+      "score": 0.6164,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -8834,9 +8832,9 @@
       "id": "tt34890576",
       "title": "Clayface",
       "year": 2026,
-      "rating": 7.721,
-      "votes": 1366,
-      "score": 0.7647,
+      "rating": 7.723,
+      "votes": 1370,
+      "score": 0.7649,
       "fit_evidence": [],
       "fan_sources": []
     },

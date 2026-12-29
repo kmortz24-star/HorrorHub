@@ -1,5 +1,5 @@
 {
-  "master": 4979,
+  "master": 4980,
   "global_exclusions": {
     "tt28535715": "Whalefall: survival thriller, not the intended horror viewing mood.",
     "tt0088263": "Michael Jackson's Thriller: music video, not a feature film."
@@ -24,19 +24,19 @@
     "cult": 5
   },
   "excluded_from_master": 0,
-  "unique_visible": 2564,
+  "unique_visible": 2565,
   "counts": {
     "new-trending": 82,
     "daily-shuffle": 250,
-    "must-watch": 152,
+    "must-watch": 162,
     "horror-series": 137,
     "pre-1970": 200,
     "1970-1994": 450,
     "1995-2009": 438,
     "2010-present": 650,
     "b-horror": 300,
-    "franchises": 196,
-    "slasher": 173,
+    "franchises": 198,
+    "slasher": 172,
     "supernatural": 400,
     "found-footage": 106,
     "monsters": 350,
@@ -79,7 +79,7 @@
     "Evil Dead": 5,
     "Terrifier": 3,
     "The Purge": 5,
-    "[REC]": 4,
+    "[REC] and Quarantine adaptations": 6,
     "Resident Evil \u2013 original continuity": 6,
     "Wrong Turn \u2013 original run": 6,
     "Paranormal Activity \u2013 original story": 7,
@@ -117,12 +117,12 @@
   "b_daily_lower75_count": 5,
   "must_watch_admission": "curated_essentials",
   "must_watch_missing": [],
-  "must_watch_requested": 152,
+  "must_watch_requested": 162,
   "must_watch_protected": 35,
   "must_watch_tier_counts": [
     35,
-    65,
-    52
+    70,
+    57
   ],
   "new_trending_max_age_days": 183,
   "new_trending_target": 100,

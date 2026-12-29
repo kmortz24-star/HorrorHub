@@ -670,8 +670,8 @@
       ]
     },
     {
-      "name": "[REC]",
-      "count": 4,
+      "name": "[REC] and Quarantine adaptations",
+      "count": 6,
       "titles": [
         {
           "id": "tt1038988",
@@ -692,6 +692,16 @@
           "id": "tt1649443",
           "title": "[REC]⁴ Apocalypse",
           "year": 2014
+        },
+        {
+          "id": "tt1082868",
+          "title": "Quarantine",
+          "year": 2008
+        },
+        {
+          "id": "tt1699231",
+          "title": "Quarantine 2: Terminal",
+          "year": 2011
         }
       ]
     },
