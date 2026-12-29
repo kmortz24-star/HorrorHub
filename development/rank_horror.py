@@ -208,8 +208,11 @@ def main():
             try:ages.append((dt.date.today()-dt.date.fromisoformat(d)).days)
             except (ValueError,TypeError):pass
         age=min([d for d in ages if d>=0],default=999)
-        if age>84 or (x["vote_count"]>=3 and x["vote_average"]<4.5):return None
-        return (4 if age<=14 else 2.5 if age<=28 else 1 if age<=56 else .1)+score(x)*2+.25*math.log10(x["popularity"]+1)
+        if age>183 or (x["vote_count"]>=3 and x["vote_average"]<4.5):return None
+        # Older discoveries need stronger audience support, not merely an eligible date.
+        if age>84 and (x["vote_count"]<5 or x["vote_average"]<5.2):return None
+        if age>120 and (x["vote_count"]<10 or x["vote_average"]<5.5):return None
+        return (4 if age<=14 else 2.5 if age<=28 else 1.3 if age<=56 else .6 if age<=84 else .25 if age<=120 else 0)+score(x)*2+.25*math.log10(x["popularity"]+1)
     # US home release or watch-provider evidence. No theatrical-only filler.
     held=[]
     def home_available(x):
@@ -225,7 +228,7 @@ def main():
     recent_pool=sorted(((v,x) for x in data if (v:=recent(x)) is not None),key=lambda a:(-a[0],a[1]["id"]))
     new=[]
     for _,x in recent_pool:
-        if len(new)>=70:break
+        if len(new)>=100:break
         if home_available(x):new.append(x)
         else:held.append(x["title"])
     rows={"new-trending":new,"daily-shuffle":daily,"must-watch":must,**pools}
@@ -238,7 +241,7 @@ def main():
     (out/"catalogs.json").write_text(json.dumps({k:[x["id"] for x in r] for k,r in rows.items()}))
     preview={k:[{"id":x["id"],"title":x["title"],"year":yr(x),"rating":x["vote_average"],"votes":x["vote_count"],"score":round(score(x,x["fits"].get(k,1),k=="b-horror"),4),"fit_evidence":x["fit_evidence"].get(k,[]),"fan_sources":[f for f in x["evidence"] if f.startswith(("fan-poll:","b-fan:","general:","b:","b-editorial:","editorial-"))]} for x in row[:50]] for k,row in rows.items()}
     (out/"top50-review.json").write_text(json.dumps(preview,ensure_ascii=False,indent=2))
-    audit={"master":len(data),"global_exclusions":GLOBAL_EXCLUDE,"excluded_from_master":len(excluded),"unique_visible":len({x["id"] for r in rows.values() for x in r}),"counts":{k:len(r) for k,r in rows.items()},"b_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in pools["b-horror"]),"b_ranked_top50_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in b_ranked[:50]),"b_discovery_top50_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in pools["b-horror"][:50]),"b_shuffle_from_below_ranked_top22pct":sum(x["id"] in {z["id"] for z in b_ranked[math.ceil(len(b_ranked)*.22):]} for x in daily),"b_horror_weekly_rotation":True,"b_daily_shuffle_count":sum(x["id"] in b_ids for x in daily),"b_daily_shuffle_target":10,"b_daily_top25_count":sum(x["id"] in b_top_ids for x in daily),"b_daily_lower75_count":sum(x["id"] in b_deep_ids for x in daily),"home_release_held":held,"unresolved_supplemental":unresolved,"general_source_titles":sum(source_counts(x)[0]>0 for x in data)}
+    audit={"master":len(data),"global_exclusions":GLOBAL_EXCLUDE,"excluded_from_master":len(excluded),"unique_visible":len({x["id"] for r in rows.values() for x in r}),"counts":{k:len(r) for k,r in rows.items()},"b_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in pools["b-horror"]),"b_ranked_top50_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in b_ranked[:50]),"b_discovery_top50_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in pools["b-horror"][:50]),"b_shuffle_from_below_ranked_top22pct":sum(x["id"] in {z["id"] for z in b_ranked[math.ceil(len(b_ranked)*.22):]} for x in daily),"b_horror_weekly_rotation":True,"b_daily_shuffle_count":sum(x["id"] in b_ids for x in daily),"b_daily_shuffle_target":10,"b_daily_top25_count":sum(x["id"] in b_top_ids for x in daily),"b_daily_lower75_count":sum(x["id"] in b_deep_ids for x in daily),"new_trending_max_age_days":183,"new_trending_target":100,"home_release_held":held,"unresolved_supplemental":unresolved,"general_source_titles":sum(source_counts(x)[0]>0 for x in data)}
     (out/"b-horror-ranked-review.json").write_text(json.dumps([{"id":x["id"],"title":x["title"],"rating":x["vote_average"],"score":round(score(x,x["fits"]["b-horror"],True),4)} for x in b_ranked],indent=2))
     (out/"audit.json").write_text(json.dumps(audit,indent=2))
     print(json.dumps(audit,indent=2))

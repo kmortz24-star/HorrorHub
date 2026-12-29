@@ -6,6 +6,7 @@ on:
     paths:
       - development/build_horror_test_addon.py
       - development/rank_horror.py
+      - development/expand_recent_horror.py
       - development/supplemental_fan_sources.json
       - .github/workflows/horror-test-build.yml
 permissions:
@@ -31,7 +32,8 @@ jobs:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: |
           test -s data/horror-master.json.gz
-          python development/rank_horror.py --source data/horror-master.json.gz --out refined
+          python development/expand_recent_horror.py --source data/horror-master.json.gz --out expanded/horror-master.json.gz
+          python development/rank_horror.py --source expanded/horror-master.json.gz --out refined
       - name: Build validated TEST site
         run: python development/build_horror_test_addon.py --source refined --out site
       - name: Persist reviewed data
