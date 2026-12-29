@@ -1011,52 +1011,6 @@
       ]
     },
     {
-      "name": "V/H/S",
-      "count": 8,
-      "titles": [
-        {
-          "id": "tt2105044",
-          "title": "V/H/S",
-          "year": 2012
-        },
-        {
-          "id": "tt2450186",
-          "title": "V/H/S/2",
-          "year": 2013
-        },
-        {
-          "id": "tt3704538",
-          "title": "V/H/S: Viral",
-          "year": 2014
-        },
-        {
-          "id": "tt14867006",
-          "title": "V/H/S/94",
-          "year": 2021
-        },
-        {
-          "id": "tt21651560",
-          "title": "V/H/S/99",
-          "year": 2022
-        },
-        {
-          "id": "tt22640398",
-          "title": "V/H/S/85",
-          "year": 2023
-        },
-        {
-          "id": "tt32880932",
-          "title": "V/H/S/Beyond",
-          "year": 2024
-        },
-        {
-          "id": "tt37676033",
-          "title": "V/H/S/Halloween",
-          "year": 2025
-        }
-      ]
-    },
-    {
       "name": "Hell House LLC",
       "count": 4,
       "titles": [
@@ -1079,27 +1033,6 @@
           "id": "tt22796890",
           "title": "Hell House LLC Origins: The Carmichael Manor",
           "year": 2023
-        }
-      ]
-    },
-    {
-      "name": "Hostel",
-      "count": 3,
-      "titles": [
-        {
-          "id": "tt0450278",
-          "title": "Hostel",
-          "year": 2006
-        },
-        {
-          "id": "tt0498353",
-          "title": "Hostel: Part II",
-          "year": 2007
-        },
-        {
-          "id": "tt1255916",
-          "title": "Hostel: Part III",
-          "year": 2011
         }
       ]
     },
@@ -1198,42 +1131,6 @@
       ]
     },
     {
-      "name": "Leprechaun – original run",
-      "count": 6,
-      "titles": [
-        {
-          "id": "tt0107387",
-          "title": "Leprechaun",
-          "year": 1993
-        },
-        {
-          "id": "tt0110329",
-          "title": "Leprechaun 2",
-          "year": 1994
-        },
-        {
-          "id": "tt0113636",
-          "title": "Leprechaun 3",
-          "year": 1995
-        },
-        {
-          "id": "tt0116861",
-          "title": "Leprechaun 4: In Space",
-          "year": 1997
-        },
-        {
-          "id": "tt0209095",
-          "title": "Leprechaun in the Hood",
-          "year": 2000
-        },
-        {
-          "id": "tt0339294",
-          "title": "Leprechaun: Back 2 tha Hood",
-          "year": 2003
-        }
-      ]
-    },
-    {
       "name": "Puppet Master – original run",
       "count": 5,
       "titles": [
@@ -1265,32 +1162,6 @@
       ]
     },
     {
-      "name": "Critters",
-      "count": 4,
-      "titles": [
-        {
-          "id": "tt0090887",
-          "title": "Critters",
-          "year": 1986
-        },
-        {
-          "id": "tt0094919",
-          "title": "Critters 2",
-          "year": 1988
-        },
-        {
-          "id": "tt0101627",
-          "title": "Critters 3",
-          "year": 1991
-        },
-        {
-          "id": "tt0101628",
-          "title": "Critters 4",
-          "year": 1992
-        }
-      ]
-    },
-    {
       "name": "Sleepaway Camp",
       "count": 3,
       "titles": [
@@ -1308,48 +1179,6 @@
           "id": "tt0096119",
           "title": "Sleepaway Camp III: Teenage Wasteland",
           "year": 1989
-        }
-      ]
-    },
-    {
-      "name": "The Human Centipede",
-      "count": 3,
-      "titles": [
-        {
-          "id": "tt1467304",
-          "title": "The Human Centipede (First Sequence)",
-          "year": 2009
-        },
-        {
-          "id": "tt1530509",
-          "title": "The Human Centipede 2 (Full Sequence)",
-          "year": 2011
-        },
-        {
-          "id": "tt1883367",
-          "title": "The Human Centipede 3 (Final Sequence)",
-          "year": 2015
-        }
-      ]
-    },
-    {
-      "name": "From Dusk Till Dawn",
-      "count": 3,
-      "titles": [
-        {
-          "id": "tt0116367",
-          "title": "From Dusk Till Dawn",
-          "year": 1996
-        },
-        {
-          "id": "tt0120860",
-          "title": "From Dusk Till Dawn 2: Texas Blood Money",
-          "year": 1999
-        },
-        {
-          "id": "tt0120695",
-          "title": "From Dusk Till Dawn 3: The Hangman's Daughter",
-          "year": 2000
         }
       ]
     },
