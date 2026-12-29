@@ -5183,6 +5183,98 @@
       "fan_sources": []
     },
     {
+      "id": "tt0072271",
+      "title": "The Texas Chain Saw Massacre",
+      "year": 1974,
+      "rating": 7.29,
+      "votes": 4170,
+      "score": 0.7605,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-9"
+      ]
+    },
+    {
+      "id": "tt0092076",
+      "title": "The Texas Chainsaw Massacre Part 2",
+      "year": 1986,
+      "rating": 5.698,
+      "votes": 1120,
+      "score": 0.5971,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0099994",
+      "title": "Leatherface: The Texas Chainsaw Massacre III",
+      "year": 1990,
+      "rating": 5.4,
+      "votes": 699,
+      "score": 0.5848,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0110978",
+      "title": "The Return of the Texas Chainsaw Massacre",
+      "year": 1995,
+      "rating": 4.6,
+      "votes": 806,
+      "score": 0.5446,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0324216",
+      "title": "The Texas Chainsaw Massacre",
+      "year": 2003,
+      "rating": 6.325,
+      "votes": 3108,
+      "score": 0.653,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0420294",
+      "title": "The Texas Chainsaw Massacre: The Beginning",
+      "year": 2006,
+      "rating": 6.177,
+      "votes": 2079,
+      "score": 0.6348,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt1572315",
+      "title": "Texas Chainsaw 3D",
+      "year": 2013,
+      "rating": 5.491,
+      "votes": 1909,
+      "score": 0.6036,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt2620590",
+      "title": "Leatherface",
+      "year": 2017,
+      "rating": 5.572,
+      "votes": 1512,
+      "score": 0.5896,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt11755740",
+      "title": "Texas Chainsaw Massacre",
+      "year": 2022,
+      "rating": 5.147,
+      "votes": 1779,
+      "score": 0.5791,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
       "id": "tt0078748",
       "title": "Alien",
       "year": 1979,
@@ -5297,109 +5389,6 @@
       "rating": 5.166,
       "votes": 3552,
       "score": 0.5991,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt1424381",
-      "title": "Predators",
-      "year": 2010,
-      "rating": 6.316,
-      "votes": 4922,
-      "score": 0.6718,
-      "fit_evidence": [],
-      "fan_sources": [
-        "editorial-franchise-member"
-      ]
-    },
-    {
-      "id": "tt3829266",
-      "title": "The Predator",
-      "year": 2018,
-      "rating": 5.613,
-      "votes": 5403,
-      "score": 0.6291,
-      "fit_evidence": [],
-      "fan_sources": [
-        "editorial-franchise-member"
-      ]
-    },
-    {
-      "id": "tt11866324",
-      "title": "Prey",
-      "year": 2022,
-      "rating": 7.635,
-      "votes": 8238,
-      "score": 0.7558,
-      "fit_evidence": [],
-      "fan_sources": [
-        "editorial-franchise-member"
-      ]
-    },
-    {
-      "id": "tt36463894",
-      "title": "Predator: Killer of Killers",
-      "year": 2025,
-      "rating": 7.747,
-      "votes": 1430,
-      "score": 0.7198,
-      "fit_evidence": [],
-      "fan_sources": [
-        "editorial-franchise-member"
-      ]
-    },
-    {
-      "id": "tt31227572",
-      "title": "Predator: Badlands",
-      "year": 2025,
-      "rating": 7.826,
-      "votes": 4056,
-      "score": 0.7502,
-      "fit_evidence": [],
-      "fan_sources": [
-        "editorial-franchise-member"
-      ]
-    },
-    {
-      "id": "tt1457767",
-      "title": "The Conjuring",
-      "year": 2013,
-      "rating": 7.541,
-      "votes": 13444,
-      "score": 0.8394,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-19",
-        "general:https://www.reddit.com/r/horror/comments/ufqeyz"
-      ]
-    },
-    {
-      "id": "tt3065204",
-      "title": "The Conjuring 2",
-      "year": 2016,
-      "rating": 7.296,
-      "votes": 9646,
-      "score": 0.7289,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt7069210",
-      "title": "The Conjuring: The Devil Made Me Do It",
-      "year": 2021,
-      "rating": 7.311,
-      "votes": 6870,
-      "score": 0.7206,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt22898462",
-      "title": "The Conjuring: Last Rites",
-      "year": 2025,
-      "rating": 6.938,
-      "votes": 2328,
-      "score": 0.6733,
       "fit_evidence": [],
       "fan_sources": []
     }

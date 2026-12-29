@@ -181,6 +181,63 @@
       ]
     },
     {
+      "name": "Texas Chainsaw – original run",
+      "count": 4,
+      "titles": [
+        {
+          "id": "tt0072271",
+          "title": "The Texas Chain Saw Massacre",
+          "year": 1974
+        },
+        {
+          "id": "tt0092076",
+          "title": "The Texas Chainsaw Massacre Part 2",
+          "year": 1986
+        },
+        {
+          "id": "tt0099994",
+          "title": "Leatherface: The Texas Chainsaw Massacre III",
+          "year": 1990
+        },
+        {
+          "id": "tt0110978",
+          "title": "The Return of the Texas Chainsaw Massacre",
+          "year": 1995
+        }
+      ]
+    },
+    {
+      "name": "Texas Chainsaw – alternate continuities",
+      "count": 5,
+      "titles": [
+        {
+          "id": "tt0324216",
+          "title": "The Texas Chainsaw Massacre",
+          "year": 2003
+        },
+        {
+          "id": "tt0420294",
+          "title": "The Texas Chainsaw Massacre: The Beginning",
+          "year": 2006
+        },
+        {
+          "id": "tt1572315",
+          "title": "Texas Chainsaw 3D",
+          "year": 2013
+        },
+        {
+          "id": "tt2620590",
+          "title": "Leatherface",
+          "year": 2017
+        },
+        {
+          "id": "tt11755740",
+          "title": "Texas Chainsaw Massacre",
+          "year": 2022
+        }
+      ]
+    },
+    {
       "name": "Alien – main films",
       "count": 7,
       "titles": [
@@ -388,7 +445,7 @@
     },
     {
       "name": "Friday the 13th – original run",
-      "count": 10,
+      "count": 11,
       "titles": [
         {
           "id": "tt0080761",
@@ -439,6 +496,11 @@
           "id": "tt0211443",
           "title": "Jason X",
           "year": 2001
+        },
+        {
+          "id": "tt0329101",
+          "title": "Freddy vs. Jason",
+          "year": 2003
         }
       ]
     },
@@ -525,8 +587,8 @@
       ]
     },
     {
-      "name": "Evil Dead – original trilogy",
-      "count": 3,
+      "name": "Evil Dead",
+      "count": 5,
       "titles": [
         {
           "id": "tt0083907",
@@ -542,6 +604,16 @@
           "id": "tt0106308",
           "title": "Army of Darkness",
           "year": 1992
+        },
+        {
+          "id": "tt1288558",
+          "title": "Evil Dead",
+          "year": 2013
+        },
+        {
+          "id": "tt13345606",
+          "title": "Evil Dead Rise",
+          "year": 2023
         }
       ]
     },
@@ -697,7 +769,7 @@
     },
     {
       "name": "Paranormal Activity – original story",
-      "count": 6,
+      "count": 7,
       "titles": [
         {
           "id": "tt1179904",
@@ -728,6 +800,11 @@
           "id": "tt2473510",
           "title": "Paranormal Activity: The Ghost Dimension",
           "year": 2015
+        },
+        {
+          "id": "tt10515988",
+          "title": "Paranormal Activity: Next of Kin",
+          "year": 2021
         }
       ]
     },
@@ -758,8 +835,8 @@
       ]
     },
     {
-      "name": "Hellraiser – early continuity",
-      "count": 4,
+      "name": "Hellraiser – original series",
+      "count": 10,
       "titles": [
         {
           "id": "tt0093177",
@@ -780,6 +857,36 @@
           "id": "tt0116514",
           "title": "Hellraiser: Bloodline",
           "year": 1996
+        },
+        {
+          "id": "tt0229440",
+          "title": "Hellraiser: Inferno",
+          "year": 2000
+        },
+        {
+          "id": "tt0274546",
+          "title": "Hellraiser: Hellseeker",
+          "year": 2002
+        },
+        {
+          "id": "tt0337636",
+          "title": "Hellraiser: Deader",
+          "year": 2005
+        },
+        {
+          "id": "tt0354623",
+          "title": "Hellraiser: Hellworld",
+          "year": 2005
+        },
+        {
+          "id": "tt1716747",
+          "title": "Hellraiser: Revelations",
+          "year": 2011
+        },
+        {
+          "id": "tt5476182",
+          "title": "Hellraiser: Judgment",
+          "year": 2018
         }
       ]
     },
@@ -801,6 +908,448 @@
           "id": "tt22048412",
           "title": "MaXXXine",
           "year": 2024
+        }
+      ]
+    },
+    {
+      "name": "The Ring",
+      "count": 3,
+      "titles": [
+        {
+          "id": "tt0298130",
+          "title": "The Ring",
+          "year": 2002
+        },
+        {
+          "id": "tt0377109",
+          "title": "The Ring Two",
+          "year": 2005
+        },
+        {
+          "id": "tt0498381",
+          "title": "Rings",
+          "year": 2017
+        }
+      ]
+    },
+    {
+      "name": "The Grudge",
+      "count": 3,
+      "titles": [
+        {
+          "id": "tt0391198",
+          "title": "The Grudge",
+          "year": 2004
+        },
+        {
+          "id": "tt0433386",
+          "title": "The Grudge 2",
+          "year": 2006
+        },
+        {
+          "id": "tt1053859",
+          "title": "The Grudge 3",
+          "year": 2009
+        }
+      ]
+    },
+    {
+      "name": "Fear Street",
+      "count": 4,
+      "titles": [
+        {
+          "id": "tt6566576",
+          "title": "Fear Street: 1994",
+          "year": 2021
+        },
+        {
+          "id": "tt9701940",
+          "title": "Fear Street: 1978",
+          "year": 2021
+        },
+        {
+          "id": "tt9701942",
+          "title": "Fear Street: 1666",
+          "year": 2021
+        },
+        {
+          "id": "tt31433402",
+          "title": "Fear Street: Prom Queen",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "name": "The Strangers",
+      "count": 5,
+      "titles": [
+        {
+          "id": "tt0482606",
+          "title": "The Strangers",
+          "year": 2008
+        },
+        {
+          "id": "tt1285009",
+          "title": "The Strangers: Prey at Night",
+          "year": 2018
+        },
+        {
+          "id": "tt22050754",
+          "title": "The Strangers: Chapter 1",
+          "year": 2024
+        },
+        {
+          "id": "tt28671344",
+          "title": "The Strangers: Chapter 2",
+          "year": 2025
+        },
+        {
+          "id": "tt28682323",
+          "title": "The Strangers: Chapter 3",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "name": "V/H/S",
+      "count": 8,
+      "titles": [
+        {
+          "id": "tt2105044",
+          "title": "V/H/S",
+          "year": 2012
+        },
+        {
+          "id": "tt2450186",
+          "title": "V/H/S/2",
+          "year": 2013
+        },
+        {
+          "id": "tt3704538",
+          "title": "V/H/S: Viral",
+          "year": 2014
+        },
+        {
+          "id": "tt14867006",
+          "title": "V/H/S/94",
+          "year": 2021
+        },
+        {
+          "id": "tt21651560",
+          "title": "V/H/S/99",
+          "year": 2022
+        },
+        {
+          "id": "tt22640398",
+          "title": "V/H/S/85",
+          "year": 2023
+        },
+        {
+          "id": "tt32880932",
+          "title": "V/H/S/Beyond",
+          "year": 2024
+        },
+        {
+          "id": "tt37676033",
+          "title": "V/H/S/Halloween",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "name": "Hell House LLC",
+      "count": 4,
+      "titles": [
+        {
+          "id": "tt4267026",
+          "title": "Hell House LLC",
+          "year": 2015
+        },
+        {
+          "id": "tt8707374",
+          "title": "Hell House LLC II: The Abaddon Hotel",
+          "year": 2018
+        },
+        {
+          "id": "tt10675136",
+          "title": "Hell House LLC III: Lake of Fire",
+          "year": 2019
+        },
+        {
+          "id": "tt22796890",
+          "title": "Hell House LLC Origins: The Carmichael Manor",
+          "year": 2023
+        }
+      ]
+    },
+    {
+      "name": "Hostel",
+      "count": 3,
+      "titles": [
+        {
+          "id": "tt0450278",
+          "title": "Hostel",
+          "year": 2006
+        },
+        {
+          "id": "tt0498353",
+          "title": "Hostel: Part II",
+          "year": 2007
+        },
+        {
+          "id": "tt1255916",
+          "title": "Hostel: Part III",
+          "year": 2011
+        }
+      ]
+    },
+    {
+      "name": "I Know What You Did Last Summer",
+      "count": 4,
+      "titles": [
+        {
+          "id": "tt0119345",
+          "title": "I Know What You Did Last Summer",
+          "year": 1997
+        },
+        {
+          "id": "tt0130018",
+          "title": "I Still Know What You Did Last Summer",
+          "year": 1998
+        },
+        {
+          "id": "tt0469111",
+          "title": "I'll Always Know What You Did Last Summer",
+          "year": 2006
+        },
+        {
+          "id": "tt4045450",
+          "title": "I Know What You Did Last Summer",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "name": "Jeepers Creepers",
+      "count": 3,
+      "titles": [
+        {
+          "id": "tt0263488",
+          "title": "Jeepers Creepers",
+          "year": 2001
+        },
+        {
+          "id": "tt0301470",
+          "title": "Jeepers Creepers 2",
+          "year": 2003
+        },
+        {
+          "id": "tt1139592",
+          "title": "Jeepers Creepers 3",
+          "year": 2017
+        }
+      ]
+    },
+    {
+      "name": "Hatchet",
+      "count": 4,
+      "titles": [
+        {
+          "id": "tt0422401",
+          "title": "Hatchet",
+          "year": 2006
+        },
+        {
+          "id": "tt1270835",
+          "title": "Hatchet II",
+          "year": 2010
+        },
+        {
+          "id": "tt1870419",
+          "title": "Hatchet III",
+          "year": 2013
+        },
+        {
+          "id": "tt5534434",
+          "title": "Victor Crowley",
+          "year": 2017
+        }
+      ]
+    },
+    {
+      "name": "Rob Zombie – Firefly trilogy",
+      "count": 3,
+      "titles": [
+        {
+          "id": "tt0251736",
+          "title": "House of 1000 Corpses",
+          "year": 2003
+        },
+        {
+          "id": "tt0395584",
+          "title": "The Devil's Rejects",
+          "year": 2005
+        },
+        {
+          "id": "tt8134742",
+          "title": "3 from Hell",
+          "year": 2019
+        }
+      ]
+    },
+    {
+      "name": "Leprechaun – original run",
+      "count": 6,
+      "titles": [
+        {
+          "id": "tt0107387",
+          "title": "Leprechaun",
+          "year": 1993
+        },
+        {
+          "id": "tt0110329",
+          "title": "Leprechaun 2",
+          "year": 1994
+        },
+        {
+          "id": "tt0113636",
+          "title": "Leprechaun 3",
+          "year": 1995
+        },
+        {
+          "id": "tt0116861",
+          "title": "Leprechaun 4: In Space",
+          "year": 1997
+        },
+        {
+          "id": "tt0209095",
+          "title": "Leprechaun in the Hood",
+          "year": 2000
+        },
+        {
+          "id": "tt0339294",
+          "title": "Leprechaun: Back 2 tha Hood",
+          "year": 2003
+        }
+      ]
+    },
+    {
+      "name": "Puppet Master – original run",
+      "count": 5,
+      "titles": [
+        {
+          "id": "tt0098143",
+          "title": "Puppetmaster",
+          "year": 1989
+        },
+        {
+          "id": "tt0100438",
+          "title": "Puppet Master II",
+          "year": 1990
+        },
+        {
+          "id": "tt0102728",
+          "title": "Puppet Master III: Toulon's Revenge",
+          "year": 1992
+        },
+        {
+          "id": "tt0107899",
+          "title": "Puppet Master 4",
+          "year": 1993
+        },
+        {
+          "id": "tt0110916",
+          "title": "Puppet Master 5",
+          "year": 1994
+        }
+      ]
+    },
+    {
+      "name": "Critters",
+      "count": 4,
+      "titles": [
+        {
+          "id": "tt0090887",
+          "title": "Critters",
+          "year": 1986
+        },
+        {
+          "id": "tt0094919",
+          "title": "Critters 2",
+          "year": 1988
+        },
+        {
+          "id": "tt0101627",
+          "title": "Critters 3",
+          "year": 1991
+        },
+        {
+          "id": "tt0101628",
+          "title": "Critters 4",
+          "year": 1992
+        }
+      ]
+    },
+    {
+      "name": "Sleepaway Camp",
+      "count": 3,
+      "titles": [
+        {
+          "id": "tt0086320",
+          "title": "Sleepaway Camp",
+          "year": 1983
+        },
+        {
+          "id": "tt0096118",
+          "title": "Sleepaway Camp II: Unhappy Campers",
+          "year": 1988
+        },
+        {
+          "id": "tt0096119",
+          "title": "Sleepaway Camp III: Teenage Wasteland",
+          "year": 1989
+        }
+      ]
+    },
+    {
+      "name": "The Human Centipede",
+      "count": 3,
+      "titles": [
+        {
+          "id": "tt1467304",
+          "title": "The Human Centipede (First Sequence)",
+          "year": 2009
+        },
+        {
+          "id": "tt1530509",
+          "title": "The Human Centipede 2 (Full Sequence)",
+          "year": 2011
+        },
+        {
+          "id": "tt1883367",
+          "title": "The Human Centipede 3 (Final Sequence)",
+          "year": 2015
+        }
+      ]
+    },
+    {
+      "name": "From Dusk Till Dawn",
+      "count": 3,
+      "titles": [
+        {
+          "id": "tt0116367",
+          "title": "From Dusk Till Dawn",
+          "year": 1996
+        },
+        {
+          "id": "tt0120860",
+          "title": "From Dusk Till Dawn 2: Texas Blood Money",
+          "year": 1999
+        },
+        {
+          "id": "tt0120695",
+          "title": "From Dusk Till Dawn 3: The Hangman's Daughter",
+          "year": 2000
         }
       ]
     },
