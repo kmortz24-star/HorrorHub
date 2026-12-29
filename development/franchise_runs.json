@@ -1,5 +1,5 @@
 {
-  "description": "Editorial franchise runs, ordered by release. No automatic collection membership. Groups must be complete before publishing; two intentional two-film exceptions. Hannibal includes Manhunter as an alternate adaptation, not the same continuity. Franchise eligibility is independent of individual film ratings.",
+  "description": "Curated complete franchise runs, including recognizable sequels even when weaker; selected alternate continuity grouped together. Excluded collections preserved. Two intentional duologies. No quality cutoff for individual installments. Omit incomplete groups until resolved.",
   "excluded_collections": [
     "Carrie",
     "Living Dead",
@@ -163,6 +163,63 @@
         {
           "title": "Halloween Ends",
           "year": 2022
+        }
+      ]
+    },
+    {
+      "name": "Texas Chainsaw – original run",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "The Texas Chain Saw Massacre",
+          "year": 1974,
+          "imdb": "tt0072271"
+        },
+        {
+          "title": "The Texas Chainsaw Massacre Part 2",
+          "year": 1986,
+          "imdb": "tt0092076"
+        },
+        {
+          "title": "Leatherface: Texas Chainsaw Massacre III",
+          "year": 1990,
+          "imdb": "tt0099994"
+        },
+        {
+          "title": "Texas Chainsaw Massacre: The Next Generation",
+          "year": 1995,
+          "imdb": "tt0110978"
+        }
+      ]
+    },
+    {
+      "name": "Texas Chainsaw – alternate continuities",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "The Texas Chainsaw Massacre",
+          "year": 2003,
+          "imdb": "tt0324216"
+        },
+        {
+          "title": "The Texas Chainsaw Massacre: The Beginning",
+          "year": 2006,
+          "imdb": "tt0420294"
+        },
+        {
+          "title": "Texas Chainsaw 3D",
+          "year": 2013,
+          "imdb": "tt1572315"
+        },
+        {
+          "title": "Leatherface",
+          "year": 2017,
+          "imdb": "tt2620590"
+        },
+        {
+          "title": "Texas Chainsaw Massacre",
+          "year": 2022,
+          "imdb": "tt11755740"
         }
       ]
     },
@@ -394,6 +451,11 @@
         {
           "title": "Jason X",
           "year": 2001
+        },
+        {
+          "title": "Freddy vs. Jason",
+          "year": 2003,
+          "imdb": "tt0329101"
         }
       ]
     },
@@ -469,7 +531,7 @@
       ]
     },
     {
-      "name": "Evil Dead – original trilogy",
+      "name": "Evil Dead",
       "allow_two": false,
       "titles": [
         {
@@ -484,6 +546,16 @@
         {
           "title": "Army of Darkness",
           "year": 1992
+        },
+        {
+          "title": "Evil Dead",
+          "year": 2013,
+          "imdb": "tt1288558"
+        },
+        {
+          "title": "Evil Dead Rise",
+          "year": 2023,
+          "imdb": "tt13345606"
         }
       ]
     },
@@ -645,6 +717,11 @@
         {
           "title": "Paranormal Activity: The Ghost Dimension",
           "year": 2015
+        },
+        {
+          "title": "Paranormal Activity: Next of Kin",
+          "year": 2021,
+          "imdb": "tt10515988"
         }
       ]
     },
@@ -671,7 +748,7 @@
       ]
     },
     {
-      "name": "Hellraiser – early continuity",
+      "name": "Hellraiser – original series",
       "allow_two": false,
       "titles": [
         {
@@ -689,6 +766,36 @@
         {
           "title": "Hellraiser: Bloodline",
           "year": 1996
+        },
+        {
+          "title": "Hellraiser: Inferno",
+          "year": 2000,
+          "imdb": "tt0229440"
+        },
+        {
+          "title": "Hellraiser: Hellseeker",
+          "year": 2002,
+          "imdb": "tt0274546"
+        },
+        {
+          "title": "Hellraiser: Deader",
+          "year": 2005,
+          "imdb": "tt0337636"
+        },
+        {
+          "title": "Hellraiser: Hellworld",
+          "year": 2005,
+          "imdb": "tt0354623"
+        },
+        {
+          "title": "Hellraiser: Revelations",
+          "year": 2011,
+          "imdb": "tt1716747"
+        },
+        {
+          "title": "Hellraiser: Judgment",
+          "year": 2018,
+          "imdb": "tt5476182"
         }
       ]
     },
@@ -710,6 +817,442 @@
           "title": "MaXXXine",
           "year": 2024,
           "imdb": "tt22048412"
+        }
+      ]
+    },
+    {
+      "name": "The Ring",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "The Ring",
+          "year": 2002,
+          "imdb": "tt0298130"
+        },
+        {
+          "title": "The Ring Two",
+          "year": 2005,
+          "imdb": "tt0377109"
+        },
+        {
+          "title": "Rings",
+          "year": 2017,
+          "imdb": "tt0498381"
+        }
+      ]
+    },
+    {
+      "name": "The Grudge",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "The Grudge",
+          "year": 2004,
+          "imdb": "tt0391198"
+        },
+        {
+          "title": "The Grudge 2",
+          "year": 2006,
+          "imdb": "tt0433386"
+        },
+        {
+          "title": "The Grudge 3",
+          "year": 2009,
+          "imdb": "tt1053859"
+        }
+      ]
+    },
+    {
+      "name": "Fear Street",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "Fear Street: 1994",
+          "year": 2021,
+          "imdb": "tt6566576"
+        },
+        {
+          "title": "Fear Street: 1978",
+          "year": 2021,
+          "imdb": "tt9701940"
+        },
+        {
+          "title": "Fear Street: 1666",
+          "year": 2021,
+          "imdb": "tt9701942"
+        },
+        {
+          "title": "Fear Street: Prom Queen",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "name": "The Strangers",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "The Strangers",
+          "year": 2008,
+          "imdb": "tt0482606"
+        },
+        {
+          "title": "The Strangers: Prey at Night",
+          "year": 2018,
+          "imdb": "tt1285009"
+        },
+        {
+          "title": "The Strangers: Chapter 1",
+          "year": 2024,
+          "imdb": "tt22050754"
+        },
+        {
+          "title": "The Strangers: Chapter 2",
+          "year": 2025
+        },
+        {
+          "title": "The Strangers: Chapter 3",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "name": "V/H/S",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "V/H/S",
+          "year": 2012,
+          "imdb": "tt2105044"
+        },
+        {
+          "title": "V/H/S/2",
+          "year": 2013,
+          "imdb": "tt2450186"
+        },
+        {
+          "title": "V/H/S: Viral",
+          "year": 2014,
+          "imdb": "tt3704538"
+        },
+        {
+          "title": "V/H/S/94",
+          "year": 2021,
+          "imdb": "tt14867006"
+        },
+        {
+          "title": "V/H/S/99",
+          "year": 2022,
+          "imdb": "tt21651560"
+        },
+        {
+          "title": "V/H/S/85",
+          "year": 2023,
+          "imdb": "tt22640398"
+        },
+        {
+          "title": "V/H/S/Beyond",
+          "year": 2024
+        },
+        {
+          "title": "V/H/S/Halloween",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "name": "Hell House LLC",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "Hell House LLC",
+          "year": 2015,
+          "imdb": "tt4267026"
+        },
+        {
+          "title": "Hell House LLC II: The Abaddon Hotel",
+          "year": 2018,
+          "imdb": "tt8707374"
+        },
+        {
+          "title": "Hell House LLC III: Lake of Fire",
+          "year": 2019,
+          "imdb": "tt10675136"
+        },
+        {
+          "title": "Hell House LLC Origins: The Carmichael Manor",
+          "year": 2023,
+          "imdb": "tt22796890"
+        }
+      ]
+    },
+    {
+      "name": "Hostel",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "Hostel",
+          "year": 2005,
+          "imdb": "tt0450278"
+        },
+        {
+          "title": "Hostel: Part II",
+          "year": 2007,
+          "imdb": "tt0498353"
+        },
+        {
+          "title": "Hostel: Part III",
+          "year": 2011,
+          "imdb": "tt1255916"
+        }
+      ]
+    },
+    {
+      "name": "I Know What You Did Last Summer",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "I Know What You Did Last Summer",
+          "year": 1997,
+          "imdb": "tt0119345"
+        },
+        {
+          "title": "I Still Know What You Did Last Summer",
+          "year": 1998,
+          "imdb": "tt0130018"
+        },
+        {
+          "title": "I'll Always Know What You Did Last Summer",
+          "year": 2006,
+          "imdb": "tt0469111"
+        },
+        {
+          "title": "I Know What You Did Last Summer",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "name": "Jeepers Creepers",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "Jeepers Creepers",
+          "year": 2001,
+          "imdb": "tt0263488"
+        },
+        {
+          "title": "Jeepers Creepers 2",
+          "year": 2003,
+          "imdb": "tt0301470"
+        },
+        {
+          "title": "Jeepers Creepers 3",
+          "year": 2017,
+          "imdb": "tt1139592"
+        }
+      ]
+    },
+    {
+      "name": "Hatchet",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "Hatchet",
+          "year": 2006,
+          "imdb": "tt0422401"
+        },
+        {
+          "title": "Hatchet II",
+          "year": 2010,
+          "imdb": "tt1270835"
+        },
+        {
+          "title": "Hatchet III",
+          "year": 2013,
+          "imdb": "tt1870419"
+        },
+        {
+          "title": "Victor Crowley",
+          "year": 2017,
+          "imdb": "tt5534434"
+        }
+      ]
+    },
+    {
+      "name": "Rob Zombie – Firefly trilogy",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "House of 1000 Corpses",
+          "year": 2003,
+          "imdb": "tt0251736"
+        },
+        {
+          "title": "The Devil's Rejects",
+          "year": 2005,
+          "imdb": "tt0395584"
+        },
+        {
+          "title": "3 from Hell",
+          "year": 2019,
+          "imdb": "tt8134742"
+        }
+      ]
+    },
+    {
+      "name": "Leprechaun – original run",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "Leprechaun",
+          "year": 1993,
+          "imdb": "tt0107387"
+        },
+        {
+          "title": "Leprechaun 2",
+          "year": 1994,
+          "imdb": "tt0110329"
+        },
+        {
+          "title": "Leprechaun 3",
+          "year": 1995,
+          "imdb": "tt0113636"
+        },
+        {
+          "title": "Leprechaun 4: In Space",
+          "year": 1996,
+          "imdb": "tt0116861"
+        },
+        {
+          "title": "Leprechaun in the Hood",
+          "year": 2000,
+          "imdb": "tt0209095"
+        },
+        {
+          "title": "Leprechaun: Back 2 tha Hood",
+          "year": 2003,
+          "imdb": "tt0339294"
+        }
+      ]
+    },
+    {
+      "name": "Puppet Master – original run",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "Puppet Master",
+          "year": 1989,
+          "imdb": "tt0098143"
+        },
+        {
+          "title": "Puppet Master II",
+          "year": 1990,
+          "imdb": "tt0100438"
+        },
+        {
+          "title": "Puppet Master III: Toulon's Revenge",
+          "year": 1991,
+          "imdb": "tt0102728"
+        },
+        {
+          "title": "Puppet Master 4",
+          "year": 1993,
+          "imdb": "tt0107899"
+        },
+        {
+          "title": "Puppet Master 5: The Final Chapter",
+          "year": 1994,
+          "imdb": "tt0110916"
+        }
+      ]
+    },
+    {
+      "name": "Critters",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "Critters",
+          "year": 1986,
+          "imdb": "tt0090887"
+        },
+        {
+          "title": "Critters 2",
+          "year": 1988,
+          "imdb": "tt0094919"
+        },
+        {
+          "title": "Critters 3",
+          "year": 1991,
+          "imdb": "tt0101627"
+        },
+        {
+          "title": "Critters 4",
+          "year": 1992,
+          "imdb": "tt0101628"
+        }
+      ]
+    },
+    {
+      "name": "Sleepaway Camp",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "Sleepaway Camp",
+          "year": 1983,
+          "imdb": "tt0086320"
+        },
+        {
+          "title": "Sleepaway Camp II: Unhappy Campers",
+          "year": 1988,
+          "imdb": "tt0096118"
+        },
+        {
+          "title": "Sleepaway Camp III: Teenage Wasteland",
+          "year": 1989,
+          "imdb": "tt0096119"
+        }
+      ]
+    },
+    {
+      "name": "The Human Centipede",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "The Human Centipede (First Sequence)",
+          "year": 2009,
+          "imdb": "tt1467304"
+        },
+        {
+          "title": "The Human Centipede 2 (Full Sequence)",
+          "year": 2011,
+          "imdb": "tt1530509"
+        },
+        {
+          "title": "The Human Centipede 3 (Final Sequence)",
+          "year": 2015,
+          "imdb": "tt1883367"
+        }
+      ]
+    },
+    {
+      "name": "From Dusk Till Dawn",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "From Dusk Till Dawn",
+          "year": 1996,
+          "imdb": "tt0116367"
+        },
+        {
+          "title": "From Dusk Till Dawn 2: Texas Blood Money",
+          "year": 1999,
+          "imdb": "tt0120860"
+        },
+        {
+          "title": "From Dusk Till Dawn 3: The Hangman's Daughter",
+          "year": 1999,
+          "imdb": "tt0120695"
         }
       ]
     },
