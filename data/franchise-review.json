@@ -321,6 +321,103 @@
       ]
     },
     {
+      "name": "Friday the 13th – original run",
+      "count": 10,
+      "titles": [
+        {
+          "id": "tt0080761",
+          "title": "Friday the 13th",
+          "year": 1980
+        },
+        {
+          "id": "tt0082418",
+          "title": "Friday the 13th Part 2",
+          "year": 1981
+        },
+        {
+          "id": "tt0083972",
+          "title": "Friday the 13th Part III",
+          "year": 1982
+        },
+        {
+          "id": "tt0087298",
+          "title": "Friday the 13th: The Final Chapter",
+          "year": 1984
+        },
+        {
+          "id": "tt0089173",
+          "title": "Friday the 13th: A New Beginning",
+          "year": 1985
+        },
+        {
+          "id": "tt0091080",
+          "title": "Jason Lives - Friday the 13th Part VI",
+          "year": 1986
+        },
+        {
+          "id": "tt0095179",
+          "title": "Friday the 13th Part VII - The New Blood",
+          "year": 1988
+        },
+        {
+          "id": "tt0097388",
+          "title": "Friday the 13th Part VIII: Jason Takes Manhattan",
+          "year": 1989
+        },
+        {
+          "id": "tt0107254",
+          "title": "Jason Goes to Hell: The Final Friday",
+          "year": 1993
+        },
+        {
+          "id": "tt0211443",
+          "title": "Jason X",
+          "year": 2001
+        }
+      ]
+    },
+    {
+      "name": "A Nightmare on Elm Street – original run",
+      "count": 7,
+      "titles": [
+        {
+          "id": "tt0087800",
+          "title": "A Nightmare on Elm Street",
+          "year": 1984
+        },
+        {
+          "id": "tt0089686",
+          "title": "A Nightmare on Elm Street Part 2: Freddy's Revenge",
+          "year": 1985
+        },
+        {
+          "id": "tt0093629",
+          "title": "A Nightmare on Elm Street 3: Dream Warriors",
+          "year": 1987
+        },
+        {
+          "id": "tt0095742",
+          "title": "A Nightmare on Elm Street 4: The Dream Master",
+          "year": 1988
+        },
+        {
+          "id": "tt0097981",
+          "title": "A Nightmare on Elm Street: The Dream Child",
+          "year": 1989
+        },
+        {
+          "id": "tt0101917",
+          "title": "Freddy's Dead: The Final Nightmare",
+          "year": 1991
+        },
+        {
+          "id": "tt0111686",
+          "title": "Wes Craven's New Nightmare",
+          "year": 1994
+        }
+      ]
+    },
+    {
       "name": "Child's Play – original continuity",
       "count": 7,
       "titles": [
@@ -653,24 +750,5 @@
       ]
     }
   ],
-  "omitted_incomplete_groups": [
-    {
-      "group": "Friday the 13th – original run",
-      "unresolved": [
-        "Friday the 13th Part VI: Jason Lives"
-      ],
-      "resolved_count": 9,
-      "expected_count": 10
-    },
-    {
-      "group": "A Nightmare on Elm Street – original run",
-      "unresolved": [
-        "A Nightmare on Elm Street 2: Freddy's Revenge",
-        "A Nightmare on Elm Street 5: The Dream Child",
-        "New Nightmare"
-      ],
-      "resolved_count": 4,
-      "expected_count": 7
-    }
-  ]
+  "omitted_incomplete_groups": []
 }

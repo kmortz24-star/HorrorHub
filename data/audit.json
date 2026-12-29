@@ -24,7 +24,7 @@
     "cult": 5
   },
   "excluded_from_master": 0,
-  "unique_visible": 2574,
+  "unique_visible": 2580,
   "counts": {
     "new-trending": 82,
     "daily-shuffle": 200,
@@ -35,7 +35,7 @@
     "1995-2009": 441,
     "2010-present": 650,
     "b-horror": 300,
-    "franchises": 104,
+    "franchises": 121,
     "slasher": 192,
     "supernatural": 400,
     "found-footage": 113,
@@ -57,27 +57,8 @@
   "daily_shuffle_movie_only": true,
   "daily_shuffle_series_count": 0,
   "b_style_filter": true,
-  "franchise_group_count": 22,
-  "franchise_missing": [
-    {
-      "group": "Friday the 13th \u2013 original run",
-      "unresolved": [
-        "Friday the 13th Part VI: Jason Lives"
-      ],
-      "resolved_count": 9,
-      "expected_count": 10
-    },
-    {
-      "group": "A Nightmare on Elm Street \u2013 original run",
-      "unresolved": [
-        "A Nightmare on Elm Street 2: Freddy's Revenge",
-        "A Nightmare on Elm Street 5: The Dream Child",
-        "New Nightmare"
-      ],
-      "resolved_count": 4,
-      "expected_count": 7
-    }
-  ],
+  "franchise_group_count": 24,
+  "franchise_missing": [],
   "franchise_counts": {
     "Hannibal Lecter": 5,
     "Scream": 7,
@@ -89,6 +70,8 @@
     "Annabelle": 3,
     "Insidious": 5,
     "Final Destination": 6,
+    "Friday the 13th \u2013 original run": 10,
+    "A Nightmare on Elm Street \u2013 original run": 7,
     "Child's Play \u2013 original continuity": 7,
     "Evil Dead \u2013 original trilogy": 3,
     "Terrifier": 3,
