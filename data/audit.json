@@ -27,8 +27,10 @@
   "b_fan_or_editorial": 44,
   "b_ranked_top50_fan_or_editorial": 41,
   "b_discovery_top50_fan_or_editorial": 4,
-  "b_shuffle_from_below_ranked_top22pct": 16,
+  "b_shuffle_from_below_ranked_top22pct": 7,
   "b_horror_weekly_rotation": true,
+  "b_daily_shuffle_count": 10,
+  "b_daily_shuffle_target": 10,
   "home_release_held": [
     "Werwulf",
     "Haunted Carnival",
