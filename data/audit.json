@@ -1,10 +1,10 @@
 {
-  "master": 4970,
+  "master": 4971,
   "global_exclusions": {
     "tt28535715": "Whalefall: survival thriller, not the intended horror viewing mood."
   },
   "excluded_from_master": 0,
-  "unique_visible": 2758,
+  "unique_visible": 2759,
   "counts": {
     "new-trending": 84,
     "daily-shuffle": 200,
@@ -36,6 +36,12 @@
   "b_daily_shuffle_count": 10,
   "daily_shuffle_movie_only": true,
   "daily_shuffle_series_count": 0,
+  "b_user_favorites": [
+    {
+      "title": "ThanksKilling",
+      "rank": 1
+    }
+  ],
   "b_daily_shuffle_target": 10,
   "b_daily_top25_count": 6,
   "b_daily_lower75_count": 4,
