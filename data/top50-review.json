@@ -503,324 +503,188 @@
   ],
   "daily-shuffle": [
     {
-      "id": "tt0133751",
-      "title": "The Faculty",
-      "year": 1998,
-      "rating": 6.581,
-      "votes": 2468,
-      "score": 0.6953,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt27802490",
-      "title": "Exhuma",
-      "year": 2024,
-      "rating": 7.615,
-      "votes": 897,
-      "score": 0.674,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt6611916",
-      "title": "Kingdom",
-      "year": 2019,
-      "rating": 8.187,
-      "votes": 1317,
-      "score": 0.6966,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt12306692",
-      "title": "American Horror Stories",
-      "year": 2021,
-      "rating": 7.725,
-      "votes": 1022,
-      "score": 0.6816,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt2870612",
-      "title": "As Above, So Below",
-      "year": 2014,
-      "rating": 6.759,
-      "votes": 4108,
-      "score": 0.7621,
+      "id": "tt0117571",
+      "title": "Scream",
+      "year": 1996,
+      "rating": 7.44,
+      "votes": 8532,
+      "score": 0.8821,
       "fit_evidence": [],
       "fan_sources": [
-        "general:https://www.reddit.com/r/horror/comments/ufqeyz"
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-13",
+        "general:https://www.reddit.com/r/horror/comments/ufqeyz",
+        "general:https://www.reddit.com/r/horror/comments/j318wd"
       ]
     },
     {
-      "id": "tt1020530",
-      "title": "Eden Lake",
-      "year": 2008,
-      "rating": 6.835,
-      "votes": 2288,
-      "score": 0.6909,
+      "id": "tt4216984",
+      "title": "Wolf Man",
+      "year": 2025,
+      "rating": 6.095,
+      "votes": 1129,
+      "score": 0.6464,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt0099700",
-      "title": "Gremlins 2: The New Batch",
-      "year": 1990,
-      "rating": 6.527,
-      "votes": 3086,
-      "score": 0.6973,
+      "id": "tt0085407",
+      "title": "The Dead Zone",
+      "year": 1983,
+      "rating": 7.009,
+      "votes": 1979,
+      "score": 0.7008,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt7740496",
-      "title": "Nightmare Alley",
-      "year": 2021,
-      "rating": 6.9,
-      "votes": 3615,
-      "score": 0.6828,
+      "id": "tt0289765",
+      "title": "Red Dragon",
+      "year": 2002,
+      "rating": 7.053,
+      "votes": 5027,
+      "score": 0.7131,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt0024216",
-      "title": "King Kong",
-      "year": 1933,
-      "rating": 7.6,
-      "votes": 1725,
+      "id": "tt0450385",
+      "title": "1408",
+      "year": 2007,
+      "rating": 6.702,
+      "votes": 5243,
+      "score": 0.7007,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0071222",
+      "title": "Black Christmas",
+      "year": 1974,
+      "rating": 6.965,
+      "votes": 1052,
+      "score": 0.6912,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0134084",
+      "title": "Scream 3",
+      "year": 2000,
+      "rating": 6.0,
+      "votes": 4323,
+      "score": 0.6913,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt1502407",
+      "title": "Halloween",
+      "year": 2018,
+      "rating": 6.557,
+      "votes": 5302,
+      "score": 0.6847,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt1591095",
+      "title": "Insidious",
+      "year": 2011,
+      "rating": 6.957,
+      "votes": 7867,
+      "score": 0.7064,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt4267026",
+      "title": "Hell House LLC",
+      "year": 2015,
+      "rating": 6.488,
+      "votes": 748,
+      "score": 0.6605,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0166792",
+      "title": "Scooby-Doo on Zombie Island",
+      "year": 1998,
+      "rating": 7.668,
+      "votes": 907,
+      "score": 0.7028,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0093177",
+      "title": "Hellraiser",
+      "year": 1987,
+      "rating": 6.888,
+      "votes": 3141,
+      "score": 0.7767,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-25"
+      ]
+    },
+    {
+      "id": "tt0448134",
+      "title": "Sunshine",
+      "year": 2007,
+      "rating": 6.975,
+      "votes": 4635,
+      "score": 0.7044,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt37287335",
+      "title": "Obsession",
+      "year": 2026,
+      "rating": 8.128,
+      "votes": 7178,
       "score": 0.7105,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt1188729",
-      "title": "Pandorum",
+      "id": "tt0844479",
+      "title": "The Collector",
       "year": 2009,
-      "rating": 6.605,
-      "votes": 2864,
-      "score": 0.6882,
+      "rating": 6.634,
+      "votes": 1803,
+      "score": 0.6825,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt34385135",
-      "title": "Colony",
-      "year": 2026,
-      "rating": 8.122,
-      "votes": 1758,
-      "score": 0.691,
+      "id": "tt0079641",
+      "title": "Nosferatu the Vampyre",
+      "year": 1979,
+      "rating": 7.274,
+      "votes": 1181,
+      "score": 0.6988,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt0364376",
-      "title": "The Gingerdead Man",
+      "id": "tt0432348",
+      "title": "Saw II",
       "year": 2005,
-      "rating": 3.784,
-      "votes": 118,
-      "score": 0.6446,
-      "fit_evidence": [],
-      "fan_sources": [
-        "b:https://www.reddit.com/r/horror/comments/ryuvvq"
-      ]
-    },
-    {
-      "id": "tt0051554",
-      "title": "Dracula",
-      "year": 1958,
-      "rating": 7.2,
-      "votes": 758,
-      "score": 0.6911,
+      "rating": 6.614,
+      "votes": 6221,
+      "score": 0.7036,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt0295700",
-      "title": "Wrong Turn",
-      "year": 2003,
-      "rating": 6.41,
-      "votes": 3223,
-      "score": 0.6931,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0365748",
-      "title": "Shaun of the Dead",
-      "year": 2004,
-      "rating": 7.546,
-      "votes": 9979,
-      "score": 0.8017,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-30"
-      ]
-    },
-    {
-      "id": "tt0202493",
-      "title": "Curse of the Blair Witch",
-      "year": 1999,
-      "rating": 6.191,
-      "votes": 149,
-      "score": 0.6492,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0093437",
-      "title": "The Lost Boys",
-      "year": 1987,
-      "rating": 7.121,
-      "votes": 2491,
-      "score": 0.7061,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0081505",
-      "title": "The Shining",
-      "year": 1980,
-      "rating": 8.198,
-      "votes": 19945,
-      "score": 0.8184,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-1"
-      ]
-    },
-    {
-      "id": "tt35538033",
-      "title": "Resident Evil",
-      "year": 2026,
-      "rating": 7.488,
-      "votes": 3175,
-      "score": 0.6867,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt26547864",
-      "title": "The Conference",
-      "year": 2023,
-      "rating": 5.495,
-      "votes": 443,
-      "score": 0.625,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt1588170",
-      "title": "I Saw the Devil",
-      "year": 2010,
-      "rating": 7.805,
-      "votes": 3302,
-      "score": 0.7127,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0088993",
-      "title": "Day of the Dead",
-      "year": 1985,
-      "rating": 7.022,
-      "votes": 1501,
-      "score": 0.6972,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0082307",
-      "title": "The Beyond",
-      "year": 1981,
-      "rating": 6.857,
-      "votes": 722,
-      "score": 0.7214,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt3811906",
-      "title": "Malignant",
-      "year": 2021,
-      "rating": 6.725,
-      "votes": 2852,
-      "score": 0.6761,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0054215",
-      "title": "Psycho",
-      "year": 1960,
-      "rating": 8.401,
-      "votes": 11601,
-      "score": 0.8224,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-20"
-      ]
-    },
-    {
-      "id": "tt0092563",
-      "title": "Angel Heart",
-      "year": 1987,
-      "rating": 7.119,
-      "votes": 1874,
-      "score": 0.7022,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt2628232",
-      "title": "Penny Dreadful",
-      "year": 2014,
-      "rating": 7.8,
-      "votes": 1618,
-      "score": 0.698,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt7914416",
-      "title": "One Cut of the Dead",
-      "year": 2017,
-      "rating": 7.602,
-      "votes": 1107,
-      "score": 0.6851,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt8760708",
-      "title": "M3GAN",
-      "year": 2022,
-      "rating": 6.985,
-      "votes": 5184,
-      "score": 0.6881,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt7798634",
-      "title": "Ready or Not",
-      "year": 2019,
-      "rating": 7.087,
-      "votes": 6161,
-      "score": 0.7681,
-      "fit_evidence": [],
-      "fan_sources": [
-        "general:https://www.reddit.com/r/horror/comments/ufqeyz"
-      ]
-    },
-    {
-      "id": "tt2049403",
-      "title": "Beetlejuice Beetlejuice",
-      "year": 2024,
-      "rating": 6.9,
-      "votes": 3538,
-      "score": 0.6789,
+      "id": "tt0197521",
+      "title": "Godzilla, King of the Monsters!",
+      "year": 1956,
+      "rating": 6.485,
+      "votes": 300,
+      "score": 0.6644,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -837,34 +701,300 @@
       ]
     },
     {
-      "id": "tt0078748",
-      "title": "Alien",
-      "year": 1979,
-      "rating": 8.178,
-      "votes": 17393,
-      "score": 0.818,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-4"
-      ]
-    },
-    {
-      "id": "tt2243973",
-      "title": "Hannibal",
-      "year": 2013,
-      "rating": 8.26,
-      "votes": 3195,
-      "score": 0.7177,
+      "id": "tt0245674",
+      "title": "Thir13en Ghosts",
+      "year": 2001,
+      "rating": 6.174,
+      "votes": 2651,
+      "score": 0.6882,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt4105970",
-      "title": "They Look Like People",
+      "id": "tt23289160",
+      "title": "Godzilla Minus One",
+      "year": 2023,
+      "rating": 7.635,
+      "votes": 3877,
+      "score": 0.6959,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0095088",
+      "title": "Elvira: Mistress of the Dark",
+      "year": 1988,
+      "rating": 6.732,
+      "votes": 667,
+      "score": 0.6803,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0099871",
+      "title": "Jacob's Ladder",
+      "year": 1990,
+      "rating": 7.358,
+      "votes": 2094,
+      "score": 0.7084,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0099611",
+      "title": "Frankenhooker",
+      "year": 1990,
+      "rating": 6.319,
+      "votes": 422,
+      "score": 0.7501,
+      "fit_evidence": [],
+      "fan_sources": [
+        "b-fan:https://www.reddit.com/r/horror/comments/dme4vp",
+        "b-editorial:https://guides.justwatch.com/us/enjoyable-b-horror-movies"
+      ]
+    },
+    {
+      "id": "tt0084787",
+      "title": "The Thing",
+      "year": 1982,
+      "rating": 8.079,
+      "votes": 8604,
+      "score": 0.8859,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-2",
+        "general:https://www.reddit.com/r/horror/comments/j318wd"
+      ]
+    },
+    {
+      "id": "tt0081318",
+      "title": "City of the Living Dead",
+      "year": 1980,
+      "rating": 6.4,
+      "votes": 481,
+      "score": 0.6695,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0072271",
+      "title": "The Texas Chain Saw Massacre",
+      "year": 1974,
+      "rating": 7.29,
+      "votes": 4170,
+      "score": 0.7885,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-9"
+      ]
+    },
+    {
+      "id": "tt5918982",
+      "title": "Possessor",
+      "year": 2020,
+      "rating": 6.371,
+      "votes": 1171,
+      "score": 0.6583,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0489270",
+      "title": "Saw III",
+      "year": 2006,
+      "rating": 6.42,
+      "votes": 5223,
+      "score": 0.6962,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0063522",
+      "title": "Rosemary's Baby",
+      "year": 1968,
+      "rating": 7.817,
+      "votes": 4658,
+      "score": 0.8004,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-21"
+      ]
+    },
+    {
+      "id": "tt0062467",
+      "title": "Wait Until Dark",
+      "year": 1967,
+      "rating": 7.331,
+      "votes": 645,
+      "score": 0.6913,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt1922777",
+      "title": "Sinister",
+      "year": 2012,
+      "rating": 6.874,
+      "votes": 6428,
+      "score": 0.7728,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-40"
+      ]
+    },
+    {
+      "id": "tt18412256",
+      "title": "Alien: Romulus",
+      "year": 2024,
+      "rating": 7.2,
+      "votes": 5201,
+      "score": 0.69,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt21807222",
+      "title": "Saw X",
+      "year": 2023,
+      "rating": 7.135,
+      "votes": 2597,
+      "score": 0.6806,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0364376",
+      "title": "The Gingerdead Man",
+      "year": 2005,
+      "rating": 3.784,
+      "votes": 118,
+      "score": 0.6446,
+      "fit_evidence": [],
+      "fan_sources": [
+        "b:https://www.reddit.com/r/horror/comments/ryuvvq"
+      ]
+    },
+    {
+      "id": "tt5022702",
+      "title": "Hush",
       "year": 2016,
-      "rating": 6.258,
-      "votes": 262,
-      "score": 0.6403,
+      "rating": 6.723,
+      "votes": 5072,
+      "score": 0.6898,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0100814",
+      "title": "Tremors",
+      "year": 1990,
+      "rating": 6.956,
+      "votes": 3834,
+      "score": 0.7087,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0463854",
+      "title": "28 Weeks Later",
+      "year": 2007,
+      "rating": 6.589,
+      "votes": 6111,
+      "score": 0.7005,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0089686",
+      "title": "A Nightmare on Elm Street Part 2: Freddy's Revenge",
+      "year": 1985,
+      "rating": 5.808,
+      "votes": 2281,
+      "score": 0.679,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt7958736",
+      "title": "Ma",
+      "year": 2019,
+      "rating": 5.802,
+      "votes": 2584,
+      "score": 0.6589,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0026138",
+      "title": "Bride of Frankenstein",
+      "year": 1935,
+      "rating": 7.485,
+      "votes": 1190,
+      "score": 0.7031,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0021884",
+      "title": "Frankenstein",
+      "year": 1931,
+      "rating": 7.46,
+      "votes": 1920,
+      "score": 0.7092,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0077402",
+      "title": "Dawn of the Dead",
+      "year": 1978,
+      "rating": 7.5,
+      "votes": 2463,
+      "score": 0.7855,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-38"
+      ]
+    },
+    {
+      "id": "tt0289043",
+      "title": "28 Days Later",
+      "year": 2002,
+      "rating": 7.241,
+      "votes": 9247,
+      "score": 0.797,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-16"
+      ]
+    },
+    {
+      "id": "tt0119194",
+      "title": "Ghosts",
+      "year": 1997,
+      "rating": 8.1,
+      "votes": 308,
+      "score": 0.6942,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt2243537",
+      "title": "A Haunted House",
+      "year": 2013,
+      "rating": 5.937,
+      "votes": 2160,
+      "score": 0.6664,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0092563",
+      "title": "Angel Heart",
+      "year": 1987,
+      "rating": 7.119,
+      "votes": 1874,
+      "score": 0.7022,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -879,148 +1009,24 @@
       "fan_sources": []
     },
     {
-      "id": "tt0059646",
-      "title": "Repulsion",
-      "year": 1965,
-      "rating": 7.35,
-      "votes": 1184,
-      "score": 0.7004,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0187738",
-      "title": "Blade II",
+      "id": "tt0288477",
+      "title": "Ghost Ship",
       "year": 2002,
-      "rating": 6.578,
-      "votes": 5590,
-      "score": 0.705,
+      "rating": 6.02,
+      "votes": 2876,
+      "score": 0.6851,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt0016847",
-      "title": "Faust",
-      "year": 1926,
-      "rating": 7.906,
-      "votes": 437,
-      "score": 0.6963,
+      "id": "tt34385135",
+      "title": "Colony",
+      "year": 2026,
+      "rating": 8.122,
+      "votes": 1758,
+      "score": 0.691,
       "fit_evidence": [],
       "fan_sources": []
-    },
-    {
-      "id": "tt0947798",
-      "title": "Black Swan",
-      "year": 2010,
-      "rating": 7.686,
-      "votes": 16253,
-      "score": 0.7254,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0092991",
-      "title": "Evil Dead II",
-      "year": 1987,
-      "rating": 7.531,
-      "votes": 3810,
-      "score": 0.792,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-22"
-      ]
-    },
-    {
-      "id": "tt0049366",
-      "title": "Invasion of the Body Snatchers",
-      "year": 1956,
-      "rating": 7.448,
-      "votes": 1290,
-      "score": 0.7035,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt1156398",
-      "title": "Zombieland",
-      "year": 2009,
-      "rating": 7.257,
-      "votes": 13850,
-      "score": 0.718,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0098577",
-      "title": "Vampire's Kiss",
-      "year": 1989,
-      "rating": 5.955,
-      "votes": 534,
-      "score": 0.6625,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0099582",
-      "title": "Flatliners",
-      "year": 1990,
-      "rating": 6.513,
-      "votes": 1861,
-      "score": 0.6902,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0055018",
-      "title": "The Innocents",
-      "year": 1961,
-      "rating": 7.47,
-      "votes": 722,
-      "score": 0.6956,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt27534307",
-      "title": "Speak No Evil",
-      "year": 2024,
-      "rating": 7.074,
-      "votes": 2500,
-      "score": 0.6776,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt4216984",
-      "title": "Wolf Man",
-      "year": 2025,
-      "rating": 6.095,
-      "votes": 1129,
-      "score": 0.6464,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt1520211",
-      "title": "The Walking Dead",
-      "year": 2010,
-      "rating": 8.074,
-      "votes": 18497,
-      "score": 0.7331,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt1038988",
-      "title": "[REC]",
-      "year": 2007,
-      "rating": 7.236,
-      "votes": 5196,
-      "score": 0.7832,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-35"
-      ]
     }
   ],
   "must-watch": [

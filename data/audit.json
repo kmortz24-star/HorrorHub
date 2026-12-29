@@ -34,6 +34,8 @@
   "b_shuffle_from_below_ranked_top22pct": 5,
   "b_horror_weekly_rotation": true,
   "b_daily_shuffle_count": 10,
+  "daily_shuffle_movie_only": true,
+  "daily_shuffle_series_count": 0,
   "b_daily_shuffle_target": 10,
   "b_daily_top25_count": 6,
   "b_daily_lower75_count": 4,
