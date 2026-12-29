@@ -90,6 +90,7 @@ def main():
     # Cap broad rows, but retain all explicitly sourced seeds and recent candidates.
     ordered=sorted(candidates.items(),key=lambda kv:(-int(any(f.startswith(("fan-poll:","b-fan:","editorial-","recent")) for f in kv[1][1])),-len(kv[1][1]),-kv[1][0].get("vote_count",0),kv[0]))
     selected=ordered[:8500]
+    print("Selected for metadata verification:",len(selected),flush=True)
     master={}
     def get(pair):
         (kind,_),(item,flags)=pair
