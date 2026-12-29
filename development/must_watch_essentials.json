@@ -435,6 +435,18 @@
       1992
     ],
     [
+      "Obsession",
+      2026
+    ],
+    [
+      "The Crazies",
+      2010
+    ],
+    [
+      "The Ritual",
+      2017
+    ],
+    [
       "Ginger Snaps",
       2000
     ],
@@ -637,6 +649,22 @@
     [
       "Cat People",
       1942
+    ],
+    [
+      "Weapons",
+      2025
+    ],
+    [
+      "The Night House",
+      2021
+    ],
+    [
+      "The Wailing",
+      2016
+    ],
+    [
+      "The Dark and the Wicked",
+      2020
     ]
   ],
   "excluded_examples": [
@@ -648,9 +676,15 @@
     "Hansel & Gretel",
     "Frankenweenie",
     "Resident Evil: Extinction",
-    "Gremlins 2"
+    "Gremlins 2",
+    "Sinners (2025)",
+    "The Menu (2022)",
+    "Interview with the Vampire (1994)",
+    "Backrooms (2026)",
+    "Longlegs (2024)",
+    "10 Cloverfield Lane (2016)"
   ],
-  "middle_end": 108,
+  "middle_end": 111,
   "imdb_overrides": {
     "The Evil Dead|1981": "tt0083907",
     "Aliens|1986": "tt0090605",
@@ -666,6 +700,13 @@
     "Paranormal Activity 2|2010": "tt1536044",
     "Paranormal Activity 3|2011": "tt1778304",
     "Grave Encounters|2011": "tt1703199",
-    "Army of Darkness|1992": "tt0106308"
+    "Army of Darkness|1992": "tt0106308",
+    "Obsession|2026": "tt37287335",
+    "The Crazies|2010": "tt0455407",
+    "The Ritual|2017": "tt5638642",
+    "Weapons|2025": "tt26581740",
+    "The Night House|2021": "tt9731534",
+    "The Wailing|2016": "tt5215952",
+    "The Dark and the Wicked|2020": "tt10229558"
   }
 }
