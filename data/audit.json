@@ -1,32 +1,50 @@
 {
-  "master": 4976,
+  "master": 4975,
   "global_exclusions": {
-    "tt28535715": "Whalefall: survival thriller, not the intended horror viewing mood."
+    "tt28535715": "Whalefall: survival thriller, not the intended horror viewing mood.",
+    "tt0088263": "Michael Jackson's Thriller: music video, not a feature film."
+  },
+  "b_only": {
+    "tt0102293": "Riki-Oh: The Story of Ricky: martial arts and splatter cult crossover, not general horror."
+  },
+  "feature_min_runtime": 60,
+  "era_weights": {
+    "rating": 40,
+    "vote_volume": 25,
+    "fan_evidence": 25,
+    "cult": 10
+  },
+  "genre_weights": {
+    "rating": 30,
+    "vote_volume": 20,
+    "fit": 25,
+    "fan_evidence": 20,
+    "cult": 5
   },
   "excluded_from_master": 0,
-  "unique_visible": 2764,
+  "unique_visible": 2537,
   "counts": {
-    "new-trending": 84,
+    "new-trending": 82,
     "daily-shuffle": 200,
     "must-watch": 149,
     "horror-series": 137,
     "pre-1970": 200,
     "1970-1994": 450,
-    "1995-2009": 450,
+    "1995-2009": 447,
     "2010-present": 650,
     "b-horror": 300,
-    "franchises": 298,
-    "slasher": 244,
+    "franchises": 301,
+    "slasher": 192,
     "supernatural": 400,
-    "found-footage": 159,
+    "found-footage": 113,
     "monsters": 350,
     "gore": 250,
     "sci-fi-horror": 300,
-    "zombies": 196,
+    "zombies": 159,
     "thriller-mystery": 400,
     "comedy-horror": 300,
-    "psychological": 243,
-    "family-halloween": 180
+    "psychological": 192,
+    "family-halloween": 172
   },
   "b_fan_or_editorial": 44,
   "b_ranked_top50_fan_or_editorial": 41,
@@ -84,8 +102,7 @@
     "Dominion of Darkness: Rephaim",
     "No Rest for the Wicked",
     "Kraken",
-    "Pacific",
-    "Insecta"
+    "Pacific"
   ],
   "unresolved_supplemental": [
     [
