@@ -27,7 +27,7 @@
   "unique_visible": 2608,
   "counts": {
     "new-trending": 82,
-    "daily-shuffle": 200,
+    "daily-shuffle": 250,
     "must-watch": 149,
     "horror-series": 137,
     "pre-1970": 200,
@@ -51,9 +51,9 @@
   "b_fan_or_editorial": 44,
   "b_ranked_top50_fan_or_editorial": 40,
   "b_discovery_top50_fan_or_editorial": 6,
-  "b_shuffle_from_below_ranked_top22pct": 5,
+  "b_shuffle_from_below_ranked_top22pct": 6,
   "b_horror_weekly_rotation": true,
-  "b_daily_shuffle_count": 10,
+  "b_daily_shuffle_count": 13,
   "daily_shuffle_movie_only": true,
   "daily_shuffle_series_count": 0,
   "b_style_filter": true,
@@ -111,9 +111,10 @@
       "rank": 1
     }
   ],
-  "b_daily_shuffle_target": 10,
-  "b_daily_top25_count": 6,
-  "b_daily_lower75_count": 4,
+  "daily_shuffle_target": 250,
+  "b_daily_shuffle_target": 13,
+  "b_daily_top25_count": 8,
+  "b_daily_lower75_count": 5,
   "must_watch_admission": "curated_essentials",
   "must_watch_missing": [
     [
