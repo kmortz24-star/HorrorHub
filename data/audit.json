@@ -23,8 +23,8 @@
     "fan_evidence": 10,
     "cult": 5
   },
-  "excluded_from_master": 4,
-  "unique_visible": 2556,
+  "excluded_from_master": 0,
+  "unique_visible": 2564,
   "counts": {
     "new-trending": 82,
     "daily-shuffle": 250,
@@ -42,11 +42,11 @@
     "monsters": 350,
     "gore": 80,
     "sci-fi-horror": 300,
-    "zombies": 149,
+    "zombies": 144,
     "thriller-mystery": 400,
     "comedy-horror": 300,
     "psychological": 137,
-    "family-halloween": 123
+    "family-halloween": 124
   },
   "b_fan_or_editorial": 44,
   "b_ranked_top50_fan_or_editorial": 40,
