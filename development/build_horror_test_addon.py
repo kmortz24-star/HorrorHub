@@ -15,7 +15,7 @@ def build(source,out):
     assert list(catalogs)==[k for k,_ in ROWS]
     assert not any(i in GLOBAL_EXCLUDE for ids in catalogs.values() for i in ids)
     root=out/"test"
-    manifest={"id":"com.kevin.horrorhub.test","version":"0.2.0","name":"Horror Hub TEST","description":"Curated horror discovery catalogs. No streams. This product uses the TMDB API but is not endorsed or certified by TMDB.","resources":["catalog"],"types":["movie","series","all"],"idPrefixes":["tt"],"catalogs":[]}
+    manifest={"id":"com.kevin.horrorhub.test","version":"0.2.1","name":"Horror Hub TEST","description":"Curated horror discovery catalogs. No streams. This product uses the TMDB API but is not endorsed or certified by TMDB.","resources":["catalog"],"types":["movie","series","all"],"idPrefixes":["tt"],"catalogs":[]}
     artwork=Path("ChatGPT Image Sep 7, 2026, 08_24_49 PM.png")
     if artwork.is_file():
         root.mkdir(parents=True,exist_ok=True)
@@ -49,6 +49,9 @@ def build(source,out):
             reconstructed+=json.loads((base/slug/("skip="+str(skip)+".json")).read_text())["metas"]
         assert reconstructed==metas
         audit[slug]={"count":len(metas),"movies":sum(m["type"]=="movie" for m in metas),"series":sum(m["type"]=="series" for m in metas),"first_five":[m["name"] for m in metas[:5]]}
+    f_review=json.loads((source/"franchise-review.json").read_text())
+    assert catalogs["franchises"]==[x["id"] for group in f_review["groups"] for x in group["titles"]]
+    assert all(g["count"]>=3 or g["name"] in {"IT – two-part adaptation","The Shining – direct sequel"} for g in f_review["groups"])
     assert len(manifest["catalogs"])==21
     assert audit["daily-shuffle"]["count"]==200
     must_config=json.loads(Path(__file__).with_name("must_watch_essentials.json").read_text())

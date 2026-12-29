@@ -228,6 +228,47 @@ def enrich(data):
         assert len(existing)==1, f"Cannot uniquely resolve user B Horror favorite {title} ({year})"
         if "user-curated-b-favorite" not in existing[0]["evidence"]:existing[0]["evidence"].append("user-curated-b-favorite")
     return unresolved
+def curate_franchises(data):
+    config=json.loads(Path(__file__).with_name("franchise_runs.json").read_text())
+    resolved=[];missing=[];published=[];used=set()
+    for group in config["groups"]:
+        members=[];unresolved=[]
+        for item in group["titles"]:
+            title=item["title"];year=item["year"];imdb=item.get("imdb")
+            def matches_item(x):
+                return x["type"]=="movie" and (x["id"]==imdb if imdb else norm(title) in {norm(x["title"]),norm(x.get("original_title") or "")} and abs(yr(x)-year)<=1)
+            candidates=[x for x in data if matches_item(x)]
+            exact=[x for x in candidates if yr(x)==year]
+            if len(exact)==1:candidates=exact
+            if len(candidates)!=1:
+                if imdb:
+                    found=(api(f"find/{imdb}",external_source="imdb_id") or {}).get("movie_results",[])
+                else:
+                    found=[x for x in (api("search/movie",query=title) or {}).get("results",[]) if norm(x.get("title",""))==norm(title) and str(x.get("release_date",""))[:4].isdigit() and abs(int(x["release_date"][:4])-year)<=1]
+                exact=[x for x in found if str(x["release_date"])[:4]==str(year)]
+                if len(exact)==1:found=exact
+                if len(found)==1:
+                    z=detail("movie",found[0],["editorial-franchise-member"])
+                    if z and matches_item(z):
+                        existing=next((x for x in data if x["id"]==z["id"]),None)
+                        if existing:candidates=[existing]
+                        else:data.append(z);candidates=[z]
+            if len(candidates)!=1:
+                unresolved.append(title);continue
+            x=candidates[0]
+            try:released=dt.date.fromisoformat(x.get("date",""))<=dt.date.today()
+            except (TypeError,ValueError):released=False
+            if not released or blocked_horror_title(x) or family_only(x) or not feature_eligible(x) or not x.get("poster") or not x.get("overview") or x["id"] in B_ONLY:
+                unresolved.append(title);continue
+            members.append(x)
+        if unresolved or len(members)<(2 if group["allow_two"] else 3) or len({x["id"] for x in members})!=len(members) or any(x["id"] in used for x in members):
+            missing.append({"group":group["name"],"unresolved":unresolved,"resolved_count":len(members),"expected_count":len(group["titles"])});continue
+        published.append({"name":group["name"],"count":len(members),"titles":[{"id":x["id"],"title":x["title"],"year":yr(x)} for x in members]})
+        resolved.extend(members);used.update(x["id"] for x in members)
+    assert any(g["name"]=="Hannibal Lecter" and g["count"]==5 for g in published),"All five Hannibal films must resolve"
+    assert len(published)>=12, "Too few complete editorial franchise runs"
+    return resolved,published,missing
+
 def main():
     p=argparse.ArgumentParser();p.add_argument("--source",required=True);p.add_argument("--out",default="refined");a=p.parse_args()
     with gzip.open(a.source,"rt",encoding="utf-8") as f:data=json.load(f)
@@ -235,16 +276,15 @@ def main():
     data={x["id"]:x for x in data};data=list(data.values())
     excluded=[x for x in data if blocked_horror_title(x)]
     data=[x for x in data if not blocked_horror_title(x)]
+    franchise_members,franchise_groups,franchise_missing=curate_franchises(data)
     for x in data:x["fits"],x["fit_evidence"]=classify(x)
     pools={}
     targets={"horror-series":250,"pre-1970":200,"1970-1994":450,"1995-2009":450,"2010-present":650,"b-horror":300,"franchises":450,"slasher":400,"supernatural":400,"found-footage":300,"monsters":350,"gore":250,"sci-fi-horror":300,"zombies":250,"thriller-mystery":400,"comedy-horror":300,"psychological":300,"family-halloween":180}
     for k,_ in ROWS[3:]:
         candidates=[x for x in data if k in x["fits"]]
         pools[k]=sorted(candidates,key=lambda x:(-(era_score(x) if k in ERAS else score(x,x["fits"][k],k=="b-horror")),x["id"]))[:targets[k]]
-    # Franchise row grouped by recognizable collection; entries ordered chronologically.
-    groups=collections.defaultdict(list)
-    for x in pools["franchises"]:groups[x["collection"]["id"]].append(x)
-    pools["franchises"]=[x for group in sorted(groups.values(),key=lambda a:-max(score(x,.95) for x in a)) if len(group)>=2 for x in sorted(group,key=lambda z:(yr(z),z["id"]))]
+    # Editorial groups, not individual quality gates; no partial collections.
+    pools["franchises"]=franchise_members
     # B Horror has no fixed head. Preserve ranking for review, not presentation.
     b_ranked=list(pools["b-horror"])
     assert all(not b_blocked(x) for x in b_ranked)
@@ -362,9 +402,10 @@ def main():
     with gzip.open(out/"horror-master.json.gz","wt",encoding="utf-8") as f:json.dump(data,f,ensure_ascii=False,separators=(",",":"))
     (out/"catalogs.json").write_text(json.dumps({k:[x["id"] for x in r] for k,r in rows.items()}))
     preview={k:[{"id":x["id"],"title":x["title"],"year":yr(x),"rating":x["vote_average"],"votes":x["vote_count"],"score":round(era_score(x) if k in ERAS else score(x,x["fits"].get(k,1),k=="b-horror"),4),"fit_evidence":x["fit_evidence"].get(k,[]),"fan_sources":[f for f in x["evidence"] if f.startswith(("fan-poll:","b-fan:","general:","b:","b-editorial:","editorial-"))]} for x in row[:50]] for k,row in rows.items()}
+    (out/"franchise-review.json").write_text(json.dumps({"groups":franchise_groups,"omitted_incomplete_groups":franchise_missing},ensure_ascii=False,indent=2))
     (out/"must-watch-full-review.json").write_text(json.dumps([{"id":x["id"],"title":x["title"],"year":yr(x),"rating":x["vote_average"]} for x in must],ensure_ascii=False,indent=2))
     (out/"top50-review.json").write_text(json.dumps(preview,ensure_ascii=False,indent=2))
-    audit={"master":len(data),"global_exclusions":GLOBAL_EXCLUDE,"b_only":B_ONLY,"family_animation_only":True,"demon_slayer_franchise_excluded":True,"feature_min_runtime":60,"era_weights":{"rating":40,"vote_volume":25,"fan_evidence":25,"cult":10},"genre_weights":{"rating":30,"vote_volume":20,"fit":25,"fan_evidence":20,"cult":5},"excluded_from_master":len(excluded),"unique_visible":len({x["id"] for r in rows.values() for x in r}),"counts":{k:len(r) for k,r in rows.items()},"b_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in pools["b-horror"]),"b_ranked_top50_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in b_ranked[:50]),"b_discovery_top50_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in pools["b-horror"][:50]),"b_shuffle_from_below_ranked_top22pct":sum(x["id"] in {z["id"] for z in b_ranked[math.ceil(len(b_ranked)*.22):]} for x in daily),"b_horror_weekly_rotation":True,"b_daily_shuffle_count":sum(x["id"] in b_ids for x in daily),"daily_shuffle_movie_only":True,"daily_shuffle_series_count":sum(x["type"]=="series" for x in daily),"b_style_filter":True,"b_pool_size":len(b_ranked),"b_examples_in_pool":[x["title"] for x in b_ranked if b_example(x)],"b_user_favorites":[{"title":x["title"],"rank":i+1} for i,x in enumerate(b_ranked) if b_user_favorite(x)],"b_daily_shuffle_target":10,"b_daily_top25_count":sum(x["id"] in b_top_ids for x in daily),"b_daily_lower75_count":sum(x["id"] in b_deep_ids for x in daily),"must_watch_admission":"curated_essentials","must_watch_missing":must_missing,"must_watch_requested":len(must_config["titles"]),"must_watch_protected":len(head),"must_watch_tier_counts":[len(t) for t in selected],"new_trending_max_age_days":183,"new_trending_target":100,"home_release_held":held,"unresolved_supplemental":unresolved,"general_source_titles":sum(source_counts(x)[0]>0 for x in data)}
+    audit={"master":len(data),"global_exclusions":GLOBAL_EXCLUDE,"b_only":B_ONLY,"family_animation_only":True,"demon_slayer_franchise_excluded":True,"feature_min_runtime":60,"era_weights":{"rating":40,"vote_volume":25,"fan_evidence":25,"cult":10},"genre_weights":{"rating":30,"vote_volume":20,"fit":25,"fan_evidence":20,"cult":5},"excluded_from_master":len(excluded),"unique_visible":len({x["id"] for r in rows.values() for x in r}),"counts":{k:len(r) for k,r in rows.items()},"b_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in pools["b-horror"]),"b_ranked_top50_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in b_ranked[:50]),"b_discovery_top50_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in pools["b-horror"][:50]),"b_shuffle_from_below_ranked_top22pct":sum(x["id"] in {z["id"] for z in b_ranked[math.ceil(len(b_ranked)*.22):]} for x in daily),"b_horror_weekly_rotation":True,"b_daily_shuffle_count":sum(x["id"] in b_ids for x in daily),"daily_shuffle_movie_only":True,"daily_shuffle_series_count":sum(x["type"]=="series" for x in daily),"b_style_filter":True,"franchise_group_count":len(franchise_groups),"franchise_missing":franchise_missing,"franchise_counts":{g["name"]:g["count"] for g in franchise_groups},"b_pool_size":len(b_ranked),"b_examples_in_pool":[x["title"] for x in b_ranked if b_example(x)],"b_user_favorites":[{"title":x["title"],"rank":i+1} for i,x in enumerate(b_ranked) if b_user_favorite(x)],"b_daily_shuffle_target":10,"b_daily_top25_count":sum(x["id"] in b_top_ids for x in daily),"b_daily_lower75_count":sum(x["id"] in b_deep_ids for x in daily),"must_watch_admission":"curated_essentials","must_watch_missing":must_missing,"must_watch_requested":len(must_config["titles"]),"must_watch_protected":len(head),"must_watch_tier_counts":[len(t) for t in selected],"new_trending_max_age_days":183,"new_trending_target":100,"home_release_held":held,"unresolved_supplemental":unresolved,"general_source_titles":sum(source_counts(x)[0]>0 for x in data)}
     (out/"b-horror-ranked-review.json").write_text(json.dumps([{"id":x["id"],"title":x["title"],"rating":x["vote_average"],"score":round(score(x,x["fits"]["b-horror"],True),4)} for x in b_ranked],indent=2))
     (out/"audit.json").write_text(json.dumps(audit,indent=2))
     print(json.dumps(audit,indent=2))

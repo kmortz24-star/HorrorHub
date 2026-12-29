@@ -1,0 +1,656 @@
+{
+  "description": "Editorial franchise runs, ordered by release. No automatic collection membership. Groups must be complete before publishing; two intentional two-film exceptions. Hannibal includes Manhunter as an alternate adaptation, not the same continuity. Franchise eligibility is independent of individual film ratings.",
+  "excluded_collections": [
+    "Carrie",
+    "Living Dead",
+    "Exorcist",
+    "Omen"
+  ],
+  "groups": [
+    {
+      "name": "Hannibal Lecter",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "Manhunter",
+          "year": 1986,
+          "imdb": "tt0091474"
+        },
+        {
+          "title": "The Silence of the Lambs",
+          "year": 1991,
+          "imdb": "tt0102926"
+        },
+        {
+          "title": "Hannibal",
+          "year": 2001,
+          "imdb": "tt0212985"
+        },
+        {
+          "title": "Red Dragon",
+          "year": 2002,
+          "imdb": "tt0289765"
+        },
+        {
+          "title": "Hannibal Rising",
+          "year": 2007,
+          "imdb": "tt0367959"
+        }
+      ]
+    },
+    {
+      "name": "Scream",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "Scream",
+          "year": 1996
+        },
+        {
+          "title": "Scream 2",
+          "year": 1997
+        },
+        {
+          "title": "Scream 3",
+          "year": 2000
+        },
+        {
+          "title": "Scream 4",
+          "year": 2011
+        },
+        {
+          "title": "Scream",
+          "year": 2022
+        },
+        {
+          "title": "Scream VI",
+          "year": 2023
+        },
+        {
+          "title": "Scream 7",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "name": "Saw",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "Saw",
+          "year": 2004
+        },
+        {
+          "title": "Saw II",
+          "year": 2005
+        },
+        {
+          "title": "Saw III",
+          "year": 2006
+        },
+        {
+          "title": "Saw IV",
+          "year": 2007
+        },
+        {
+          "title": "Saw V",
+          "year": 2008
+        },
+        {
+          "title": "Saw VI",
+          "year": 2009
+        },
+        {
+          "title": "Saw 3D",
+          "year": 2010
+        },
+        {
+          "title": "Jigsaw",
+          "year": 2017
+        },
+        {
+          "title": "Spiral: From the Book of Saw",
+          "year": 2021
+        },
+        {
+          "title": "Saw X",
+          "year": 2023
+        }
+      ]
+    },
+    {
+      "name": "Halloween – original continuity",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "Halloween",
+          "year": 1978
+        },
+        {
+          "title": "Halloween II",
+          "year": 1981
+        },
+        {
+          "title": "Halloween 4: The Return of Michael Myers",
+          "year": 1988
+        },
+        {
+          "title": "Halloween 5: The Revenge of Michael Myers",
+          "year": 1989
+        },
+        {
+          "title": "Halloween: The Curse of Michael Myers",
+          "year": 1995
+        }
+      ]
+    },
+    {
+      "name": "Halloween – modern trilogy",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "Halloween",
+          "year": 2018
+        },
+        {
+          "title": "Halloween Kills",
+          "year": 2021
+        },
+        {
+          "title": "Halloween Ends",
+          "year": 2022
+        }
+      ]
+    },
+    {
+      "name": "Alien – original run",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "Alien",
+          "year": 1979
+        },
+        {
+          "title": "Aliens",
+          "year": 1986,
+          "imdb": "tt0090605"
+        },
+        {
+          "title": "Alien³",
+          "year": 1992,
+          "imdb": "tt0103644"
+        },
+        {
+          "title": "Alien Resurrection",
+          "year": 1997
+        }
+      ]
+    },
+    {
+      "name": "The Conjuring",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "The Conjuring",
+          "year": 2013
+        },
+        {
+          "title": "The Conjuring 2",
+          "year": 2016
+        },
+        {
+          "title": "The Conjuring: The Devil Made Me Do It",
+          "year": 2021
+        },
+        {
+          "title": "The Conjuring: Last Rites",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "name": "Annabelle",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "Annabelle",
+          "year": 2014
+        },
+        {
+          "title": "Annabelle: Creation",
+          "year": 2017
+        },
+        {
+          "title": "Annabelle Comes Home",
+          "year": 2019
+        }
+      ]
+    },
+    {
+      "name": "Insidious",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "Insidious",
+          "year": 2010
+        },
+        {
+          "title": "Insidious: Chapter 2",
+          "year": 2013
+        },
+        {
+          "title": "Insidious: Chapter 3",
+          "year": 2015
+        },
+        {
+          "title": "Insidious: The Last Key",
+          "year": 2018
+        },
+        {
+          "title": "Insidious: The Red Door",
+          "year": 2023
+        }
+      ]
+    },
+    {
+      "name": "Final Destination",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "Final Destination",
+          "year": 2000
+        },
+        {
+          "title": "Final Destination 2",
+          "year": 2003
+        },
+        {
+          "title": "Final Destination 3",
+          "year": 2006
+        },
+        {
+          "title": "The Final Destination",
+          "year": 2009
+        },
+        {
+          "title": "Final Destination 5",
+          "year": 2011
+        },
+        {
+          "title": "Final Destination Bloodlines",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "name": "Friday the 13th – original run",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "Friday the 13th",
+          "year": 1980
+        },
+        {
+          "title": "Friday the 13th Part 2",
+          "year": 1981
+        },
+        {
+          "title": "Friday the 13th Part III",
+          "year": 1982
+        },
+        {
+          "title": "Friday the 13th: The Final Chapter",
+          "year": 1984
+        },
+        {
+          "title": "Friday the 13th: A New Beginning",
+          "year": 1985
+        },
+        {
+          "title": "Friday the 13th Part VI: Jason Lives",
+          "year": 1986
+        },
+        {
+          "title": "Friday the 13th Part VII: The New Blood",
+          "year": 1988
+        },
+        {
+          "title": "Friday the 13th Part VIII: Jason Takes Manhattan",
+          "year": 1989
+        },
+        {
+          "title": "Jason Goes to Hell: The Final Friday",
+          "year": 1993
+        },
+        {
+          "title": "Jason X",
+          "year": 2001
+        }
+      ]
+    },
+    {
+      "name": "A Nightmare on Elm Street – original run",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "A Nightmare on Elm Street",
+          "year": 1984
+        },
+        {
+          "title": "A Nightmare on Elm Street 2: Freddy's Revenge",
+          "year": 1985
+        },
+        {
+          "title": "A Nightmare on Elm Street 3: Dream Warriors",
+          "year": 1987
+        },
+        {
+          "title": "A Nightmare on Elm Street 4: The Dream Master",
+          "year": 1988
+        },
+        {
+          "title": "A Nightmare on Elm Street 5: The Dream Child",
+          "year": 1989
+        },
+        {
+          "title": "Freddy's Dead: The Final Nightmare",
+          "year": 1991
+        },
+        {
+          "title": "New Nightmare",
+          "year": 1994
+        }
+      ]
+    },
+    {
+      "name": "Child's Play – original continuity",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "Child's Play",
+          "year": 1988
+        },
+        {
+          "title": "Child's Play 2",
+          "year": 1990
+        },
+        {
+          "title": "Child's Play 3",
+          "year": 1991
+        },
+        {
+          "title": "Bride of Chucky",
+          "year": 1998
+        },
+        {
+          "title": "Seed of Chucky",
+          "year": 2004
+        },
+        {
+          "title": "Curse of Chucky",
+          "year": 2013
+        },
+        {
+          "title": "Cult of Chucky",
+          "year": 2017
+        }
+      ]
+    },
+    {
+      "name": "Evil Dead – original trilogy",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "The Evil Dead",
+          "year": 1981,
+          "imdb": "tt0083907"
+        },
+        {
+          "title": "Evil Dead II",
+          "year": 1987
+        },
+        {
+          "title": "Army of Darkness",
+          "year": 1992
+        }
+      ]
+    },
+    {
+      "name": "Terrifier",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "Terrifier",
+          "year": 2016,
+          "imdb": "tt4281724"
+        },
+        {
+          "title": "Terrifier 2",
+          "year": 2022
+        },
+        {
+          "title": "Terrifier 3",
+          "year": 2024
+        }
+      ]
+    },
+    {
+      "name": "The Purge",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "The Purge",
+          "year": 2013
+        },
+        {
+          "title": "The Purge: Anarchy",
+          "year": 2014
+        },
+        {
+          "title": "The Purge: Election Year",
+          "year": 2016
+        },
+        {
+          "title": "The First Purge",
+          "year": 2018
+        },
+        {
+          "title": "The Forever Purge",
+          "year": 2021
+        }
+      ]
+    },
+    {
+      "name": "[REC]",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "[REC]",
+          "year": 2007
+        },
+        {
+          "title": "[REC]²",
+          "year": 2009,
+          "imdb": "tt1245112"
+        },
+        {
+          "title": "[REC]³ Genesis",
+          "year": 2012,
+          "imdb": "tt1649444"
+        },
+        {
+          "title": "[REC]⁴ Apocalypse",
+          "year": 2014,
+          "imdb": "tt1649443"
+        }
+      ]
+    },
+    {
+      "name": "Resident Evil – original continuity",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "Resident Evil",
+          "year": 2002
+        },
+        {
+          "title": "Resident Evil: Apocalypse",
+          "year": 2004
+        },
+        {
+          "title": "Resident Evil: Extinction",
+          "year": 2007
+        },
+        {
+          "title": "Resident Evil: Afterlife",
+          "year": 2010
+        },
+        {
+          "title": "Resident Evil: Retribution",
+          "year": 2012
+        },
+        {
+          "title": "Resident Evil: The Final Chapter",
+          "year": 2016
+        }
+      ]
+    },
+    {
+      "name": "Wrong Turn – original run",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "Wrong Turn",
+          "year": 2003
+        },
+        {
+          "title": "Wrong Turn 2: Dead End",
+          "year": 2007
+        },
+        {
+          "title": "Wrong Turn 3: Left for Dead",
+          "year": 2009
+        },
+        {
+          "title": "Wrong Turn 4: Bloody Beginnings",
+          "year": 2011
+        },
+        {
+          "title": "Wrong Turn 5: Bloodlines",
+          "year": 2012
+        },
+        {
+          "title": "Wrong Turn 6: Last Resort",
+          "year": 2014
+        }
+      ]
+    },
+    {
+      "name": "Paranormal Activity – original story",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "Paranormal Activity",
+          "year": 2007,
+          "imdb": "tt1179904"
+        },
+        {
+          "title": "Paranormal Activity 2",
+          "year": 2010
+        },
+        {
+          "title": "Paranormal Activity 3",
+          "year": 2011
+        },
+        {
+          "title": "Paranormal Activity 4",
+          "year": 2012
+        },
+        {
+          "title": "Paranormal Activity: The Marked Ones",
+          "year": 2014
+        },
+        {
+          "title": "Paranormal Activity: The Ghost Dimension",
+          "year": 2015
+        }
+      ]
+    },
+    {
+      "name": "28 Days Later",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "28 Days Later",
+          "year": 2002
+        },
+        {
+          "title": "28 Weeks Later",
+          "year": 2007
+        },
+        {
+          "title": "28 Years Later",
+          "year": 2025
+        },
+        {
+          "title": "28 Years Later: The Bone Temple",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "name": "Hellraiser – early continuity",
+      "allow_two": false,
+      "titles": [
+        {
+          "title": "Hellraiser",
+          "year": 1987
+        },
+        {
+          "title": "Hellbound: Hellraiser II",
+          "year": 1988
+        },
+        {
+          "title": "Hellraiser III: Hell on Earth",
+          "year": 1992
+        },
+        {
+          "title": "Hellraiser: Bloodline",
+          "year": 1996
+        }
+      ]
+    },
+    {
+      "name": "IT – two-part adaptation",
+      "allow_two": true,
+      "titles": [
+        {
+          "title": "IT",
+          "year": 2017,
+          "imdb": "tt1396484"
+        },
+        {
+          "title": "IT Chapter Two",
+          "year": 2019,
+          "imdb": "tt7349950"
+        }
+      ]
+    },
+    {
+      "name": "The Shining – direct sequel",
+      "allow_two": true,
+      "titles": [
+        {
+          "title": "The Shining",
+          "year": 1980,
+          "imdb": "tt0081505"
+        },
+        {
+          "title": "Doctor Sleep",
+          "year": 2019,
+          "imdb": "tt5606664"
+        }
+      ]
+    }
+  ]
+}

@@ -7,6 +7,7 @@ on:
       - development/build_horror_test_addon.py
       - development/rank_horror.py
       - development/must_watch_essentials.json
+      - development/franchise_runs.json
       - development/expand_recent_horror.py
       - development/supplemental_fan_sources.json
       - .github/workflows/horror-test-build.yml
