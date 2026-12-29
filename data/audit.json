@@ -1,0 +1,58 @@
+{
+  "master": 4909,
+  "unique_visible": 2730,
+  "counts": {
+    "new-trending": 39,
+    "daily-shuffle": 200,
+    "must-watch": 200,
+    "horror-series": 136,
+    "pre-1970": 200,
+    "1970-1994": 450,
+    "1995-2009": 450,
+    "2010-present": 650,
+    "b-horror": 300,
+    "franchises": 298,
+    "slasher": 242,
+    "supernatural": 400,
+    "found-footage": 159,
+    "monsters": 350,
+    "gore": 250,
+    "sci-fi-horror": 300,
+    "zombies": 195,
+    "thriller-mystery": 400,
+    "comedy-horror": 300,
+    "psychological": 243,
+    "family-halloween": 180
+  },
+  "b_fan_or_editorial": 44,
+  "b_ranked_top50_fan_or_editorial": 41,
+  "b_discovery_top50_fan_or_editorial": 4,
+  "b_shuffle_from_below_ranked_top22pct": 16,
+  "b_horror_weekly_rotation": true,
+  "home_release_held": [
+    "Werwulf",
+    "Haunted Carnival",
+    "Love Bite",
+    "Mayan - Chapter 1",
+    "Godzilla Minus Zero",
+    "Inherit",
+    "Ferine",
+    "The Revenge of the Black Charro",
+    "Dead Howling",
+    "Species",
+    "Dominion of Darkness: Rephaim"
+  ],
+  "unresolved_supplemental": [
+    [
+      "The Evil Dead",
+      1981,
+      "https://www.reddit.com/r/horror/comments/ufqeyz"
+    ],
+    [
+      "The Evil Dead",
+      1981,
+      "https://www.slashfilm.com/2170054/best-b-horror-movies-ranked/"
+    ]
+  ],
+  "general_source_titles": 51
+}
