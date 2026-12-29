@@ -57,11 +57,16 @@ def fan_signal(x,bmode=False):
 def score(x,fit=1,bmode=False):
     c=confidence(x);r=recognition(x);l=cult_signal(x)
     if bmode:
+        if b_user_favorite(x):return 1.01
         return .40*fan_signal(x,True)+.30*fit+.15*c+.10*l+.05*r
     return .30*fan_signal(x)+.25*fit+.20*c+.15*l+.10*r
 # Explicit editorial corrections, not fan-source claims.
 # User decisions override database genres in every Horror Hub catalog.
 GLOBAL_EXCLUDE={"tt28535715":"Whalefall: survival thriller, not the intended horror viewing mood."}
+# Explicit user favorites affect B Horror ranking, not the weekly presentation order.
+B_USER_FAVORITES={("thankskilling",2009)}
+def b_user_favorite(x):
+    return any(norm(x["title"])==title and abs(yr(x)-year)<=1 for title,year in B_USER_FAVORITES)
 EXCLUDE={
 "slasher":{"the silence of the lambs","se7en","twin peaks fire walk with me","red dragon","hannibal"},
 "found-footage":{"sinister","sinister 2","cam","the ring","ring"},
@@ -87,7 +92,7 @@ def classify(x):
         if n>=10 and v>=5.5 and (t in TV_KEEP or (strong>=5 and tvstrong>=6 and g.intersection({18,9648,10765}) and (35 not in g or strong>=10))):
             fit["horror-series"]=min(1,.5+max(strong,10 if t in TV_KEEP else 0)*.05)
         return fit,why
-    horror=27 in g or general>0 or b>0 or editorial>0 or manual
+    horror=27 in g or general>0 or b>0 or editorial>0 or manual or b_user_favorite(x)
     if family and n>=10 and v>=4.8:
         fit["family-halloween"]=min(1,.5+match_terms(x,TERMS["family-halloween"])[0]*.05)
     if not horror:return fit,why
@@ -119,6 +124,9 @@ def classify(x):
             if general and not b and not manual and cp<10:cf-=.17
             if v<4 and not (b or editorial or manual) and cp<12:pass
             else:fit["b-horror"]=max(.2,cf);why["b-horror"]=h
+    if b_user_favorite(x):
+        fit["b-horror"]=1.0
+        why["b-horror"]=["user-curated B Horror favorite"]
     return fit,why
 def enrich(data):
     sources=json.loads(Path(__file__).with_name("supplemental_fan_sources.json").read_text())
@@ -145,6 +153,18 @@ def enrich(data):
             if len(a)!=1:unresolved.append([title,year,src["url"]]);continue
             flag=src["kind"]+":"+src["url"]
             if flag not in a[0]["evidence"]:a[0]["evidence"].append(flag)
+    for title,year in sorted(B_USER_FAVORITES):
+        existing=[x for x in data if x["type"]=="movie" and b_user_favorite(x)]
+        if not existing:
+            result=api("search/movie",query=title) or {}
+            candidates=[x for x in result.get("results",[]) if norm(x.get("title",""))==title and str(x.get("release_date",""))[:4].isdigit() and abs(int(x["release_date"][:4])-year)<=1]
+            exact=[x for x in candidates if str(x["release_date"])[:4]==str(year)]
+            if len(exact)==1:candidates=exact
+            if len(candidates)==1:
+                z=detail("movie",candidates[0],["user-curated-b-favorite"])
+                if z:data.append(z);existing=[z]
+        assert len(existing)==1, f"Cannot uniquely resolve user B Horror favorite {title} ({year})"
+        if "user-curated-b-favorite" not in existing[0]["evidence"]:existing[0]["evidence"].append("user-curated-b-favorite")
     return unresolved
 def main():
     p=argparse.ArgumentParser();p.add_argument("--source",required=True);p.add_argument("--out",default="refined");a=p.parse_args()
@@ -165,6 +185,7 @@ def main():
     pools["franchises"]=[x for group in sorted(groups.values(),key=lambda a:-max(score(x,.95) for x in a)) if len(group)>=2 for x in sorted(group,key=lambda z:(yr(z),z["id"]))]
     # B Horror has no fixed head. Preserve ranking for review, not presentation.
     b_ranked=list(pools["b-horror"])
+    assert any(b_user_favorite(x) for x in b_ranked[:10]),"User B Horror favorite must rank in top 10"
     b_rng=random.Random("b-discovery:"+str(dt.date.today().isocalendar()[:2]))
     b_rng.shuffle(pools["b-horror"])
     rng=random.Random(str(dt.date.today()))
@@ -242,7 +263,7 @@ def main():
     (out/"catalogs.json").write_text(json.dumps({k:[x["id"] for x in r] for k,r in rows.items()}))
     preview={k:[{"id":x["id"],"title":x["title"],"year":yr(x),"rating":x["vote_average"],"votes":x["vote_count"],"score":round(score(x,x["fits"].get(k,1),k=="b-horror"),4),"fit_evidence":x["fit_evidence"].get(k,[]),"fan_sources":[f for f in x["evidence"] if f.startswith(("fan-poll:","b-fan:","general:","b:","b-editorial:","editorial-"))]} for x in row[:50]] for k,row in rows.items()}
     (out/"top50-review.json").write_text(json.dumps(preview,ensure_ascii=False,indent=2))
-    audit={"master":len(data),"global_exclusions":GLOBAL_EXCLUDE,"excluded_from_master":len(excluded),"unique_visible":len({x["id"] for r in rows.values() for x in r}),"counts":{k:len(r) for k,r in rows.items()},"b_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in pools["b-horror"]),"b_ranked_top50_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in b_ranked[:50]),"b_discovery_top50_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in pools["b-horror"][:50]),"b_shuffle_from_below_ranked_top22pct":sum(x["id"] in {z["id"] for z in b_ranked[math.ceil(len(b_ranked)*.22):]} for x in daily),"b_horror_weekly_rotation":True,"b_daily_shuffle_count":sum(x["id"] in b_ids for x in daily),"daily_shuffle_movie_only":True,"daily_shuffle_series_count":sum(x["type"]=="series" for x in daily),"b_daily_shuffle_target":10,"b_daily_top25_count":sum(x["id"] in b_top_ids for x in daily),"b_daily_lower75_count":sum(x["id"] in b_deep_ids for x in daily),"new_trending_max_age_days":183,"new_trending_target":100,"home_release_held":held,"unresolved_supplemental":unresolved,"general_source_titles":sum(source_counts(x)[0]>0 for x in data)}
+    audit={"master":len(data),"global_exclusions":GLOBAL_EXCLUDE,"excluded_from_master":len(excluded),"unique_visible":len({x["id"] for r in rows.values() for x in r}),"counts":{k:len(r) for k,r in rows.items()},"b_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in pools["b-horror"]),"b_ranked_top50_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in b_ranked[:50]),"b_discovery_top50_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in pools["b-horror"][:50]),"b_shuffle_from_below_ranked_top22pct":sum(x["id"] in {z["id"] for z in b_ranked[math.ceil(len(b_ranked)*.22):]} for x in daily),"b_horror_weekly_rotation":True,"b_daily_shuffle_count":sum(x["id"] in b_ids for x in daily),"daily_shuffle_movie_only":True,"daily_shuffle_series_count":sum(x["type"]=="series" for x in daily),"b_user_favorites":[{"title":x["title"],"rank":i+1} for i,x in enumerate(b_ranked) if b_user_favorite(x)],"b_daily_shuffle_target":10,"b_daily_top25_count":sum(x["id"] in b_top_ids for x in daily),"b_daily_lower75_count":sum(x["id"] in b_deep_ids for x in daily),"new_trending_max_age_days":183,"new_trending_target":100,"home_release_held":held,"unresolved_supplemental":unresolved,"general_source_titles":sum(source_counts(x)[0]>0 for x in data)}
     (out/"b-horror-ranked-review.json").write_text(json.dumps([{"id":x["id"],"title":x["title"],"rating":x["vote_average"],"score":round(score(x,x["fits"]["b-horror"],True),4)} for x in b_ranked],indent=2))
     (out/"audit.json").write_text(json.dumps(audit,indent=2))
     print(json.dumps(audit,indent=2))
