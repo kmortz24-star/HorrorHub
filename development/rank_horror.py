@@ -77,6 +77,12 @@ def era_score(x):
 GLOBAL_EXCLUDE={"tt28535715":"Whalefall: survival thriller, not the intended horror viewing mood.","tt0088263":"Michael Jackson's Thriller: music video, not a feature film."}
 B_ONLY={"tt0102293":"Riki-Oh: The Story of Ricky: martial arts and splatter cult crossover, not general horror."}
 ERAS={"pre-1970","1970-1994","1995-2009","2010-present"}
+def blocked_horror_title(x):
+    names=[norm(x.get("title") or ""),norm(x.get("original_title") or "")]
+    return x["id"] in GLOBAL_EXCLUDE or any("demon slayer" in t or "kimetsu no yaiba" in t for t in names)
+def family_only(x):
+    g=set(x.get("genres",[]))
+    return x["id"]=="tt1142977" or (x["type"]=="movie" and {16,10751}.issubset(g))
 def feature_eligible(x):
     if x["type"]!="movie":return True
     if (x.get("runtime") or 0)<60:return False
@@ -111,7 +117,11 @@ def classify(x):
         if n>=10 and v>=5.5 and (t in TV_KEEP or (strong>=5 and tvstrong>=6 and g.intersection({18,9648,10765}) and (35 not in g or strong>=10))):
             fit["horror-series"]=min(1,.5+max(strong,10 if t in TV_KEEP else 0)*.05)
         return fit,why
-    if not feature_eligible(x):return fit,why
+    if blocked_horror_title(x) or not feature_eligible(x):return fit,why
+    if family_only(x):
+        if x["id"]=="tt1142977" or (family and n>=10 and v>=4.8):
+            fit["family-halloween"]=min(1,.5+match_terms(x,TERMS["family-halloween"])[0]*.05)
+        return fit,why
     horror=27 in g or general>0 or b>0 or editorial>0 or manual or b_user_favorite(x)
     if family and n>=10 and v>=4.8:
         fit["family-halloween"]=min(1,.5+match_terms(x,TERMS["family-halloween"])[0]*.05)
@@ -192,8 +202,8 @@ def main():
     with gzip.open(a.source,"rt",encoding="utf-8") as f:data=json.load(f)
     unresolved=enrich(data)
     data={x["id"]:x for x in data};data=list(data.values())
-    excluded=[x for x in data if x["id"] in GLOBAL_EXCLUDE]
-    data=[x for x in data if x["id"] not in GLOBAL_EXCLUDE]
+    excluded=[x for x in data if blocked_horror_title(x)]
+    data=[x for x in data if not blocked_horror_title(x)]
     for x in data:x["fits"],x["fit_evidence"]=classify(x)
     pools={}
     targets={"horror-series":250,"pre-1970":200,"1970-1994":450,"1995-2009":450,"2010-present":650,"b-horror":300,"franchises":450,"slasher":400,"supernatural":400,"found-footage":300,"monsters":350,"gore":250,"sci-fi-horror":300,"zombies":250,"thriller-mystery":400,"comedy-horror":300,"psychological":300,"family-halloween":180}
@@ -260,7 +270,7 @@ def main():
         if len(candidates)!=1:
             must_missing.append([title,year]);continue
         x=candidates[0]
-        if x["id"] in used or not x.get("poster") or not x.get("overview"):
+        if x["id"] in used or blocked_horror_title(x) or family_only(x) or not x.get("poster") or not x.get("overview"):
             must_missing.append([title,year]);continue
         used.add(x["id"])
         tier=0 if i<must_config["protected_count"] else 1 if i<must_config["middle_end"] else 2
@@ -272,6 +282,7 @@ def main():
     assert 130<=len(must)<=len(must_config["titles"])
     assert all(x["type"]=="movie" for x in must)
     def recent(x):
+        if blocked_horror_title(x) or family_only(x):return None
         if x["type"]=="series" and "horror-series" not in x["fits"]:return None
         if x["type"]=="movie" and (27 not in x.get("genres",[]) or not feature_eligible(x) or x["id"] in B_ONLY):return None
         if x["vote_count"]<3 and x["popularity"]<5:return None
@@ -308,7 +319,8 @@ def main():
         else:held.append(x["title"])
     rows={"new-trending":new,"daily-shuffle":daily,"must-watch":must,**pools}
     assert list(rows)==[k for k,_ in ROWS] and all(rows.values())
-    assert not any(x["id"] in GLOBAL_EXCLUDE for row in rows.values() for x in row)
+    assert not any(blocked_horror_title(x) for row in rows.values() for x in row)
+    assert not any(family_only(x) for k,row in rows.items() if k!="family-halloween" for x in row)
     assert all(feature_eligible(x) for row in rows.values() for x in row)
     assert not any(x["id"] in B_ONLY for k,row in rows.items() if k not in {"b-horror","daily-shuffle"} for x in row)
     assert len(daily)==200 and 130<=len(must)<=len(must_config["titles"])
@@ -319,7 +331,7 @@ def main():
     preview={k:[{"id":x["id"],"title":x["title"],"year":yr(x),"rating":x["vote_average"],"votes":x["vote_count"],"score":round(era_score(x) if k in ERAS else score(x,x["fits"].get(k,1),k=="b-horror"),4),"fit_evidence":x["fit_evidence"].get(k,[]),"fan_sources":[f for f in x["evidence"] if f.startswith(("fan-poll:","b-fan:","general:","b:","b-editorial:","editorial-"))]} for x in row[:50]] for k,row in rows.items()}
     (out/"must-watch-full-review.json").write_text(json.dumps([{"id":x["id"],"title":x["title"],"year":yr(x),"rating":x["vote_average"]} for x in must],ensure_ascii=False,indent=2))
     (out/"top50-review.json").write_text(json.dumps(preview,ensure_ascii=False,indent=2))
-    audit={"master":len(data),"global_exclusions":GLOBAL_EXCLUDE,"b_only":B_ONLY,"feature_min_runtime":60,"era_weights":{"rating":40,"vote_volume":25,"fan_evidence":25,"cult":10},"genre_weights":{"rating":30,"vote_volume":20,"fit":25,"fan_evidence":20,"cult":5},"excluded_from_master":len(excluded),"unique_visible":len({x["id"] for r in rows.values() for x in r}),"counts":{k:len(r) for k,r in rows.items()},"b_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in pools["b-horror"]),"b_ranked_top50_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in b_ranked[:50]),"b_discovery_top50_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in pools["b-horror"][:50]),"b_shuffle_from_below_ranked_top22pct":sum(x["id"] in {z["id"] for z in b_ranked[math.ceil(len(b_ranked)*.22):]} for x in daily),"b_horror_weekly_rotation":True,"b_daily_shuffle_count":sum(x["id"] in b_ids for x in daily),"daily_shuffle_movie_only":True,"daily_shuffle_series_count":sum(x["type"]=="series" for x in daily),"b_user_favorites":[{"title":x["title"],"rank":i+1} for i,x in enumerate(b_ranked) if b_user_favorite(x)],"b_daily_shuffle_target":10,"b_daily_top25_count":sum(x["id"] in b_top_ids for x in daily),"b_daily_lower75_count":sum(x["id"] in b_deep_ids for x in daily),"must_watch_admission":"curated_essentials","must_watch_missing":must_missing,"must_watch_requested":len(must_config["titles"]),"must_watch_protected":len(head),"must_watch_tier_counts":[len(t) for t in selected],"new_trending_max_age_days":183,"new_trending_target":100,"home_release_held":held,"unresolved_supplemental":unresolved,"general_source_titles":sum(source_counts(x)[0]>0 for x in data)}
+    audit={"master":len(data),"global_exclusions":GLOBAL_EXCLUDE,"b_only":B_ONLY,"family_animation_only":True,"demon_slayer_franchise_excluded":True,"feature_min_runtime":60,"era_weights":{"rating":40,"vote_volume":25,"fan_evidence":25,"cult":10},"genre_weights":{"rating":30,"vote_volume":20,"fit":25,"fan_evidence":20,"cult":5},"excluded_from_master":len(excluded),"unique_visible":len({x["id"] for r in rows.values() for x in r}),"counts":{k:len(r) for k,r in rows.items()},"b_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in pools["b-horror"]),"b_ranked_top50_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in b_ranked[:50]),"b_discovery_top50_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in pools["b-horror"][:50]),"b_shuffle_from_below_ranked_top22pct":sum(x["id"] in {z["id"] for z in b_ranked[math.ceil(len(b_ranked)*.22):]} for x in daily),"b_horror_weekly_rotation":True,"b_daily_shuffle_count":sum(x["id"] in b_ids for x in daily),"daily_shuffle_movie_only":True,"daily_shuffle_series_count":sum(x["type"]=="series" for x in daily),"b_user_favorites":[{"title":x["title"],"rank":i+1} for i,x in enumerate(b_ranked) if b_user_favorite(x)],"b_daily_shuffle_target":10,"b_daily_top25_count":sum(x["id"] in b_top_ids for x in daily),"b_daily_lower75_count":sum(x["id"] in b_deep_ids for x in daily),"must_watch_admission":"curated_essentials","must_watch_missing":must_missing,"must_watch_requested":len(must_config["titles"]),"must_watch_protected":len(head),"must_watch_tier_counts":[len(t) for t in selected],"new_trending_max_age_days":183,"new_trending_target":100,"home_release_held":held,"unresolved_supplemental":unresolved,"general_source_titles":sum(source_counts(x)[0]>0 for x in data)}
     (out/"b-horror-ranked-review.json").write_text(json.dumps([{"id":x["id"],"title":x["title"],"rating":x["vote_average"],"score":round(score(x,x["fits"]["b-horror"],True),4)} for x in b_ranked],indent=2))
     (out/"audit.json").write_text(json.dumps(audit,indent=2))
     print(json.dumps(audit,indent=2))
