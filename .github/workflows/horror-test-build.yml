@@ -1,0 +1,65 @@
+name: Horror Hub - TEST build
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - development/build_horror_test_addon.py
+      - .github/workflows/horror-test-build.yml
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: horror-test-build
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check durable reviewed state
+        id: state
+        run: |
+          if test -s data/horror-master.json.gz && test -s data/catalogs.json; then
+            echo "bootstrap=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "bootstrap=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Bootstrap from successful ranking review
+        if: steps.state.outputs.bootstrap == 'true'
+        uses: actions/download-artifact@v4
+        with:
+          name: horror-hub-ranking-review
+          run-id: 52565564449
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: data
+      - name: Build validated TEST site
+        run: python development/build_horror_test_addon.py --source data --out site
+      - name: Persist reviewed data
+        if: steps.state.outputs.bootstrap == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git commit -m "Persist verified Horror Hub review state [skip ci]"
+          git push origin HEAD:main
+      - uses: actions/upload-artifact@v4
+        with:
+          name: horror-hub-test-site
+          path: site/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        with:
+          name: horror-hub-reviewed-state
+          path: data/
+          if-no-files-found: error
+          retention-days: 30

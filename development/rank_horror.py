@@ -1,0 +1,227 @@
+"""Rank the Horror Hub preview. Sources are evidence, not measured fan scores."""
+import argparse, datetime as dt, gzip, json, math, random, collections
+from pathlib import Path
+from scan_horror import normalize, matches, api, detail
+ROWS=[
+("new-trending","New & Trending"),("daily-shuffle","Daily Shuffle"),("must-watch","Must Watch"),
+("horror-series","Horror Series"),("pre-1970","Pre-1970"),("1970-1994","1970–1994"),
+("1995-2009","1995–2009"),("2010-present","2010–Present"),("b-horror","B Horror"),
+("franchises","Franchises"),("slasher","Slasher"),("supernatural","Supernatural"),
+("found-footage","Found Footage"),("monsters","Monsters & Creatures"),("gore","Gore / Torture"),
+("sci-fi-horror","Sci-Fi Horror"),("zombies","Zombies"),("thriller-mystery","Thriller & Mystery"),
+("comedy-horror","Comedy Horror"),("psychological","Psychological Horror"),("family-halloween","Family Halloween")]
+TERMS={
+"slasher":"slasher|masked killer|killer clown|stalk and slash|slasher killer",
+"supernatural":"supernatural horror|ghost|haunted house|haunting|demonic possession|demon|exorcism|evil spirit|paranormal|witchcraft|curse|possessed",
+"found-footage":"found footage|mockumentary|screenlife|handheld camera",
+"monsters":"monster|creature feature|killer animal|giant monster|shark|werewolf|vampire|giant spider|mutant creature|sea monster|creature|giant insect",
+"gore":"gore|splatter|body horror|torture porn|extreme horror|gory|gorefest|dismemberment|cannibalism",
+"zombies":"zombie|zombies|zombie apocalypse|living dead|rage virus|zombie infection",
+"psychological":"psychological horror|psychological thriller|paranoia|hallucination|psychosis|unreliable narrator|mental breakdown|psychological terror|gaslighting|descent into madness",
+"family-halloween":"halloween|witch|ghost|monster|haunted house|vampire|werewolf|spooky|trick or treat|frankenstein"}
+CAMP="b movie|camp|campy|camp classic|cult film|cult classic|low budget|exploitation|grindhouse|cheesy|schlock|splatter|monster movie|creature feature|killer animal|giant monster|killer clown|shark|mutant creature"
+def norm(s):return normalize(s).strip()
+def yr(x):
+    try:return int(x.get("date","")[:4])
+    except (TypeError,ValueError):return 0
+def match_terms(x,terms):
+    kw=[normalize(k) for k in x.get("keywords",[])];t=normalize(x["title"]);o=normalize(x.get("overview",""))
+    points=0;hits=[]
+    for phrase in terms.split("|"):
+        n=(5 if any(matches(phrase,k) for k in kw) else 0)+(3 if matches(phrase,t) else 0)+(1 if matches(phrase,o) else 0)
+        if n:points+=n;hits.append(phrase)
+    return points,hits
+def confidence(x):
+    n=x.get("vote_count",0);v=x.get("vote_average",0)
+    return (n*v+30*5.8)/(n+30)/10
+def recognition(x):
+    return min(1,math.log10(x.get("vote_count",0)+1)/4)
+def source_counts(x):
+    e=x.get("evidence",[])
+    general=set(f.split(":",1)[1].split("#")[0].rstrip("/") for f in e if f.startswith(("fan-poll:","general:")))
+    fan=set(f.split(":",1)[1].rstrip("/") for f in e if f.startswith(("b-fan:","b:")))
+    editorial=set(f.split(":",1)[1].rstrip("/") for f in e if f.startswith("b-editorial:"))
+    return len(general),len(fan),len(editorial),("editorial-b-example" in e)
+def cult_signal(x):
+    # Age + evidence of continuing interest, not notoriety itself.
+    age=max(0,dt.date.today().year-yr(x))
+    c,h=match_terms(x,"cult film|cult classic|camp classic|midnight movie|grindhouse")
+    g,b,e,m=source_counts(x)
+    return min(1,.28+(.25 if c>=5 else 0)+min(.2,age/125)+.15*recognition(x)+min(.22,.08*(g+b+e)))
+def fan_signal(x,bmode=False):
+    g,b,e,m=source_counts(x)
+    # Unknown is a neutral prior, not zero or an invented community rating.
+    if bmode:
+        return min(1,.42+.20*min(b,2)+.13*min(e,2)+(.07 if m else 0))
+    return min(1,.46+.20*min(g,2)+.10*min(b+e,2))
+def score(x,fit=1,bmode=False):
+    c=confidence(x);r=recognition(x);l=cult_signal(x)
+    if bmode:
+        return .40*fan_signal(x,True)+.30*fit+.15*c+.10*l+.05*r
+    return .30*fan_signal(x)+.25*fit+.20*c+.15*l+.10*r
+# Explicit editorial corrections, not fan-source claims.
+EXCLUDE={
+"slasher":{"the silence of the lambs","se7en","twin peaks fire walk with me","red dragon","hannibal"},
+"found-footage":{"sinister","sinister 2","cam","the ring","ring"},
+"gore":{"the silence of the lambs","red dragon","se7en","the shining","psycho"},
+"zombies":{"what we do in the shadows","hellraiser","army of darkness","the cabin in the woods"},
+"psychological":{"the texas chain saw massacre","the texas chainsaw massacre"},
+"supernatural":{"the return of the living dead","return of the living dead part ii","dawn of the dead","28 days later"},
+"sci-fi-horror":{"neon genesis evangelion the end of evangelion"}
+}
+TV_DENY={"ghosts","percy jackson and the olympians","spare me great lord","jojo s bizarre adventure","dexter resurrection","dexter","dexter original sin"}
+TV_KEEP={"supernatural","the vampire diaries","stranger things","twin peaks","american horror story","buffy the vampire slayer","from","the originals","the walking dead","the haunting of hill house","it","true blood","chucky","the strain","the institute","the haunting of bly manor","midnight mass","the midnight club","penny dreadful","hannibal","ash vs evil dead","the last of us","the terror","the fall of the house of usher","channel zero","evil","bates motel","the twilight zone","creepshow","tales from the crypt","interview with the vampire","the outsider","the mist","all of us are dead","kingdom","black summer","fear the walking dead","scream the tv series","slasher","the exorcist","castle rock","wolf creek","the walking dead dead city","the walking dead daryl dixon","the walking dead the ones who live"}
+def classify(x):
+    g=set(x.get("genres",[]));n=x.get("vote_count",0);v=x.get("vote_average",0);y=yr(x);f=x.get("evidence",[])
+    general,b,editorial,manual=source_counts(x)
+    fit={};why={};t=norm(x["title"])
+    if not x.get("poster") or not x.get("overview") or y<1900 or y>dt.date.today().year:return fit,why
+    family=10751 in g and match_terms(x,TERMS["family-halloween"])[0]>=4
+    # TMDB TV has no standard horror genre. Demand specific horror evidence.
+    tvstrong=match_terms(x,"horror|supernatural horror|ghost|haunted house|demonic possession|zombie|vampire|werewolf|slasher|monster|serial killer|paranormal")[0]
+    if x["type"]=="series":
+        if t in TV_DENY or g.intersection({16,10751,10762}):return fit,why
+        strong=match_terms(x,"horror|supernatural horror|haunted house|demonic possession|zombie|zombie apocalypse|vampire|werewolf|slasher|paranormal horror|body horror|horror anthology")[0]
+        if n>=10 and v>=5.5 and (t in TV_KEEP or (strong>=5 and tvstrong>=6 and g.intersection({18,9648,10765}) and (35 not in g or strong>=10))):
+            fit["horror-series"]=min(1,.5+max(strong,10 if t in TV_KEEP else 0)*.05)
+        return fit,why
+    horror=27 in g or general>0 or b>0 or editorial>0 or manual
+    if family and n>=10 and v>=4.8:
+        fit["family-halloween"]=min(1,.5+match_terms(x,TERMS["family-halloween"])[0]*.05)
+    if not horror:return fit,why
+    # General categories have higher quality standards than B Horror.
+    good=(n>=20 and v>=5.1) or (n>=10 and v>=5.8) or (general>0 and n>=5 and v>=4.5)
+    if good:
+        era="pre-1970" if y<1970 else "1970-1994" if y<1995 else "1995-2009" if y<2010 else "2010-present"
+        fit[era]=1
+        for key,terms in TERMS.items():
+            if key=="family-halloween":continue
+            p,h=match_terms(x,terms)
+            if key in EXCLUDE and t in EXCLUDE[key]:continue
+            threshold=5 if key in {"slasher","found-footage","gore","zombies","psychological"} else 4
+            if p>=threshold:
+                fit[key]=min(1,.42+p*.065);why[key]=h
+        if 878 in g and t not in EXCLUDE["sci-fi-horror"]:fit["sci-fi-horror"]=.95
+        if 35 in g:fit["comedy-horror"]=.95
+        if 53 in g or 9648 in g:fit["thriller-mystery"]=.88
+        if x.get("collection"):fit["franchises"]=.95
+    cp,h=match_terms(x,CAMP)
+    low=x.get("budget") or 0
+    # A budget is supporting evidence only; zero means unknown.
+    niche=(cp>=5 and (v<=6.6 or cp>=10)) or b>0 or editorial>0 or manual
+    approved_low=(b>=2 or (b>0 and editorial>0) or manual)
+    if niche and ((v>=3 and n>=10) or (approved_low and n>=5)):
+        if b+editorial+int(manual)>0 or cp>=7 or (cp>=5 and n>=25 and 4<=v<=6.4):
+            cf=min(1,.43+min(.38,cp*.035)+(.22 if b or editorial or manual else 0)+(.04 if 0<low<3000000 else 0))
+            # Low-budget but conventional franchise/award horror is not the target.
+            if general and not b and not manual and cp<10:cf-=.17
+            if v<4 and not (b or editorial or manual) and cp<12:pass
+            else:fit["b-horror"]=max(.2,cf);why["b-horror"]=h
+    return fit,why
+def enrich(data):
+    sources=json.loads(Path(__file__).with_name("supplemental_fan_sources.json").read_text())
+    index=collections.defaultdict(list)
+    for x in data:
+        if x["type"]=="movie":
+            for t in {norm(x["title"]),norm(x.get("original_title") or x["title"])}:index[t].append(x)
+    unresolved=[]
+    for src in sources:
+        for title,year in src["titles"]:
+            a=[x for x in index[norm(title)] if abs(yr(x)-year)<=1]
+            exact=[x for x in a if yr(x)==year]
+            if len(exact)==1:a=exact
+            if len(a)!=1:
+                # Explicitly resolve missing seed via TMDB and match title/year.
+                result=api("search/movie",query=title) or {}
+                candidates=[x for x in result.get("results",[]) if norm(x.get("title",""))==norm(title) and str(x.get("release_date",""))[:4].isdigit() and abs(int(x["release_date"][:4])-year)<=1]
+                if len(candidates)==1:
+                    z=detail("movie",candidates[0],[])
+                    if z:
+                        existing=next((x for x in data if x["id"]==z["id"]),None)
+                        if existing:a=[existing]
+                        else:data.append(z);index[norm(z["title"])].append(z);a=[z]
+            if len(a)!=1:unresolved.append([title,year,src["url"]]);continue
+            flag=src["kind"]+":"+src["url"]
+            if flag not in a[0]["evidence"]:a[0]["evidence"].append(flag)
+    return unresolved
+def main():
+    p=argparse.ArgumentParser();p.add_argument("--source",required=True);p.add_argument("--out",default="refined");a=p.parse_args()
+    with gzip.open(a.source,"rt",encoding="utf-8") as f:data=json.load(f)
+    unresolved=enrich(data)
+    data={x["id"]:x for x in data};data=list(data.values())
+    for x in data:x["fits"],x["fit_evidence"]=classify(x)
+    pools={}
+    targets={"horror-series":250,"pre-1970":200,"1970-1994":450,"1995-2009":450,"2010-present":650,"b-horror":300,"franchises":450,"slasher":400,"supernatural":400,"found-footage":300,"monsters":350,"gore":250,"sci-fi-horror":300,"zombies":250,"thriller-mystery":400,"comedy-horror":300,"psychological":300,"family-halloween":180}
+    for k,_ in ROWS[3:]:
+        candidates=[x for x in data if k in x["fits"]]
+        pools[k]=sorted(candidates,key=lambda x:(-score(x,x["fits"][k],k=="b-horror"),x["id"]))[:targets[k]]
+    # Franchise row grouped by recognizable collection; entries ordered chronologically.
+    groups=collections.defaultdict(list)
+    for x in pools["franchises"]:groups[x["collection"]["id"]].append(x)
+    pools["franchises"]=[x for group in sorted(groups.values(),key=lambda a:-max(score(x,.95) for x in a)) if len(group)>=2 for x in sorted(group,key=lambda z:(yr(z),z["id"]))]
+    # B Horror has no fixed head. Preserve ranking for review, not presentation.
+    b_ranked=list(pools["b-horror"])
+    b_rng=random.Random("b-discovery:"+str(dt.date.today().isocalendar()[:2]))
+    b_rng.shuffle(pools["b-horror"])
+    rng=random.Random(str(dt.date.today()))
+    buckets=[list(row) if k=="b-horror" else row[:max(1,math.ceil(len(row)*.22))] for k,row in pools.items() if k not in {"franchises","family-halloween"} and row]
+    for b in buckets:rng.shuffle(b)
+    rng.shuffle(buckets)
+    daily=[];seen=set()
+    while len(daily)<200 and any(buckets):
+        for b in buckets:
+            while b and b[0]["id"] in seen:b.pop(0)
+            if b and len(daily)<200:
+                x=b.pop(0);daily.append(x);seen.add(x["id"])
+    # Must Watch is general quality, not every subgenre's permissive admission rule.
+    mustpool=[x for x in data if x["type"]=="movie" and any(k in x["fits"] for k in ("pre-1970","1970-1994","1995-2009","2010-present")) and x["vote_count"]>=40 and x["vote_average"]>=6]
+    mustpool.sort(key=lambda x:(-score(x,1),x["id"]))
+    week=random.Random(str(dt.date.today().isocalendar()[:2]))
+    head=mustpool[:50];tail=mustpool[50:400];week.shuffle(tail);must=(head+tail)[:200]
+    def recent(x):
+        if x["type"]=="series" and "horror-series" not in x["fits"]:return None
+        if x["type"]=="movie" and 27 not in x.get("genres",[]):return None
+        if x["vote_count"]<3 and x["popularity"]<5:return None
+        if not x.get("poster") or not x.get("overview"):return None
+        dates=[x.get("date")]
+        if x["type"]=="series" and "horror-series" in x["fits"]:dates.append(x.get("last_air_date"))
+        ages=[]
+        for d in dates:
+            try:ages.append((dt.date.today()-dt.date.fromisoformat(d)).days)
+            except (ValueError,TypeError):pass
+        age=min([d for d in ages if d>=0],default=999)
+        if age>84 or (x["vote_count"]>=3 and x["vote_average"]<4.5):return None
+        return (4 if age<=14 else 2.5 if age<=28 else 1 if age<=56 else .1)+score(x)*2+.25*math.log10(x["popularity"]+1)
+    # US home release or watch-provider evidence. No theatrical-only filler.
+    held=[]
+    def home_available(x):
+        if x["type"]=="series":return True
+        d=api(f"movie/{x['tmdb_id']}/release_dates") or {}
+        for country in d.get("results",[]):
+            if country.get("iso_3166_1")!="US":continue
+            for release in country.get("release_dates",[]):
+                day=release.get("release_date","")[:10]
+                if release.get("type") in (4,5,6) and day and day<=str(dt.date.today()):return True
+        providers=(api(f"movie/{x['tmdb_id']}/watch/providers") or {}).get("results",{}).get("US",{})
+        return any(providers.get(k) for k in ("flatrate","free","ads","rent","buy"))
+    recent_pool=sorted(((v,x) for x in data if (v:=recent(x)) is not None),key=lambda a:(-a[0],a[1]["id"]))
+    new=[]
+    for _,x in recent_pool:
+        if len(new)>=70:break
+        if home_available(x):new.append(x)
+        else:held.append(x["title"])
+    rows={"new-trending":new,"daily-shuffle":daily,"must-watch":must,**pools}
+    assert list(rows)==[k for k,_ in ROWS] and all(rows.values())
+    assert len(daily)==len(must)==200
+    assert all(len(r)==len({x["id"] for x in r}) for r in rows.values())
+    out=Path(a.out);out.mkdir(parents=True,exist_ok=True)
+    with gzip.open(out/"horror-master.json.gz","wt",encoding="utf-8") as f:json.dump(data,f,ensure_ascii=False,separators=(",",":"))
+    (out/"catalogs.json").write_text(json.dumps({k:[x["id"] for x in r] for k,r in rows.items()}))
+    preview={k:[{"id":x["id"],"title":x["title"],"year":yr(x),"rating":x["vote_average"],"votes":x["vote_count"],"score":round(score(x,x["fits"].get(k,1),k=="b-horror"),4),"fit_evidence":x["fit_evidence"].get(k,[]),"fan_sources":[f for f in x["evidence"] if f.startswith(("fan-poll:","b-fan:","general:","b:","b-editorial:","editorial-"))]} for x in row[:50]] for k,row in rows.items()}
+    (out/"top50-review.json").write_text(json.dumps(preview,ensure_ascii=False,indent=2))
+    audit={"master":len(data),"unique_visible":len({x["id"] for r in rows.values() for x in r}),"counts":{k:len(r) for k,r in rows.items()},"b_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in pools["b-horror"]),"b_ranked_top50_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in b_ranked[:50]),"b_discovery_top50_fan_or_editorial":sum(sum(source_counts(x)[1:3])>0 for x in pools["b-horror"][:50]),"b_shuffle_from_below_ranked_top22pct":sum(x["id"] in {z["id"] for z in b_ranked[math.ceil(len(b_ranked)*.22):]} for x in daily),"b_horror_weekly_rotation":True,"home_release_held":held,"unresolved_supplemental":unresolved,"general_source_titles":sum(source_counts(x)[0]>0 for x in data)}
+    (out/"b-horror-ranked-review.json").write_text(json.dumps([{"id":x["id"],"title":x["title"],"rating":x["vote_average"],"score":round(score(x,x["fits"]["b-horror"],True),4)} for x in b_ranked],indent=2))
+    (out/"audit.json").write_text(json.dumps(audit,indent=2))
+    print(json.dumps(audit,indent=2))
+    for k,row in rows.items():print(k,":"," | ".join(f"{x['title']} ({x['vote_average']:.1f})" for x in row[:15]))
+if __name__=="__main__":main()

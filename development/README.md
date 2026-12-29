@@ -1,0 +1,1 @@
+Horror Hub TEST: reviewed 21 catalogs. Bootstrap from run 52565564449, then persistent data/. B Horror weekly, no protected head; Daily Shuffle daily and unrestricted B Horror pool; Must Watch weekly, fixed head. The build workflow packages static catalogs only. Pages deployment and scheduled incremental refresh are pending. Existing Nuvio installation unaffected.
