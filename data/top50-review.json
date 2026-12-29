@@ -413,22 +413,22 @@
       "fan_sources": []
     },
     {
-      "id": "tt1520211",
-      "title": "The Walking Dead",
-      "year": 2010,
-      "rating": 8.074,
-      "votes": 18497,
-      "score": 0.7331,
+      "id": "tt2654620",
+      "title": "The Strain",
+      "year": 2014,
+      "rating": 7.452,
+      "votes": 2114,
+      "score": 0.6948,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt4145384",
-      "title": "Scream Queens",
-      "year": 2015,
-      "rating": 7.8,
-      "votes": 1844,
-      "score": 0.6986,
+      "id": "tt0844441",
+      "title": "True Blood",
+      "year": 2008,
+      "rating": 7.608,
+      "votes": 2218,
+      "score": 0.7058,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -505,14 +505,16 @@
       "fan_sources": []
     },
     {
-      "id": "tt13964390",
-      "title": "Under Paris",
-      "year": 2024,
-      "rating": 5.905,
-      "votes": 1507,
-      "score": 0.6478,
+      "id": "tt0364376",
+      "title": "The Gingerdead Man",
+      "year": 2005,
+      "rating": 3.784,
+      "votes": 118,
+      "score": 0.6446,
       "fit_evidence": [],
-      "fan_sources": []
+      "fan_sources": [
+        "b:https://www.reddit.com/r/horror/comments/ryuvvq"
+      ]
     },
     {
       "id": "tt0051554",
@@ -661,12 +663,12 @@
       "fan_sources": []
     },
     {
-      "id": "tt13062500",
-      "title": "The Walking Dead: Daryl Dixon",
-      "year": 2023,
-      "rating": 8.0,
-      "votes": 958,
-      "score": 0.6836,
+      "id": "tt4145384",
+      "title": "Scream Queens",
+      "year": 2015,
+      "rating": 7.8,
+      "votes": 1844,
+      "score": 0.6986,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -713,14 +715,16 @@
       "fan_sources": []
     },
     {
-      "id": "tt1525366",
-      "title": "Grabbers",
-      "year": 2012,
-      "rating": 6.083,
-      "votes": 551,
-      "score": 0.6521,
+      "id": "tt0093075",
+      "title": "The Gate",
+      "year": 1987,
+      "rating": 6.1,
+      "votes": 455,
+      "score": 0.7051,
       "fit_evidence": [],
-      "fan_sources": []
+      "fan_sources": [
+        "b-fan:https://www.reddit.com/r/horror/comments/1ksfqx3"
+      ]
     },
     {
       "id": "tt0078748",
@@ -735,12 +739,12 @@
       ]
     },
     {
-      "id": "tt6611916",
-      "title": "Kingdom",
-      "year": 2019,
-      "rating": 8.187,
-      "votes": 1317,
-      "score": 0.6966,
+      "id": "tt2243973",
+      "title": "Hannibal",
+      "year": 2013,
+      "rating": 8.26,
+      "votes": 3195,
+      "score": 0.7177,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -877,22 +881,22 @@
       "fan_sources": []
     },
     {
-      "id": "tt1534085",
-      "title": "Beyond the Black Rainbow",
-      "year": 2010,
-      "rating": 5.629,
-      "votes": 439,
-      "score": 0.643,
+      "id": "tt4216984",
+      "title": "Wolf Man",
+      "year": 2025,
+      "rating": 6.095,
+      "votes": 1129,
+      "score": 0.6464,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt0460681",
-      "title": "Supernatural",
-      "year": 2005,
-      "rating": 8.3,
-      "votes": 8917,
-      "score": 0.742,
+      "id": "tt1520211",
+      "title": "The Walking Dead",
+      "year": 2010,
+      "rating": 8.074,
+      "votes": 18497,
+      "score": 0.7331,
       "fit_evidence": [],
       "fan_sources": []
     },
