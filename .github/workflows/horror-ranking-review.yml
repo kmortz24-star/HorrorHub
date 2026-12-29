@@ -1,0 +1,37 @@
+name: Horror Hub - ranking review
+on:
+  push:
+    branches: [horror-test]
+    paths:
+      - development/rank_horror.py
+      - development/supplemental_fan_sources.json
+      - .github/workflows/horror-ranking-review.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: horror-hub-candidate-review
+          run-id: 52553735054
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: seed
+      - name: Rank and verify 21 catalogs
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: python development/rank_horror.py --source seed/horror-candidates.json.gz --out refined
+      - uses: actions/upload-artifact@v4
+        with:
+          name: horror-hub-ranking-review
+          path: refined/
+          if-no-files-found: error
+          retention-days: 30
