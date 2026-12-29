@@ -1,5 +1,5 @@
 {
-  "master": 4983,
+  "master": 4979,
   "global_exclusions": {
     "tt28535715": "Whalefall: survival thriller, not the intended horror viewing mood.",
     "tt0088263": "Michael Jackson's Thriller: music video, not a feature film."
@@ -17,40 +17,40 @@
     "cult": 10
   },
   "genre_weights": {
-    "rating": 30,
+    "rating": 25,
     "vote_volume": 20,
-    "fit": 25,
-    "fan_evidence": 20,
+    "fit": 40,
+    "fan_evidence": 10,
     "cult": 5
   },
-  "excluded_from_master": 0,
-  "unique_visible": 2608,
+  "excluded_from_master": 4,
+  "unique_visible": 2556,
   "counts": {
     "new-trending": 82,
     "daily-shuffle": 250,
-    "must-watch": 149,
+    "must-watch": 152,
     "horror-series": 137,
     "pre-1970": 200,
     "1970-1994": 450,
-    "1995-2009": 441,
+    "1995-2009": 438,
     "2010-present": 650,
     "b-horror": 300,
     "franchises": 196,
-    "slasher": 192,
+    "slasher": 173,
     "supernatural": 400,
-    "found-footage": 113,
+    "found-footage": 106,
     "monsters": 350,
-    "gore": 250,
+    "gore": 80,
     "sci-fi-horror": 300,
-    "zombies": 156,
+    "zombies": 149,
     "thriller-mystery": 400,
     "comedy-horror": 300,
-    "psychological": 192,
-    "family-halloween": 172
+    "psychological": 137,
+    "family-halloween": 123
   },
   "b_fan_or_editorial": 44,
   "b_ranked_top50_fan_or_editorial": 40,
-  "b_discovery_top50_fan_or_editorial": 6,
+  "b_discovery_top50_fan_or_editorial": 4,
   "b_shuffle_from_below_ranked_top22pct": 6,
   "b_horror_weekly_rotation": true,
   "b_daily_shuffle_count": 13,
@@ -116,26 +116,13 @@
   "b_daily_top25_count": 8,
   "b_daily_lower75_count": 5,
   "must_watch_admission": "curated_essentials",
-  "must_watch_missing": [
-    [
-      "Tucker & Dale vs. Evil",
-      2010
-    ],
-    [
-      "You're Next",
-      2011
-    ],
-    [
-      "Terrifier",
-      2016
-    ]
-  ],
+  "must_watch_missing": [],
   "must_watch_requested": 152,
   "must_watch_protected": 35,
   "must_watch_tier_counts": [
     35,
     65,
-    49
+    52
   ],
   "new_trending_max_age_days": 183,
   "new_trending_target": 100,

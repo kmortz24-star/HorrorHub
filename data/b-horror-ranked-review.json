@@ -282,12 +282,6 @@
     "score": 0.6156
   },
   {
-    "id": "tt23060698",
-    "title": "Clown in a Cornfield",
-    "rating": 6.047,
-    "score": 0.6154
-  },
-  {
     "id": "tt0089200",
     "title": "Ghoulies",
     "rating": 4.885,
@@ -298,12 +292,6 @@
     "title": "The Last Shark",
     "rating": 5.364,
     "score": 0.6131
-  },
-  {
-    "id": "tt0076162",
-    "title": "House",
-    "rating": 7.322,
-    "score": 0.613
   },
   {
     "id": "tt0075989",
@@ -330,12 +318,6 @@
     "score": 0.6071
   },
   {
-    "id": "tt19623240",
-    "title": "Winnie the Pooh: Blood and Honey",
-    "rating": 4.901,
-    "score": 0.6065
-  },
-  {
     "id": "tt2781516",
     "title": "WolfCop",
     "rating": 5.234,
@@ -360,12 +342,6 @@
     "score": 0.605
   },
   {
-    "id": "tt0071508",
-    "title": "Flesh for Frankenstein",
-    "rating": 5.774,
-    "score": 0.6027
-  },
-  {
     "id": "tt0087798",
     "title": "Night Train to Terror",
     "rating": 4.488,
@@ -382,12 +358,6 @@
     "title": "Carnival of Souls",
     "rating": 6.958,
     "score": 0.5969
-  },
-  {
-    "id": "tt0094077",
-    "title": "Surf Nazis Must Die",
-    "rating": 3.935,
-    "score": 0.5967
   },
   {
     "id": "tt0090887",
@@ -408,34 +378,10 @@
     "score": 0.5924
   },
   {
-    "id": "tt0200659",
-    "title": "Ghostwatch",
-    "rating": 7.072,
-    "score": 0.5899
-  },
-  {
     "id": "tt0066578",
     "title": "The Wizard of Gore",
     "rating": 5.4,
     "score": 0.5894
-  },
-  {
-    "id": "tt14317880",
-    "title": "Final Cut",
-    "rating": 6.643,
-    "score": 0.5887
-  },
-  {
-    "id": "tt2943178",
-    "title": "Mad Heidi",
-    "rating": 5.684,
-    "score": 0.5883
-  },
-  {
-    "id": "tt0086981",
-    "title": "Bloodbath at the House of Death",
-    "rating": 5.271,
-    "score": 0.5877
   },
   {
     "id": "tt29762861",
@@ -462,34 +408,10 @@
     "score": 0.5864
   },
   {
-    "id": "tt3743206",
-    "title": "3 Scream Queens",
-    "rating": 4.25,
-    "score": 0.5861
-  },
-  {
-    "id": "tt4281724",
-    "title": "Terrifier",
-    "rating": 6.283,
-    "score": 0.586
-  },
-  {
-    "id": "tt0169299",
-    "title": "Terror Firmer",
-    "rating": 6.0,
-    "score": 0.5857
-  },
-  {
     "id": "tt1465522",
     "title": "Tucker and Dale vs. Evil",
     "rating": 7.408,
     "score": 0.5857
-  },
-  {
-    "id": "tt0077713",
-    "title": "Day of the Woman",
-    "rating": 6.003,
-    "score": 0.5854
   },
   {
     "id": "tt0095583",
@@ -498,34 +420,10 @@
     "score": 0.5854
   },
   {
-    "id": "tt1838434",
-    "title": "1313: Boy Crazies",
-    "rating": 3.5,
-    "score": 0.5853
-  },
-  {
-    "id": "tt0235751",
-    "title": "Seeds",
-    "rating": 5.4,
-    "score": 0.5852
-  },
-  {
     "id": "tt0087799",
     "title": "Night of the Comet",
     "rating": 6.2,
     "score": 0.5848
-  },
-  {
-    "id": "tt2024351",
-    "title": "1313: Cougar Cult",
-    "rating": 3.5,
-    "score": 0.5844
-  },
-  {
-    "id": "tt8113950",
-    "title": "Last American Horror Show",
-    "rating": 4.3,
-    "score": 0.5842
   },
   {
     "id": "tt0814685",
@@ -538,6 +436,12 @@
     "title": "Piranha",
     "rating": 5.9,
     "score": 0.5842
+  },
+  {
+    "id": "tt23060698",
+    "title": "Clown in a Cornfield",
+    "rating": 6.047,
+    "score": 0.5839
   },
   {
     "id": "tt1278340",
@@ -564,10 +468,10 @@
     "score": 0.5817
   },
   {
-    "id": "tt38890293",
-    "title": "Water Park Shark",
-    "rating": 5.2,
-    "score": 0.5812
+    "id": "tt0076162",
+    "title": "House",
+    "rating": 7.322,
+    "score": 0.5815
   },
   {
     "id": "tt2106675",
@@ -624,12 +528,6 @@
     "score": 0.5784
   },
   {
-    "id": "tt0059756",
-    "title": "Sting of Death",
-    "rating": 5.1,
-    "score": 0.5783
-  },
-  {
     "id": "tt0100107",
     "title": "Maniac Cop 2",
     "rating": 5.974,
@@ -642,52 +540,28 @@
     "score": 0.5778
   },
   {
-    "id": "tt2498618",
-    "title": "Carcinoma",
-    "rating": 5.286,
-    "score": 0.5777
-  },
-  {
-    "id": "tt5095208",
-    "title": "Dickshark",
-    "rating": 3.1,
-    "score": 0.5773
-  },
-  {
-    "id": "tt0094886",
-    "title": "Clownhouse",
-    "rating": 6.076,
-    "score": 0.5767
-  },
-  {
     "id": "tt0093176",
     "title": "Hello Mary Lou: Prom Night II",
     "rating": 6.0,
     "score": 0.5766
   },
   {
-    "id": "tt1853739",
-    "title": "You're Next",
-    "rating": 6.599,
-    "score": 0.5759
+    "id": "tt0169299",
+    "title": "Terror Firmer",
+    "rating": 6.0,
+    "score": 0.5752
   },
   {
-    "id": "tt0775544",
-    "title": "Succubus: Hell-Bent",
-    "rating": 4.3,
-    "score": 0.5752
+    "id": "tt19623240",
+    "title": "Winnie the Pooh: Blood and Honey",
+    "rating": 4.901,
+    "score": 0.575
   },
   {
     "id": "tt0395584",
     "title": "The Devil's Rejects",
     "rating": 6.719,
     "score": 0.5741
-  },
-  {
-    "id": "tt0303361",
-    "title": "May",
-    "rating": 6.576,
-    "score": 0.574
   },
   {
     "id": "tt0087015",
@@ -720,12 +594,6 @@
     "score": 0.5722
   },
   {
-    "id": "tt29344903",
-    "title": "The Ugly Stepsister",
-    "rating": 7.334,
-    "score": 0.5722
-  },
-  {
     "id": "tt0050143",
     "title": "The Astounding She-Monster",
     "rating": 4.0,
@@ -738,22 +606,10 @@
     "score": 0.5716
   },
   {
-    "id": "tt1420558",
-    "title": "Melancholie der Engel",
-    "rating": 3.961,
-    "score": 0.5713
-  },
-  {
     "id": "tt0095088",
     "title": "Elvira: Mistress of the Dark",
     "rating": 6.732,
     "score": 0.5708
-  },
-  {
-    "id": "tt2083123",
-    "title": "1313: Bigfoot Island",
-    "rating": 4.9,
-    "score": 0.5703
   },
   {
     "id": "tt0382943",
@@ -780,12 +636,6 @@
     "score": 0.5689
   },
   {
-    "id": "tt37671737",
-    "title": "Buffet Infinity",
-    "rating": 4.935,
-    "score": 0.5685
-  },
-  {
     "id": "tt0081186",
     "title": "Mother's Day",
     "rating": 5.549,
@@ -798,28 +648,10 @@
     "score": 0.5683
   },
   {
-    "id": "tt0082966",
-    "title": "The House by the Cemetery",
-    "rating": 6.308,
-    "score": 0.5681
-  },
-  {
     "id": "tt0082431",
     "title": "Galaxy of Terror",
     "rating": 5.245,
     "score": 0.5678
-  },
-  {
-    "id": "tt28633405",
-    "title": "Gazer",
-    "rating": 6.1,
-    "score": 0.5678
-  },
-  {
-    "id": "tt0059477",
-    "title": "Mudhoney!",
-    "rating": 6.216,
-    "score": 0.5673
   },
   {
     "id": "tt4497686",
@@ -834,16 +666,16 @@
     "score": 0.5666
   },
   {
+    "id": "tt0094077",
+    "title": "Surf Nazis Must Die",
+    "rating": 3.935,
+    "score": 0.5652
+  },
+  {
     "id": "tt0074593",
     "title": "Grizzly",
     "rating": 5.241,
     "score": 0.5649
-  },
-  {
-    "id": "tt22375054",
-    "title": "Strange Darling",
-    "rating": 6.89,
-    "score": 0.5648
   },
   {
     "id": "tt0083907",
@@ -894,12 +726,6 @@
     "score": 0.5621
   },
   {
-    "id": "tt15670222",
-    "title": "The Flood",
-    "rating": 6.031,
-    "score": 0.5614
-  },
-  {
     "id": "tt0116770",
     "title": "Killer Tongue",
     "rating": 5.596,
@@ -930,12 +756,6 @@
     "score": 0.5605
   },
   {
-    "id": "tt0023694",
-    "title": "White Zombie",
-    "rating": 5.949,
-    "score": 0.5599
-  },
-  {
     "id": "tt0049646",
     "title": "The Quatermass Xperiment",
     "rating": 6.5,
@@ -960,18 +780,6 @@
     "score": 0.5591
   },
   {
-    "id": "tt0098157",
-    "title": "Rabid Grannies",
-    "rating": 5.146,
-    "score": 0.5589
-  },
-  {
-    "id": "tt39143902",
-    "title": "Leviticus",
-    "rating": 6.834,
-    "score": 0.5587
-  },
-  {
     "id": "tt0066518",
     "title": "The Vampire Lovers",
     "rating": 6.416,
@@ -982,12 +790,6 @@
     "title": "Leprechaun 4: In Space",
     "rating": 4.577,
     "score": 0.5587
-  },
-  {
-    "id": "tt9755806",
-    "title": "Big Shark",
-    "rating": 5.3,
-    "score": 0.5584
   },
   {
     "id": "tt0052077",
@@ -1002,6 +804,12 @@
     "score": 0.5582
   },
   {
+    "id": "tt2943178",
+    "title": "Mad Heidi",
+    "rating": 5.684,
+    "score": 0.5568
+  },
+  {
     "id": "tt0052646",
     "title": "The Brain That Wouldn't Die",
     "rating": 4.662,
@@ -1014,27 +822,21 @@
     "score": 0.5566
   },
   {
-    "id": "tt5669936",
-    "title": "The Recall",
-    "rating": 4.68,
-    "score": 0.5566
-  },
-  {
     "id": "tt0072285",
     "title": "Thriller: A Cruel Picture",
     "rating": 6.3,
     "score": 0.5566
   },
   {
+    "id": "tt0086981",
+    "title": "Bloodbath at the House of Death",
+    "rating": 5.271,
+    "score": 0.5562
+  },
+  {
     "id": "tt0082910",
     "title": "Piranha II: The Spawning",
     "rating": 4.3,
-    "score": 0.556
-  },
-  {
-    "id": "tt35521922",
-    "title": "Good Boy",
-    "rating": 6.5,
     "score": 0.556
   },
   {
@@ -1074,16 +876,10 @@
     "score": 0.5551
   },
   {
-    "id": "tt27564844",
-    "title": "Iron Lung",
-    "rating": 6.717,
-    "score": 0.5547
-  },
-  {
-    "id": "tt0112643",
-    "title": "Castle Freak",
-    "rating": 6.055,
-    "score": 0.5543
+    "id": "tt3743206",
+    "title": "3 Scream Queens",
+    "rating": 4.25,
+    "score": 0.5546
   },
   {
     "id": "tt0083033",
@@ -1098,10 +894,16 @@
     "score": 0.5539
   },
   {
-    "id": "tt2099556",
-    "title": "Antiviral",
-    "rating": 5.907,
-    "score": 0.5539
+    "id": "tt1838434",
+    "title": "1313: Boy Crazies",
+    "rating": 3.5,
+    "score": 0.5538
+  },
+  {
+    "id": "tt0235751",
+    "title": "Seeds",
+    "rating": 5.4,
+    "score": 0.5537
   },
   {
     "id": "tt0068271",
@@ -1116,6 +918,18 @@
     "score": 0.5532
   },
   {
+    "id": "tt2024351",
+    "title": "1313: Cougar Cult",
+    "rating": 3.5,
+    "score": 0.5529
+  },
+  {
+    "id": "tt8113950",
+    "title": "Last American Horror Show",
+    "rating": 4.3,
+    "score": 0.5527
+  },
+  {
     "id": "tt0052969",
     "title": "The Killer Shrews",
     "rating": 4.428,
@@ -1126,12 +940,6 @@
     "title": "Riki-Oh: The Story of Ricky",
     "rating": 6.865,
     "score": 0.5522
-  },
-  {
-    "id": "tt37281055",
-    "title": "Buddy",
-    "rating": 6.652,
-    "score": 0.5518
   },
   {
     "id": "tt0080904",
@@ -1152,33 +960,9 @@
     "score": 0.5511
   },
   {
-    "id": "tt0094262",
-    "title": "Video Violence",
-    "rating": 5.7,
-    "score": 0.551
-  },
-  {
-    "id": "tt0265105",
-    "title": "The Brotherhood",
-    "rating": 4.413,
-    "score": 0.5501
-  },
-  {
-    "id": "tt9213874",
-    "title": "Breeder",
-    "rating": 6.984,
-    "score": 0.5496
-  },
-  {
     "id": "tt8114980",
     "title": "Willy's Wonderland",
     "rating": 5.973,
-    "score": 0.5483
-  },
-  {
-    "id": "tt0907758",
-    "title": "Coma-Brutal Duel",
-    "rating": 4.4,
     "score": 0.5483
   },
   {
@@ -1200,10 +984,10 @@
     "score": 0.548
   },
   {
-    "id": "tt34477893",
-    "title": "Morgan: Killer Doll",
-    "rating": 5.5,
-    "score": 0.5473
+    "id": "tt0059756",
+    "title": "Sting of Death",
+    "rating": 5.1,
+    "score": 0.5468
   },
   {
     "id": "tt0071233",
@@ -1224,34 +1008,22 @@
     "score": 0.546
   },
   {
+    "id": "tt5095208",
+    "title": "Dickshark",
+    "rating": 3.1,
+    "score": 0.5458
+  },
+  {
     "id": "tt0078077",
     "title": "The Grapes of Death",
     "rating": 5.795,
     "score": 0.5451
   },
   {
-    "id": "tt0082213",
-    "title": "Spaceship",
-    "rating": 3.814,
-    "score": 0.5447
-  },
-  {
     "id": "tt0090915",
     "title": "Dead End Drive-In",
     "rating": 5.7,
     "score": 0.5446
-  },
-  {
-    "id": "tt0098090",
-    "title": "The Phantom of the Opera",
-    "rating": 5.633,
-    "score": 0.5443
-  },
-  {
-    "id": "tt6403680",
-    "title": "Bloody Muscle Body Builder in Hell",
-    "rating": 6.694,
-    "score": 0.5443
   },
   {
     "id": "tt1362058",
@@ -1272,27 +1044,9 @@
     "score": 0.5435
   },
   {
-    "id": "tt23330554",
-    "title": "Winnie-the-Pooh: Blood and Honey 2",
-    "rating": 5.804,
-    "score": 0.5435
-  },
-  {
-    "id": "tt0232908",
-    "title": "Voodoo Academy",
-    "rating": 3.5,
-    "score": 0.5434
-  },
-  {
     "id": "tt0104808",
     "title": "Maniac Cop 3: Badge of Silence",
     "rating": 5.384,
-    "score": 0.5431
-  },
-  {
-    "id": "tt0839762",
-    "title": "City of Rott",
-    "rating": 4.15,
     "score": 0.5431
   },
   {
@@ -1300,12 +1054,6 @@
     "title": "Missile to the Moon",
     "rating": 3.6,
     "score": 0.543
-  },
-  {
-    "id": "tt0090582",
-    "title": "The Abomination",
-    "rating": 4.531,
-    "score": 0.5429
   },
   {
     "id": "tt1865567",
@@ -1332,12 +1080,6 @@
     "score": 0.5424
   },
   {
-    "id": "tt0359123",
-    "title": "Cured of Fears",
-    "rating": 7.2,
-    "score": 0.542
-  },
-  {
     "id": "tt3922350",
     "title": "Headless",
     "rating": 4.694,
@@ -1347,18 +1089,6 @@
     "id": "tt0083629",
     "title": "The Beast Within",
     "rating": 5.442,
-    "score": 0.5419
-  },
-  {
-    "id": "tt30321146",
-    "title": "In a Violent Nature",
-    "rating": 5.6,
-    "score": 0.5419
-  },
-  {
-    "id": "tt0445236",
-    "title": "The Brotherhood IV: The Complex",
-    "rating": 3.8,
     "score": 0.5419
   },
   {
@@ -1377,12 +1107,6 @@
     "id": "tt0099636",
     "title": "Gate II",
     "rating": 5.5,
-    "score": 0.5417
-  },
-  {
-    "id": "tt0132888",
-    "title": "Blood Freak",
-    "rating": 3.5,
     "score": 0.5417
   },
   {
@@ -1408,12 +1132,6 @@
     "title": "Knights of Badassdom",
     "rating": 5.547,
     "score": 0.541
-  },
-  {
-    "id": "tt6998518",
-    "title": "Mandy",
-    "rating": 6.213,
-    "score": 0.5408
   },
   {
     "id": "tt0089122",
@@ -1446,6 +1164,12 @@
     "score": 0.5403
   },
   {
+    "id": "tt1420558",
+    "title": "Melancholie der Engel",
+    "rating": 3.961,
+    "score": 0.5398
+  },
+  {
     "id": "tt0113142",
     "title": "Gamera: The Guardian of the Universe",
     "rating": 7.362,
@@ -1470,12 +1194,6 @@
     "score": 0.5394
   },
   {
-    "id": "tt7592928",
-    "title": "Aj Zombies!",
-    "rating": 7.3,
-    "score": 0.5393
-  },
-  {
     "id": "tt0106620",
     "title": "The Crawlers",
     "rating": 3.888,
@@ -1488,16 +1206,16 @@
     "score": 0.539
   },
   {
+    "id": "tt2083123",
+    "title": "1313: Bigfoot Island",
+    "rating": 4.9,
+    "score": 0.5388
+  },
+  {
     "id": "tt0051993",
     "title": "Night of the Blood Beast",
     "rating": 3.82,
     "score": 0.5387
-  },
-  {
-    "id": "tt0146402",
-    "title": "Addams Family Reunion",
-    "rating": 4.814,
-    "score": 0.5385
   },
   {
     "id": "tt0209095",
@@ -1510,12 +1228,6 @@
     "title": "The Return of Godzilla",
     "rating": 7.2,
     "score": 0.5382
-  },
-  {
-    "id": "tt15422224",
-    "title": "Slotherhouse",
-    "rating": 4.54,
-    "score": 0.5379
   },
   {
     "id": "tt0124014",
@@ -1536,6 +1248,12 @@
     "score": 0.5375
   },
   {
+    "id": "tt0200659",
+    "title": "Ghostwatch",
+    "rating": 7.072,
+    "score": 0.5374
+  },
+  {
     "id": "tt0804539",
     "title": "Surviving Evil",
     "rating": 4.46,
@@ -1552,12 +1270,6 @@
     "title": "The Colossus of New York",
     "rating": 5.625,
     "score": 0.5368
-  },
-  {
-    "id": "tt13648224",
-    "title": "We're All Going to the World's Fair",
-    "rating": 5.7,
-    "score": 0.5366
   },
   {
     "id": "tt0100663",
@@ -1602,12 +1314,6 @@
     "score": 0.5354
   },
   {
-    "id": "tt1017442",
-    "title": "Edgar Allan Poe's House of Usher",
-    "rating": 3.2,
-    "score": 0.5353
-  },
-  {
     "id": "tt0076164",
     "title": "The Mighty Peking Man",
     "rating": 5.2,
@@ -1620,28 +1326,16 @@
     "score": 0.5347
   },
   {
-    "id": "tt27747488",
-    "title": "Goldilocks and the Three Bears: Death & Porridge",
-    "rating": 3.857,
-    "score": 0.5344
-  },
-  {
-    "id": "tt35519455",
-    "title": "It Ends",
-    "rating": 5.865,
-    "score": 0.534
-  },
-  {
-    "id": "tt5636228",
-    "title": "Lumina",
-    "rating": 3.7,
-    "score": 0.5337
-  },
-  {
     "id": "tt0052805",
     "title": "First Man into Space",
     "rating": 5.089,
     "score": 0.5336
+  },
+  {
+    "id": "tt4281724",
+    "title": "Terrifier",
+    "rating": 6.283,
+    "score": 0.5335
   },
   {
     "id": "tt0067243",
@@ -1654,6 +1348,12 @@
     "title": "Convent of Sinners",
     "rating": 5.452,
     "score": 0.5333
+  },
+  {
+    "id": "tt0077713",
+    "title": "Day of the Woman",
+    "rating": 6.003,
+    "score": 0.5329
   },
   {
     "id": "tt0095018",
@@ -1704,21 +1404,9 @@
     "score": 0.5317
   },
   {
-    "id": "tt0093135",
-    "title": "Hack-O-Lantern",
-    "rating": 4.9,
-    "score": 0.5317
-  },
-  {
     "id": "tt0045546",
     "title": "The Beast from 20,000 Fathoms",
     "rating": 6.594,
-    "score": 0.5315
-  },
-  {
-    "id": "tt0078749",
-    "title": "Alien 2: On Earth",
-    "rating": 3.494,
     "score": 0.5315
   },
   {
@@ -1758,12 +1446,6 @@
     "score": 0.5305
   },
   {
-    "id": "tt30743549",
-    "title": "The Mouse Trap",
-    "rating": 4.019,
-    "score": 0.5304
-  },
-  {
     "id": "tt0021820",
     "title": "The Drums of Jeopardy",
     "rating": 5.5,
@@ -1798,5 +1480,323 @@
     "title": "The Leech Woman",
     "rating": 4.791,
     "score": 0.5293
+  },
+  {
+    "id": "tt0100688",
+    "title": "Steel and Lace",
+    "rating": 4.9,
+    "score": 0.5291
+  },
+  {
+    "id": "tt0099664",
+    "title": "Girlfriend from Hell",
+    "rating": 5.068,
+    "score": 0.529
+  },
+  {
+    "id": "tt4497416",
+    "title": "Lake Placid vs. Anaconda",
+    "rating": 5.008,
+    "score": 0.5289
+  },
+  {
+    "id": "tt0085250",
+    "title": "Women's Prison Massacre",
+    "rating": 4.6,
+    "score": 0.5289
+  },
+  {
+    "id": "tt0078055",
+    "title": "Papaya: Love Goddess of the Cannibals",
+    "rating": 4.8,
+    "score": 0.5285
+  },
+  {
+    "id": "tt0069933",
+    "title": "Hannah, Queen of the Vampires",
+    "rating": 4.9,
+    "score": 0.5285
+  },
+  {
+    "id": "tt0098321",
+    "title": "Shocking Dark",
+    "rating": 4.494,
+    "score": 0.5284
+  },
+  {
+    "id": "tt0068471",
+    "title": "Delirium",
+    "rating": 4.8,
+    "score": 0.5282
+  },
+  {
+    "id": "tt0078728",
+    "title": "Hollywood 90028",
+    "rating": 5.0,
+    "score": 0.528
+  },
+  {
+    "id": "tt0100528",
+    "title": "The Runestone",
+    "rating": 4.658,
+    "score": 0.5278
+  },
+  {
+    "id": "tt0048127",
+    "title": "Godzilla Raids Again",
+    "rating": 6.019,
+    "score": 0.5276
+  },
+  {
+    "id": "tt0368410",
+    "title": "The Infernal Rapist",
+    "rating": 5.1,
+    "score": 0.5276
+  },
+  {
+    "id": "tt0060127",
+    "title": "Aroused",
+    "rating": 5.4,
+    "score": 0.5274
+  },
+  {
+    "id": "tt0069464",
+    "title": "Virgin Witch",
+    "rating": 4.5,
+    "score": 0.5274
+  },
+  {
+    "id": "tt4515762",
+    "title": "Another WolfCop",
+    "rating": 5.6,
+    "score": 0.5274
+  },
+  {
+    "id": "tt0050722",
+    "title": "The Monster That Challenged the World",
+    "rating": 5.552,
+    "score": 0.5273
+  },
+  {
+    "id": "tt0112685",
+    "title": "Class of Nuke 'Em High 3: The Good, the Bad and the Subhumanoid",
+    "rating": 4.135,
+    "score": 0.5273
+  },
+  {
+    "id": "tt0089547",
+    "title": "Mansion of the Living Dead",
+    "rating": 4.6,
+    "score": 0.5272
+  },
+  {
+    "id": "tt0255198",
+    "title": "Godzilla vs. Megaguirus",
+    "rating": 6.665,
+    "score": 0.5272
+  },
+  {
+    "id": "tt3838992",
+    "title": "Yoga Hosers",
+    "rating": 4.66,
+    "score": 0.5272
+  },
+  {
+    "id": "tt0374102",
+    "title": "Open Water",
+    "rating": 5.553,
+    "score": 0.527
+  },
+  {
+    "id": "tt9755806",
+    "title": "Big Shark",
+    "rating": 5.3,
+    "score": 0.5269
+  },
+  {
+    "id": "tt4144350",
+    "title": "Cold Ground",
+    "rating": 5.659,
+    "score": 0.5269
+  },
+  {
+    "id": "tt0055902",
+    "title": "The Devil's Hand",
+    "rating": 4.5,
+    "score": 0.5268
+  },
+  {
+    "id": "tt0084556",
+    "title": "Q",
+    "rating": 5.761,
+    "score": 0.5266
+  },
+  {
+    "id": "tt0092673",
+    "title": "Blood Sisters",
+    "rating": 4.6,
+    "score": 0.5265
+  },
+  {
+    "id": "tt12226872",
+    "title": "The Scary of Sixty-First",
+    "rating": 5.536,
+    "score": 0.5264
+  },
+  {
+    "id": "tt0091560",
+    "title": "Mountaintop Motel Massacre",
+    "rating": 4.328,
+    "score": 0.5259
+  },
+  {
+    "id": "tt0050281",
+    "title": "The Cyclops",
+    "rating": 4.4,
+    "score": 0.5256
+  },
+  {
+    "id": "tt0074474",
+    "title": "Black Emanuelle 2",
+    "rating": 4.5,
+    "score": 0.5255
+  },
+  {
+    "id": "tt0065790",
+    "title": "Goodbye Gemini",
+    "rating": 4.7,
+    "score": 0.5254
+  },
+  {
+    "id": "tt0072392",
+    "title": "Welcome to Arrow Beach",
+    "rating": 4.9,
+    "score": 0.525
+  },
+  {
+    "id": "tt0076478",
+    "title": "Nurse Sherri",
+    "rating": 4.344,
+    "score": 0.5249
+  },
+  {
+    "id": "tt0061412",
+    "title": "Blood of Dracula's Castle",
+    "rating": 4.3,
+    "score": 0.5246
+  },
+  {
+    "id": "tt0070834",
+    "title": "Trip with the Teacher",
+    "rating": 4.3,
+    "score": 0.5244
+  },
+  {
+    "id": "tt0094886",
+    "title": "Clownhouse",
+    "rating": 6.076,
+    "score": 0.5242
+  },
+  {
+    "id": "tt0104083",
+    "title": "Demonic Toys",
+    "rating": 5.305,
+    "score": 0.5241
+  },
+  {
+    "id": "tt0036931",
+    "title": "House of Frankenstein",
+    "rating": 6.069,
+    "score": 0.5238
+  },
+  {
+    "id": "tt32299316",
+    "title": "Dangerous Animals",
+    "rating": 6.425,
+    "score": 0.5236
+  },
+  {
+    "id": "tt0066285",
+    "title": "The Ravager",
+    "rating": 4.5,
+    "score": 0.5235
+  },
+  {
+    "id": "tt0130039",
+    "title": "Janie",
+    "rating": 4.4,
+    "score": 0.5234
+  },
+  {
+    "id": "tt0053337",
+    "title": "Teenagers from Outer Space",
+    "rating": 4.037,
+    "score": 0.523
+  },
+  {
+    "id": "tt0055294",
+    "title": "The Phantom Planet",
+    "rating": 4.0,
+    "score": 0.5228
+  },
+  {
+    "id": "tt0113043",
+    "title": "The Fear",
+    "rating": 4.044,
+    "score": 0.5227
+  },
+  {
+    "id": "tt0412467",
+    "title": "August Underground",
+    "rating": 3.957,
+    "score": 0.5226
+  },
+  {
+    "id": "tt0063242",
+    "title": "Love Camp 7",
+    "rating": 4.0,
+    "score": 0.5223
+  },
+  {
+    "id": "tt0038246",
+    "title": "White Pongo",
+    "rating": 4.0,
+    "score": 0.5221
+  },
+  {
+    "id": "tt0164686",
+    "title": "Ingagi",
+    "rating": 4.0,
+    "score": 0.5218
+  },
+  {
+    "id": "tt0069091",
+    "title": "Piranha",
+    "rating": 3.9,
+    "score": 0.5215
+  },
+  {
+    "id": "tt0050723",
+    "title": "Monster from Green Hell",
+    "rating": 3.9,
+    "score": 0.5214
+  },
+  {
+    "id": "tt0470055",
+    "title": "Open Water 2: Adrift",
+    "rating": 5.491,
+    "score": 0.5213
+  },
+  {
+    "id": "tt0872314",
+    "title": "Bottom Feeder",
+    "rating": 4.5,
+    "score": 0.5211
+  },
+  {
+    "id": "tt0078749",
+    "title": "Alien 2: On Earth",
+    "rating": 3.494,
+    "score": 0.521
   }
 ]

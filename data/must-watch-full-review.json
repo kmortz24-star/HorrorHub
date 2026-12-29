@@ -600,10 +600,10 @@
     "rating": 6.118
   },
   {
-    "id": "tt7144666",
-    "title": "The Black Phone",
-    "year": 2022,
-    "rating": 7.491
+    "id": "tt5022702",
+    "title": "Hush",
+    "year": 2016,
+    "rating": 6.723
   },
   {
     "id": "tt0416315",
@@ -618,10 +618,10 @@
     "rating": 6.605
   },
   {
-    "id": "tt26470109",
-    "title": "Oddity",
-    "year": 2024,
-    "rating": 6.714
+    "id": "tt0947798",
+    "title": "Black Swan",
+    "year": 2010,
+    "rating": 7.686
   },
   {
     "id": "tt0389722",
@@ -630,16 +630,16 @@
     "rating": 6.45
   },
   {
-    "id": "tt18412256",
-    "title": "Alien: Romulus",
-    "year": 2024,
-    "rating": 7.2
+    "id": "tt7144666",
+    "title": "The Black Phone",
+    "year": 2022,
+    "rating": 7.491
   },
   {
-    "id": "tt0947798",
-    "title": "Black Swan",
-    "year": 2010,
-    "rating": 7.686
+    "id": "tt0034398",
+    "title": "The Wolf Man",
+    "year": 1941,
+    "rating": 7.022
   },
   {
     "id": "tt2870612",
@@ -660,10 +660,10 @@
     "rating": 6.91
   },
   {
-    "id": "tt0013442",
-    "title": "Nosferatu",
-    "year": 1922,
-    "rating": 7.634
+    "id": "tt0021884",
+    "title": "Frankenstein",
+    "year": 1931,
+    "rating": 7.46
   },
   {
     "id": "tt0338095",
@@ -672,16 +672,16 @@
     "rating": 6.8
   },
   {
-    "id": "tt3289956",
-    "title": "The Autopsy of Jane Doe",
-    "year": 2016,
-    "rating": 6.855
-  },
-  {
     "id": "tt2388715",
     "title": "Oculus",
     "year": 2014,
     "rating": 6.499
+  },
+  {
+    "id": "tt1465522",
+    "title": "Tucker and Dale vs. Evil",
+    "year": 2010,
+    "rating": 7.408
   },
   {
     "id": "tt1060277",
@@ -690,22 +690,22 @@
     "rating": 6.7
   },
   {
+    "id": "tt4281724",
+    "title": "Terrifier",
+    "year": 2018,
+    "rating": 6.283
+  },
+  {
     "id": "tt16300962",
     "title": "When Evil Lurks",
     "year": 2023,
     "rating": 7.152
   },
   {
-    "id": "tt0075005",
-    "title": "The Omen",
-    "year": 1976,
-    "rating": 7.399
-  },
-  {
-    "id": "tt4062536",
-    "title": "Green Room",
+    "id": "tt4160708",
+    "title": "Don't Breathe",
     "year": 2016,
-    "rating": 6.725
+    "rating": 7.018
   },
   {
     "id": "tt0144084",
@@ -714,10 +714,10 @@
     "rating": 7.401
   },
   {
-    "id": "tt13560574",
-    "title": "X",
-    "year": 2022,
-    "rating": 6.685
+    "id": "tt0065143",
+    "title": "The Bird with the Crystal Plumage",
+    "year": 1970,
+    "rating": 7.139
   },
   {
     "id": "tt0295700",
@@ -726,16 +726,16 @@
     "rating": 6.41
   },
   {
-    "id": "tt18925334",
-    "title": "Pearl",
-    "year": 2022,
-    "rating": 7.22
+    "id": "tt0439815",
+    "title": "Slither",
+    "year": 2006,
+    "rating": 6.548
   },
   {
-    "id": "tt0065143",
-    "title": "The Bird with the Crystal Plumage",
-    "year": 1970,
-    "rating": 7.139
+    "id": "tt14966898",
+    "title": "Late Night with the Devil",
+    "year": 2024,
+    "rating": 7.063
   },
   {
     "id": "tt4954522",
@@ -744,10 +744,16 @@
     "rating": 7.021
   },
   {
-    "id": "tt0070917",
-    "title": "The Wicker Man",
-    "year": 1973,
-    "rating": 7.329
+    "id": "tt0076786",
+    "title": "Suspiria",
+    "year": 1977,
+    "rating": 7.436
+  },
+  {
+    "id": "tt5308322",
+    "title": "Happy Death Day",
+    "year": 2017,
+    "rating": 6.656
   },
   {
     "id": "tt0256009",
@@ -756,28 +762,34 @@
     "rating": 7.306
   },
   {
-    "id": "tt0057129",
-    "title": "The Haunting",
-    "year": 1963,
-    "rating": 7.099
+    "id": "tt17526714",
+    "title": "The Substance",
+    "year": 2024,
+    "rating": 7.133
   },
   {
-    "id": "tt0076786",
-    "title": "Suspiria",
-    "year": 1977,
-    "rating": 7.436
+    "id": "tt0070917",
+    "title": "The Wicker Man",
+    "year": 1973,
+    "rating": 7.329
   },
   {
-    "id": "tt0439815",
-    "title": "Slither",
-    "year": 2006,
-    "rating": 6.548
+    "id": "tt0075005",
+    "title": "The Omen",
+    "year": 1976,
+    "rating": 7.399
   },
   {
-    "id": "tt3567288",
-    "title": "The Visit",
-    "year": 2015,
-    "rating": 6.316
+    "id": "tt10403420",
+    "title": "Terrifier 2",
+    "year": 2022,
+    "rating": 6.645
+  },
+  {
+    "id": "tt26470109",
+    "title": "Oddity",
+    "year": 2024,
+    "rating": 6.714
   },
   {
     "id": "tt0090190",
@@ -792,16 +804,16 @@
     "rating": 6.634
   },
   {
-    "id": "tt10403420",
-    "title": "Terrifier 2",
-    "year": 2022,
-    "rating": 6.645
-  },
-  {
     "id": "tt4267026",
     "title": "Hell House LLC",
     "year": 2015,
     "rating": 6.488
+  },
+  {
+    "id": "tt3567288",
+    "title": "The Visit",
+    "year": 2015,
+    "rating": 6.316
   },
   {
     "id": "tt0054167",
@@ -810,16 +822,16 @@
     "rating": 7.441
   },
   {
-    "id": "tt4160708",
-    "title": "Don't Breathe",
-    "year": 2016,
-    "rating": 7.018
+    "id": "tt1853739",
+    "title": "You're Next",
+    "year": 2013,
+    "rating": 6.599
   },
   {
-    "id": "tt0021884",
-    "title": "Frankenstein",
-    "year": 1931,
-    "rating": 7.46
+    "id": "tt0013442",
+    "title": "Nosferatu",
+    "year": 1922,
+    "rating": 7.634
   },
   {
     "id": "tt1029234",
@@ -834,10 +846,10 @@
     "rating": 6.505
   },
   {
-    "id": "tt0034398",
-    "title": "The Wolf Man",
-    "year": 1941,
-    "rating": 7.022
+    "id": "tt0057129",
+    "title": "The Haunting",
+    "year": 1963,
+    "rating": 7.099
   },
   {
     "id": "tt1127180",
@@ -846,22 +858,28 @@
     "rating": 6.5
   },
   {
-    "id": "tt5308322",
-    "title": "Happy Death Day",
-    "year": 2017,
-    "rating": 6.656
+    "id": "tt4062536",
+    "title": "Green Room",
+    "year": 2016,
+    "rating": 6.725
   },
   {
-    "id": "tt14966898",
-    "title": "Late Night with the Devil",
-    "year": 2024,
-    "rating": 7.063
+    "id": "tt13560574",
+    "title": "X",
+    "year": 2022,
+    "rating": 6.685
   },
   {
     "id": "tt0251736",
     "title": "House of 1000 Corpses",
     "year": 2003,
     "rating": 6.2
+  },
+  {
+    "id": "tt18412256",
+    "title": "Alien: Romulus",
+    "year": 2024,
+    "rating": 7.2
   },
   {
     "id": "tt1156398",
@@ -876,10 +894,10 @@
     "rating": 6.976
   },
   {
-    "id": "tt17526714",
-    "title": "The Substance",
-    "year": 2024,
-    "rating": 7.133
+    "id": "tt18925334",
+    "title": "Pearl",
+    "year": 2022,
+    "rating": 7.22
   },
   {
     "id": "tt0210070",
@@ -888,9 +906,9 @@
     "rating": 6.963
   },
   {
-    "id": "tt5022702",
-    "title": "Hush",
+    "id": "tt3289956",
+    "title": "The Autopsy of Jane Doe",
     "year": 2016,
-    "rating": 6.723
+    "rating": 6.855
   }
 ]
