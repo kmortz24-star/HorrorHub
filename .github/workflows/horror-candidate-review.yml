@@ -1,0 +1,30 @@
+name: Horror Hub - candidate review
+on:
+  push:
+    branches: [horror-test]
+    paths:
+      - development/scan_horror.py
+      - development/fan_seeds.json
+      - .github/workflows/horror-candidate-review.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Scan verified horror candidates
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: python development/scan_horror.py --out review
+      - uses: actions/upload-artifact@v4
+        with:
+          name: horror-hub-candidate-review
+          path: review/
+          if-no-files-found: error
+          retention-days: 30
