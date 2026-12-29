@@ -14,7 +14,7 @@ def build(source,out):
     catalogs=json.loads((source/"catalogs.json").read_text())
     assert list(catalogs)==[k for k,_ in ROWS]
     root=out/"test"
-    manifest={"id":"com.kevin.horrorhub.test","version":"0.1.0","name":"Horror Hub TEST","description":"Curated horror discovery catalogs. No streams. This product uses the TMDB API but is not endorsed or certified by TMDB.","resources":["catalog"],"types":["movie","series","all"],"idPrefixes":["tt"],"catalogs":[]}
+    manifest={"id":"com.kevin.horrorhub.test","version":"0.1.1","name":"Horror Hub TEST","description":"Curated horror discovery catalogs. No streams. This product uses the TMDB API but is not endorsed or certified by TMDB.","resources":["catalog"],"types":["movie","series","all"],"idPrefixes":["tt"],"catalogs":[]}
     artwork=Path("ChatGPT Image Sep 7, 2026, 08_24_49 PM.png")
     if artwork.is_file():
         root.mkdir(parents=True,exist_ok=True)
@@ -46,6 +46,8 @@ def build(source,out):
     assert len(manifest["catalogs"])==21
     assert audit["daily-shuffle"]["count"]==audit["must-watch"]["count"]==200
     assert audit["new-trending"]["count"]<=70
+    assert len(set(catalogs["b-horror"]) & set(catalogs["daily-shuffle"]))==10
+    print("PASS: exactly 10 B Horror titles in Daily Shuffle")
     write(root/"manifest.json",manifest)
     write(root/"audit.json",{"catalogs":audit,"master":len(master),"unique_visible":len({i for ids in catalogs.values() for i in ids}),"client_compatibility_untested":True})
     write(root/"credits.json",{"TMDB":"This product uses the TMDB API but is not endorsed or certified by TMDB.","TMDB_url":"https://www.themoviedb.org/","note":"Editorial catalog only; no streams."})

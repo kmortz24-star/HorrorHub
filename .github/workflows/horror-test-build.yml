@@ -27,7 +27,7 @@ jobs:
       - name: Check durable reviewed state
         id: state
         run: |
-          if test -s data/horror-master.json.gz && test -s data/catalogs.json; then
+          if test -s data/horror-master.json.gz && test -s data/catalogs.json && python -c 'import json; a=json.load(open("data/audit.json")); assert a.get("b_daily_shuffle_count")==10'; then
             echo "bootstrap=false" >> "$GITHUB_OUTPUT"
           else
             echo "bootstrap=true" >> "$GITHUB_OUTPUT"
@@ -37,9 +37,14 @@ jobs:
         uses: actions/download-artifact@v4
         with:
           name: horror-hub-ranking-review
-          run-id: 52565564449
+          run-id: 52566023209
           github-token: ${{ secrets.GITHUB_TOKEN }}
-          path: data
+          path: migrated
+      - name: Install verified 5 percent review state
+        if: steps.state.outputs.bootstrap == 'true'
+        run: |
+          mkdir -p data
+          cp migrated/* data/
       - name: Build validated TEST site
         run: python development/build_horror_test_addon.py --source data --out site
       - name: Persist reviewed data
