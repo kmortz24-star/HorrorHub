@@ -1,28 +1,28 @@
 {
-  "master": 4908,
+  "master": 4970,
   "global_exclusions": {
     "tt28535715": "Whalefall: survival thriller, not the intended horror viewing mood."
   },
-  "excluded_from_master": 1,
-  "unique_visible": 2729,
+  "excluded_from_master": 0,
+  "unique_visible": 2758,
   "counts": {
-    "new-trending": 38,
+    "new-trending": 84,
     "daily-shuffle": 200,
     "must-watch": 200,
-    "horror-series": 136,
+    "horror-series": 137,
     "pre-1970": 200,
     "1970-1994": 450,
     "1995-2009": 450,
     "2010-present": 650,
     "b-horror": 300,
     "franchises": 298,
-    "slasher": 242,
+    "slasher": 244,
     "supernatural": 400,
     "found-footage": 159,
     "monsters": 350,
     "gore": 250,
     "sci-fi-horror": 300,
-    "zombies": 195,
+    "zombies": 196,
     "thriller-mystery": 400,
     "comedy-horror": 300,
     "psychological": 243,
@@ -37,6 +37,8 @@
   "b_daily_shuffle_target": 10,
   "b_daily_top25_count": 6,
   "b_daily_lower75_count": 4,
+  "new_trending_max_age_days": 183,
+  "new_trending_target": 100,
   "home_release_held": [
     "Werwulf",
     "Haunted Carnival",
@@ -45,10 +47,15 @@
     "Godzilla Minus Zero",
     "Inherit",
     "Ferine",
+    "The Nameless Ballad",
     "The Revenge of the Black Charro",
     "Dead Howling",
     "Species",
-    "Dominion of Darkness: Rephaim"
+    "Dominion of Darkness: Rephaim",
+    "No Rest for the Wicked",
+    "Kraken",
+    "Pacific",
+    "Insecta"
   ],
   "unresolved_supplemental": [
     [

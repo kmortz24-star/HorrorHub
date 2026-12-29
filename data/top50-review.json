@@ -34,9 +34,9 @@
       "id": "tt34374553",
       "title": "Victorian Psycho",
       "year": 2026,
-      "rating": 6.1,
-      "votes": 63,
-      "score": 0.6054,
+      "rating": 6.141,
+      "votes": 64,
+      "score": 0.6062,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -71,6 +71,16 @@
       "fan_sources": []
     },
     {
+      "id": "tt1844624",
+      "title": "American Horror Story",
+      "year": 2011,
+      "rating": 8.1,
+      "votes": 6363,
+      "score": 0.7263,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
       "id": "tt42940046",
       "title": "On the Last Day of Christmas",
       "year": 2026,
@@ -87,16 +97,6 @@
       "rating": 4.8,
       "votes": 5,
       "score": 0.567,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt1844624",
-      "title": "American Horror Story",
-      "year": 2011,
-      "rating": 8.1,
-      "votes": 6363,
-      "score": 0.7263,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -181,6 +181,16 @@
       "fan_sources": []
     },
     {
+      "id": "tt35538033",
+      "title": "Resident Evil",
+      "year": 2026,
+      "rating": 7.488,
+      "votes": 3175,
+      "score": 0.6867,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
       "id": "tt39120306",
       "title": "The Awakening",
       "year": 2026,
@@ -224,9 +234,9 @@
       "id": "tt40855841",
       "title": "Nayyi Navelli",
       "year": 2026,
-      "rating": 4.625,
+      "rating": 4.6,
       "votes": 12,
-      "score": 0.5734,
+      "score": 0.5733,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -267,6 +277,16 @@
       "rating": 4.833,
       "votes": 6,
       "score": 0.5687,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt18546730",
+      "title": "The Walking Dead: Dead City",
+      "year": 2023,
+      "rating": 7.9,
+      "votes": 839,
+      "score": 0.6797,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -379,6 +399,106 @@
       "score": 0.5667,
       "fit_evidence": [],
       "fan_sources": []
+    },
+    {
+      "id": "tt38453653",
+      "title": "The Exit State",
+      "year": 2026,
+      "rating": 4.9,
+      "votes": 5,
+      "score": 0.5673,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt30671809",
+      "title": "Bunker Heights",
+      "year": 2026,
+      "rating": 7.667,
+      "votes": 6,
+      "score": 0.5781,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt35180305",
+      "title": "Last Chance Motel",
+      "year": 2026,
+      "rating": 4.571,
+      "votes": 7,
+      "score": 0.569,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt10377864",
+      "title": "Beware Boiúna",
+      "year": 2026,
+      "rating": 6.102,
+      "votes": 98,
+      "score": 0.6117,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt32358390",
+      "title": "The Cycle",
+      "year": 2026,
+      "rating": 6.722,
+      "votes": 234,
+      "score": 0.635,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt32268691",
+      "title": "Onslaught",
+      "year": 2026,
+      "rating": 5.809,
+      "votes": 236,
+      "score": 0.6189,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt32393988",
+      "title": "Insidious: Out of the Further",
+      "year": 2026,
+      "rating": 7.583,
+      "votes": 1215,
+      "score": 0.6753,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt32329539",
+      "title": "Crawlers",
+      "year": 2026,
+      "rating": 5.915,
+      "votes": 88,
+      "score": 0.6074,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt32544507",
+      "title": "The Creep Tapes",
+      "year": 2024,
+      "rating": 6.346,
+      "votes": 52,
+      "score": 0.6081,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt31170389",
+      "title": "Evil Dead Burn",
+      "year": 2026,
+      "rating": 7.491,
+      "votes": 2078,
+      "score": 0.6809,
+      "fit_evidence": [],
+      "fan_sources": []
     }
   ],
   "daily-shuffle": [
@@ -403,22 +523,22 @@
       "fan_sources": []
     },
     {
-      "id": "tt2654620",
-      "title": "The Strain",
-      "year": 2014,
-      "rating": 7.452,
-      "votes": 2114,
-      "score": 0.6948,
+      "id": "tt6611916",
+      "title": "Kingdom",
+      "year": 2019,
+      "rating": 8.187,
+      "votes": 1317,
+      "score": 0.6966,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt0844441",
-      "title": "True Blood",
-      "year": 2008,
-      "rating": 7.608,
-      "votes": 2218,
-      "score": 0.7058,
+      "id": "tt12306692",
+      "title": "American Horror Stories",
+      "year": 2021,
+      "rating": 7.725,
+      "votes": 1022,
+      "score": 0.6816,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -601,12 +721,12 @@
       "fan_sources": []
     },
     {
-      "id": "tt0036027",
-      "title": "I Walked with a Zombie",
-      "year": 1943,
-      "rating": 6.8,
-      "votes": 359,
-      "score": 0.6727,
+      "id": "tt0088993",
+      "title": "Day of the Dead",
+      "year": 1985,
+      "rating": 7.022,
+      "votes": 1501,
+      "score": 0.6972,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -653,12 +773,12 @@
       "fan_sources": []
     },
     {
-      "id": "tt4145384",
-      "title": "Scream Queens",
-      "year": 2015,
+      "id": "tt2628232",
+      "title": "Penny Dreadful",
+      "year": 2014,
       "rating": 7.8,
-      "votes": 1844,
-      "score": 0.6986,
+      "votes": 1618,
+      "score": 0.698,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -2009,7 +2129,7 @@
       "title": "Lovecraft Country",
       "year": 2020,
       "rating": 7.121,
-      "votes": 828,
+      "votes": 829,
       "score": 0.6681,
       "fit_evidence": [],
       "fan_sources": []
