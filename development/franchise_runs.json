@@ -8,7 +8,13 @@
     "Tremors",
     "Bird Box",
     "Orphan",
-    "Godzilla"
+    "Godzilla",
+    "From Dusk Till Dawn",
+    "The Human Centipede",
+    "Critters",
+    "Leprechaun",
+    "Hostel",
+    "V/H/S"
   ],
   "groups": [
     {
@@ -917,50 +923,6 @@
       ]
     },
     {
-      "name": "V/H/S",
-      "allow_two": false,
-      "titles": [
-        {
-          "title": "V/H/S",
-          "year": 2012,
-          "imdb": "tt2105044"
-        },
-        {
-          "title": "V/H/S/2",
-          "year": 2013,
-          "imdb": "tt2450186"
-        },
-        {
-          "title": "V/H/S: Viral",
-          "year": 2014,
-          "imdb": "tt3704538"
-        },
-        {
-          "title": "V/H/S/94",
-          "year": 2021,
-          "imdb": "tt14867006"
-        },
-        {
-          "title": "V/H/S/99",
-          "year": 2022,
-          "imdb": "tt21651560"
-        },
-        {
-          "title": "V/H/S/85",
-          "year": 2023,
-          "imdb": "tt22640398"
-        },
-        {
-          "title": "V/H/S/Beyond",
-          "year": 2024
-        },
-        {
-          "title": "V/H/S/Halloween",
-          "year": 2025
-        }
-      ]
-    },
-    {
       "name": "Hell House LLC",
       "allow_two": false,
       "titles": [
@@ -983,27 +945,6 @@
           "title": "Hell House LLC Origins: The Carmichael Manor",
           "year": 2023,
           "imdb": "tt22796890"
-        }
-      ]
-    },
-    {
-      "name": "Hostel",
-      "allow_two": false,
-      "titles": [
-        {
-          "title": "Hostel",
-          "year": 2005,
-          "imdb": "tt0450278"
-        },
-        {
-          "title": "Hostel: Part II",
-          "year": 2007,
-          "imdb": "tt0498353"
-        },
-        {
-          "title": "Hostel: Part III",
-          "year": 2011,
-          "imdb": "tt1255916"
         }
       ]
     },
@@ -1101,42 +1042,6 @@
       ]
     },
     {
-      "name": "Leprechaun – original run",
-      "allow_two": false,
-      "titles": [
-        {
-          "title": "Leprechaun",
-          "year": 1993,
-          "imdb": "tt0107387"
-        },
-        {
-          "title": "Leprechaun 2",
-          "year": 1994,
-          "imdb": "tt0110329"
-        },
-        {
-          "title": "Leprechaun 3",
-          "year": 1995,
-          "imdb": "tt0113636"
-        },
-        {
-          "title": "Leprechaun 4: In Space",
-          "year": 1996,
-          "imdb": "tt0116861"
-        },
-        {
-          "title": "Leprechaun in the Hood",
-          "year": 2000,
-          "imdb": "tt0209095"
-        },
-        {
-          "title": "Leprechaun: Back 2 tha Hood",
-          "year": 2003,
-          "imdb": "tt0339294"
-        }
-      ]
-    },
-    {
       "name": "Puppet Master – original run",
       "allow_two": false,
       "titles": [
@@ -1168,32 +1073,6 @@
       ]
     },
     {
-      "name": "Critters",
-      "allow_two": false,
-      "titles": [
-        {
-          "title": "Critters",
-          "year": 1986,
-          "imdb": "tt0090887"
-        },
-        {
-          "title": "Critters 2",
-          "year": 1988,
-          "imdb": "tt0094919"
-        },
-        {
-          "title": "Critters 3",
-          "year": 1991,
-          "imdb": "tt0101627"
-        },
-        {
-          "title": "Critters 4",
-          "year": 1992,
-          "imdb": "tt0101628"
-        }
-      ]
-    },
-    {
       "name": "Sleepaway Camp",
       "allow_two": false,
       "titles": [
@@ -1211,48 +1090,6 @@
           "title": "Sleepaway Camp III: Teenage Wasteland",
           "year": 1989,
           "imdb": "tt0096119"
-        }
-      ]
-    },
-    {
-      "name": "The Human Centipede",
-      "allow_two": false,
-      "titles": [
-        {
-          "title": "The Human Centipede (First Sequence)",
-          "year": 2009,
-          "imdb": "tt1467304"
-        },
-        {
-          "title": "The Human Centipede 2 (Full Sequence)",
-          "year": 2011,
-          "imdb": "tt1530509"
-        },
-        {
-          "title": "The Human Centipede 3 (Final Sequence)",
-          "year": 2015,
-          "imdb": "tt1883367"
-        }
-      ]
-    },
-    {
-      "name": "From Dusk Till Dawn",
-      "allow_two": false,
-      "titles": [
-        {
-          "title": "From Dusk Till Dawn",
-          "year": 1996,
-          "imdb": "tt0116367"
-        },
-        {
-          "title": "From Dusk Till Dawn 2: Texas Blood Money",
-          "year": 1999,
-          "imdb": "tt0120860"
-        },
-        {
-          "title": "From Dusk Till Dawn 3: The Hangman's Daughter",
-          "year": 1999,
-          "imdb": "tt0120695"
         }
       ]
     },
