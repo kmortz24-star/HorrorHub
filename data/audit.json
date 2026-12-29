@@ -1,8 +1,12 @@
 {
-  "master": 4909,
-  "unique_visible": 2730,
+  "master": 4908,
+  "global_exclusions": {
+    "tt28535715": "Whalefall: survival thriller, not the intended horror viewing mood."
+  },
+  "excluded_from_master": 1,
+  "unique_visible": 2729,
   "counts": {
-    "new-trending": 39,
+    "new-trending": 38,
     "daily-shuffle": 200,
     "must-watch": 200,
     "horror-series": 136,
