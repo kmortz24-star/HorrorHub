@@ -4,7 +4,11 @@
     "Carrie",
     "Living Dead",
     "Exorcist",
-    "Omen"
+    "Omen",
+    "Tremors",
+    "Bird Box",
+    "Orphan",
+    "Godzilla"
   ],
   "groups": [
     {
@@ -308,7 +312,8 @@
         },
         {
           "title": "Friday the 13th Part VI: Jason Lives",
-          "year": 1986
+          "year": 1986,
+          "imdb": "tt0091080"
         },
         {
           "title": "Friday the 13th Part VII: The New Blood",
@@ -338,7 +343,8 @@
         },
         {
           "title": "A Nightmare on Elm Street 2: Freddy's Revenge",
-          "year": 1985
+          "year": 1985,
+          "imdb": "tt0089686"
         },
         {
           "title": "A Nightmare on Elm Street 3: Dream Warriors",
@@ -350,7 +356,8 @@
         },
         {
           "title": "A Nightmare on Elm Street 5: The Dream Child",
-          "year": 1989
+          "year": 1989,
+          "imdb": "tt0097981"
         },
         {
           "title": "Freddy's Dead: The Final Nightmare",
@@ -358,7 +365,8 @@
         },
         {
           "title": "New Nightmare",
-          "year": 1994
+          "year": 1994,
+          "imdb": "tt0111686"
         }
       ]
     },
