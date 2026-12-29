@@ -1,7 +1,7 @@
 """Build and validate catalog-only Horror Hub TEST from reviewed catalogs."""
 import argparse, gzip, json, re, shutil
 from pathlib import Path
-from rank_horror import ROWS, GLOBAL_EXCLUDE
+from rank_horror import ROWS, GLOBAL_EXCLUDE, B_ONLY, feature_eligible
 PAGE=100
 POSTER="https://btttr.cc/poster-a/imdb/poster-default/{id}.jpg?tag=none&rs=IM"
 def write(path,obj):
@@ -15,7 +15,7 @@ def build(source,out):
     assert list(catalogs)==[k for k,_ in ROWS]
     assert not any(i in GLOBAL_EXCLUDE for ids in catalogs.values() for i in ids)
     root=out/"test"
-    manifest={"id":"com.kevin.horrorhub.test","version":"0.1.7","name":"Horror Hub TEST","description":"Curated horror discovery catalogs. No streams. This product uses the TMDB API but is not endorsed or certified by TMDB.","resources":["catalog"],"types":["movie","series","all"],"idPrefixes":["tt"],"catalogs":[]}
+    manifest={"id":"com.kevin.horrorhub.test","version":"0.1.8","name":"Horror Hub TEST","description":"Curated horror discovery catalogs. No streams. This product uses the TMDB API but is not endorsed or certified by TMDB.","resources":["catalog"],"types":["movie","series","all"],"idPrefixes":["tt"],"catalogs":[]}
     artwork=Path("ChatGPT Image Sep 7, 2026, 08_24_49 PM.png")
     if artwork.is_file():
         root.mkdir(parents=True,exist_ok=True)
@@ -29,6 +29,8 @@ def build(source,out):
         metas=[]
         for i in ids:
             x=byid[i]
+            assert feature_eligible(x)
+            assert i not in B_ONLY or slug in {"b-horror","daily-shuffle"}
             assert re.fullmatch(r"tt\d+",i) and x["type"] in ("movie","series")
             assert kind=="all" or kind==x["type"]
             m={"id":i,"type":x["type"],"name":x["title"],"poster":POSTER.format(id=i),"posterShape":"poster","genres":["Horror"]}
