@@ -1,5 +1,5 @@
 {
-  "refresh_date": "2026-12-31",
+  "refresh_date": "2027-01-01",
   "weekly_key": "(2026, 53)",
   "weekly_reused": [
     "horror-series",
@@ -22,7 +22,7 @@
     "must-watch"
   ],
   "scheduled_refresh": true,
-  "master": 4980,
+  "master": 4982,
   "global_exclusions": {
     "tt28535715": "Whalefall: survival thriller, not the intended horror viewing mood.",
     "tt0088263": "Michael Jackson's Thriller: music video, not a feature film."
@@ -47,9 +47,9 @@
     "cult": 5
   },
   "excluded_from_master": 0,
-  "unique_visible": 2562,
+  "unique_visible": 2560,
   "counts": {
-    "new-trending": 79,
+    "new-trending": 77,
     "daily-shuffle": 250,
     "must-watch": 166,
     "horror-series": 137,
@@ -74,7 +74,7 @@
   "b_fan_or_editorial": 44,
   "b_ranked_top50_fan_or_editorial": 40,
   "b_discovery_top50_fan_or_editorial": 4,
-  "b_shuffle_from_below_ranked_top22pct": 5,
+  "b_shuffle_from_below_ranked_top22pct": 6,
   "b_horror_weekly_rotation": true,
   "b_daily_shuffle_count": 13,
   "daily_shuffle_movie_only": true,
@@ -155,14 +155,13 @@
     "Werwulf",
     "Haunted Carnival",
     "Love Bite",
-    "Mayan - Chapter 1",
     "Inherit",
-    "Ferine",
-    "The Nameless Ballad",
+    "Mayan - Chapter 1",
     "Godzilla Minus Zero",
     "Dead Howling",
     "Species",
-    "Dominion of Darkness: Rephaim",
+    "Ferine",
+    "The Nameless Ballad",
     "No Rest for the Wicked",
     "Kraken",
     "Pacific"

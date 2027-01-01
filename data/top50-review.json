@@ -6,17 +6,7 @@
       "year": 2025,
       "rating": 7.461,
       "votes": 244,
-      "score": 0.72,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt39386269",
-      "title": "Unholy Night",
-      "year": 2026,
-      "rating": 6.625,
-      "votes": 16,
-      "score": 0.6127,
+      "score": 0.7204,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -26,7 +16,7 @@
       "year": 2026,
       "rating": 6.8,
       "votes": 9,
-      "score": 0.6004,
+      "score": 0.6008,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -34,9 +24,9 @@
       "id": "tt34374553",
       "title": "Victorian Psycho",
       "year": 2026,
-      "rating": 6.2,
-      "votes": 66,
-      "score": 0.6425,
+      "rating": 6.232,
+      "votes": 69,
+      "score": 0.6447,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -46,7 +36,7 @@
       "year": 2026,
       "rating": 6.562,
       "votes": 65,
-      "score": 0.6493,
+      "score": 0.6497,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -54,9 +44,19 @@
       "id": "tt1844624",
       "title": "American Horror Story",
       "year": 2011,
-      "rating": 8.07,
-      "votes": 6366,
-      "score": 0.8439,
+      "rating": 8.069,
+      "votes": 6368,
+      "score": 0.8443,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt39386269",
+      "title": "Unholy Night",
+      "year": 2026,
+      "rating": 6.625,
+      "votes": 16,
+      "score": 0.6131,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -66,7 +66,7 @@
       "year": 2026,
       "rating": 6.0,
       "votes": 4,
-      "score": 0.5828,
+      "score": 0.5832,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -74,19 +74,9 @@
       "id": "tt34890576",
       "title": "Clayface",
       "year": 2026,
-      "rating": 7.718,
-      "votes": 1386,
-      "score": 0.785,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt42940046",
-      "title": "On the Last Day of Christmas",
-      "year": 2026,
-      "rating": 4.6,
-      "votes": 5,
-      "score": 0.5832,
+      "rating": 7.713,
+      "votes": 1404,
+      "score": 0.7855,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -96,7 +86,17 @@
       "year": 2026,
       "rating": 4.8,
       "votes": 5,
-      "score": 0.5837,
+      "score": 0.5841,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt42940046",
+      "title": "On the Last Day of Christmas",
+      "year": 2026,
+      "rating": 4.6,
+      "votes": 5,
+      "score": 0.5836,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -104,9 +104,9 @@
       "id": "tt23148340",
       "title": "Crystal Lake",
       "year": 2026,
-      "rating": 8.4,
-      "votes": 441,
-      "score": 0.7785,
+      "rating": 8.436,
+      "votes": 442,
+      "score": 0.7805,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -114,9 +114,9 @@
       "id": "tt36458668",
       "title": "Dead-End Job",
       "year": 2026,
-      "rating": 7.574,
-      "votes": 169,
-      "score": 0.709,
+      "rating": 7.576,
+      "votes": 170,
+      "score": 0.7097,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -124,9 +124,9 @@
       "id": "tt35538033",
       "title": "Resident Evil",
       "year": 2026,
-      "rating": 7.493,
-      "votes": 3201,
-      "score": 0.7945,
+      "rating": 7.49,
+      "votes": 3217,
+      "score": 0.7948,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -134,9 +134,9 @@
       "id": "tt9213874",
       "title": "Breeder",
       "year": 2026,
-      "rating": 6.997,
-      "votes": 191,
-      "score": 0.695,
+      "rating": 6.961,
+      "votes": 194,
+      "score": 0.6948,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -144,8 +144,8 @@
       "id": "tt37522541",
       "title": "Apocalypse Z: New World",
       "year": 2026,
-      "rating": 6.142,
-      "votes": 310,
+      "rating": 6.129,
+      "votes": 311,
       "score": 0.6784,
       "fit_evidence": [],
       "fan_sources": []
@@ -154,9 +154,9 @@
       "id": "tt11540908",
       "title": "Carrie",
       "year": 2026,
-      "rating": 8.2,
-      "votes": 695,
-      "score": 0.7866,
+      "rating": 8.211,
+      "votes": 696,
+      "score": 0.7875,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -166,7 +166,7 @@
       "year": 2023,
       "rating": 7.9,
       "votes": 840,
-      "score": 0.7805,
+      "score": 0.7809,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -176,7 +176,7 @@
       "year": 2026,
       "rating": 6.456,
       "votes": 137,
-      "score": 0.6681,
+      "score": 0.6685,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -184,9 +184,9 @@
       "id": "tt40210362",
       "title": "The Last Temptation of Becky",
       "year": 2026,
-      "rating": 6.489,
-      "votes": 45,
-      "score": 0.6377,
+      "rating": 6.522,
+      "votes": 46,
+      "score": 0.6392,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -194,9 +194,9 @@
       "id": "tt36586020",
       "title": "Other Mommy",
       "year": 2026,
-      "rating": 6.597,
-      "votes": 844,
-      "score": 0.7212,
+      "rating": 6.593,
+      "votes": 847,
+      "score": 0.7215,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -206,7 +206,7 @@
       "year": 2026,
       "rating": 6.8,
       "votes": 12,
-      "score": 0.607,
+      "score": 0.6074,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -216,7 +216,7 @@
       "year": 2026,
       "rating": 4.731,
       "votes": 13,
-      "score": 0.5969,
+      "score": 0.5973,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -224,9 +224,19 @@
       "id": "tt45051577",
       "title": "The Last Oath",
       "year": 2026,
-      "rating": 7.75,
+      "rating": 7.8,
       "votes": 12,
-      "score": 0.612,
+      "score": 0.6127,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt27733119",
+      "title": "DreamQuil",
+      "year": 2026,
+      "rating": 6.043,
+      "votes": 23,
+      "score": 0.6166,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -236,17 +246,7 @@
       "year": 2026,
       "rating": 6.333,
       "votes": 18,
-      "score": 0.6258,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt27733119",
-      "title": "DreamQuil",
-      "year": 2026,
-      "rating": 6.238,
-      "votes": 21,
-      "score": 0.616,
+      "score": 0.6262,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -254,9 +254,9 @@
       "id": "tt46665146",
       "title": "Fresh Meat",
       "year": 2026,
-      "rating": 6.929,
-      "votes": 7,
-      "score": 0.5955,
+      "rating": 6.688,
+      "votes": 8,
+      "score": 0.5979,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -264,8 +264,8 @@
       "id": "tt43739386",
       "title": "V/H/S/MIXTAPE",
       "year": 2026,
-      "rating": 4.8,
-      "votes": 53,
+      "rating": 4.769,
+      "votes": 54,
       "score": 0.6129,
       "fit_evidence": [],
       "fan_sources": []
@@ -276,7 +276,7 @@
       "year": 2026,
       "rating": 5.7,
       "votes": 6,
-      "score": 0.5889,
+      "score": 0.5893,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -286,17 +286,7 @@
       "year": 2026,
       "rating": 6.0,
       "votes": 14,
-      "score": 0.6057,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt39773403",
-      "title": "The Canvas",
-      "year": 2026,
-      "rating": 4.833,
-      "votes": 6,
-      "score": 0.5864,
+      "score": 0.6061,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -306,7 +296,17 @@
       "year": 2026,
       "rating": 5.6,
       "votes": 5,
-      "score": 0.5856,
+      "score": 0.586,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt39773403",
+      "title": "The Canvas",
+      "year": 2026,
+      "rating": 4.833,
+      "votes": 6,
+      "score": 0.5868,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -316,7 +316,7 @@
       "year": 2026,
       "rating": 5.0,
       "votes": 14,
-      "score": 0.5996,
+      "score": 0.6,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -324,9 +324,9 @@
       "id": "tt32358390",
       "title": "The Cycle",
       "year": 2026,
-      "rating": 6.717,
-      "votes": 237,
-      "score": 0.6923,
+      "rating": 6.707,
+      "votes": 239,
+      "score": 0.6926,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -334,9 +334,9 @@
       "id": "tt32393988",
       "title": "Insidious: Out of the Further",
       "year": 2026,
-      "rating": 7.576,
-      "votes": 1220,
-      "score": 0.775,
+      "rating": 7.574,
+      "votes": 1222,
+      "score": 0.7754,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -346,7 +346,7 @@
       "year": 2026,
       "rating": 5.833,
       "votes": 12,
-      "score": 0.6018,
+      "score": 0.6022,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -354,9 +354,9 @@
       "id": "tt31170389",
       "title": "Evil Dead Burn",
       "year": 2026,
-      "rating": 7.5,
-      "votes": 2083,
-      "score": 0.7848,
+      "rating": 7.492,
+      "votes": 2085,
+      "score": 0.7849,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -364,19 +364,9 @@
       "id": "tt10377864",
       "title": "Beware Boiúna",
       "year": 2026,
-      "rating": 6.286,
-      "votes": 112,
-      "score": 0.6579,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt32269489",
-      "title": "Rough Draft",
-      "year": 2026,
-      "rating": 5.667,
-      "votes": 3,
-      "score": 0.5777,
+      "rating": 6.265,
+      "votes": 117,
+      "score": 0.6589,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -386,7 +376,7 @@
       "year": 2026,
       "rating": 4.9,
       "votes": 5,
-      "score": 0.5839,
+      "score": 0.5843,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -396,17 +386,7 @@
       "year": 2026,
       "rating": 7.667,
       "votes": 6,
-      "score": 0.5944,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt32268691",
-      "title": "Onslaught",
-      "year": 2026,
-      "rating": 5.847,
-      "votes": 242,
-      "score": 0.6622,
+      "score": 0.5948,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -416,7 +396,7 @@
       "year": 2026,
       "rating": 5.4,
       "votes": 4,
-      "score": 0.5816,
+      "score": 0.582,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -426,7 +406,7 @@
       "year": 2026,
       "rating": 5.5,
       "votes": 4,
-      "score": 0.5818,
+      "score": 0.5822,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -434,9 +414,19 @@
       "id": "tt32329539",
       "title": "Crawlers",
       "year": 2026,
-      "rating": 5.915,
-      "votes": 88,
-      "score": 0.643,
+      "rating": 5.883,
+      "votes": 90,
+      "score": 0.6431,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt32654916",
+      "title": "Soulm8te",
+      "year": 2026,
+      "rating": 7.337,
+      "votes": 647,
+      "score": 0.7472,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -446,17 +436,7 @@
       "year": 2026,
       "rating": 6.7,
       "votes": 1678,
-      "score": 0.7419,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt32654916",
-      "title": "Soulm8te",
-      "year": 2026,
-      "rating": 7.344,
-      "votes": 646,
-      "score": 0.7471,
+      "score": 0.7423,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -466,7 +446,7 @@
       "year": 2024,
       "rating": 6.346,
       "votes": 52,
-      "score": 0.64,
+      "score": 0.6404,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -474,9 +454,9 @@
       "id": "tt37281055",
       "title": "Buddy",
       "year": 2026,
-      "rating": 6.627,
-      "votes": 409,
-      "score": 0.7042,
+      "rating": 6.63,
+      "votes": 414,
+      "score": 0.7051,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -486,7 +466,7 @@
       "year": 2026,
       "rating": 8.053,
       "votes": 131,
-      "score": 0.7121,
+      "score": 0.7125,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -496,6 +476,26 @@
       "year": 2026,
       "rating": 5.389,
       "votes": 90,
+      "score": 0.6314,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt35298123",
+      "title": "Teenage Sex and Death at Camp Miasma",
+      "year": 2026,
+      "rating": 6.211,
+      "votes": 498,
+      "score": 0.6925,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt33253206",
+      "title": "The Last Kiss",
+      "year": 2026,
+      "rating": 6.303,
+      "votes": 38,
       "score": 0.631,
       "fit_evidence": [],
       "fan_sources": []
@@ -503,168 +503,92 @@
   ],
   "daily-shuffle": [
     {
-      "id": "tt5442430",
-      "title": "Life",
-      "year": 2017,
-      "rating": 6.47,
-      "votes": 8313,
-      "score": 0.7683,
+      "id": "tt0368410",
+      "title": "The Infernal Rapist",
+      "year": 1988,
+      "rating": 5.1,
+      "votes": 15,
+      "score": 0.6112,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt0829150",
-      "title": "Dracula Untold",
-      "year": 2014,
-      "rating": 6.469,
-      "votes": 6760,
-      "score": 0.7652,
+      "id": "tt11245972",
+      "title": "Scream",
+      "year": 2022,
+      "rating": 6.7,
+      "votes": 4176,
+      "score": 0.7637,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt0078748",
-      "title": "Alien",
-      "year": 1979,
-      "rating": 8.178,
-      "votes": 17393,
-      "score": 0.8982,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-4"
-      ]
-    },
-    {
-      "id": "tt6079516",
-      "title": "I See You",
+      "id": "tt1560220",
+      "title": "Zombieland: Double Tap",
       "year": 2019,
-      "rating": 6.964,
-      "votes": 1785,
-      "score": 0.7585,
+      "rating": 6.887,
+      "votes": 6667,
+      "score": 0.7839,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt0391198",
-      "title": "The Grudge",
-      "year": 2004,
-      "rating": 5.933,
-      "votes": 3403,
-      "score": 0.7289,
+      "id": "tt10954984",
+      "title": "Nope",
+      "year": 2022,
+      "rating": 6.829,
+      "votes": 5469,
+      "score": 0.7757,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt0089175",
-      "title": "Fright Night",
-      "year": 1985,
-      "rating": 7.059,
-      "votes": 1678,
-      "score": 0.7688,
+      "id": "tt0094761",
+      "title": "The Blob",
+      "year": 1988,
+      "rating": 6.879,
+      "votes": 1177,
+      "score": 0.752,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt0116365",
-      "title": "The Frighteners",
-      "year": 1996,
-      "rating": 7.0,
-      "votes": 1891,
-      "score": 0.7688,
+      "id": "tt0047034",
+      "title": "Godzilla",
+      "year": 1954,
+      "rating": 7.634,
+      "votes": 1237,
+      "score": 0.7881,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt0100528",
-      "title": "The Runestone",
-      "year": 1991,
-      "rating": 4.658,
-      "votes": 38,
-      "score": 0.618,
+      "id": "tt0046876",
+      "title": "Creature from the Black Lagoon",
+      "year": 1954,
+      "rating": 6.81,
+      "votes": 923,
+      "score": 0.7429,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt3662308",
-      "title": "Belzebuth",
-      "year": 2019,
-      "rating": 7.117,
-      "votes": 392,
-      "score": 0.7254,
+      "id": "tt0057129",
+      "title": "The Haunting",
+      "year": 1963,
+      "rating": 7.099,
+      "votes": 770,
+      "score": 0.7512,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt0083767",
-      "title": "Creepshow",
-      "year": 1982,
-      "rating": 6.916,
-      "votes": 1231,
-      "score": 0.7548,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt2900624",
-      "title": "All Hallows' Eve",
-      "year": 2013,
-      "rating": 5.7,
-      "votes": 690,
-      "score": 0.6824,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0087800",
-      "title": "A Nightmare on Elm Street",
-      "year": 1984,
-      "rating": 7.4,
-      "votes": 6166,
-      "score": 0.8383,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-15"
-      ]
-    },
-    {
-      "id": "tt0414982",
-      "title": "Final Destination 3",
-      "year": 2006,
-      "rating": 6.171,
-      "votes": 4914,
-      "score": 0.7472,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0093629",
-      "title": "A Nightmare on Elm Street 3: Dream Warriors",
-      "year": 1987,
-      "rating": 6.744,
-      "votes": 2207,
-      "score": 0.784,
-      "fit_evidence": [],
-      "fan_sources": [
-        "general:https://www.reddit.com/r/horror/comments/ufqeyz"
-      ]
-    },
-    {
-      "id": "tt0118956",
-      "title": "Deep Rising",
-      "year": 1998,
-      "rating": 6.187,
-      "votes": 895,
-      "score": 0.7142,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt1226681",
-      "title": "Pontypool",
-      "year": 2009,
-      "rating": 6.5,
-      "votes": 772,
-      "score": 0.7216,
+      "id": "tt1778304",
+      "title": "Paranormal Activity 3",
+      "year": 2011,
+      "rating": 5.921,
+      "votes": 2503,
+      "score": 0.7196,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -674,151 +598,27 @@
       "year": 2026,
       "rating": 6.845,
       "votes": 1306,
-      "score": 0.7429,
+      "score": 0.7433,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt0056687",
-      "title": "What Ever Happened to Baby Jane?",
-      "year": 1962,
-      "rating": 7.882,
-      "votes": 1240,
-      "score": 0.7996,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt1922777",
-      "title": "Sinister",
-      "year": 2012,
-      "rating": 6.874,
-      "votes": 6428,
-      "score": 0.8089,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-40"
-      ]
-    },
-    {
-      "id": "tt32141377",
-      "title": "28 Years Later: The Bone Temple",
-      "year": 2026,
-      "rating": 7.064,
-      "votes": 2054,
-      "score": 0.7637,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt1188729",
-      "title": "Pandorum",
-      "year": 2009,
-      "rating": 6.605,
-      "votes": 2864,
-      "score": 0.7558,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0086541",
-      "title": "Videodrome",
-      "year": 1983,
-      "rating": 7.247,
-      "votes": 2697,
-      "score": 0.7887,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt2428170",
-      "title": "Creep",
+      "id": "tt3713166",
+      "title": "Unfriended",
       "year": 2014,
-      "rating": 6.415,
-      "votes": 1822,
-      "score": 0.735,
+      "rating": 5.557,
+      "votes": 3671,
+      "score": 0.7085,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt4779682",
-      "title": "The Meg",
-      "year": 2018,
-      "rating": 6.24,
-      "votes": 8580,
-      "score": 0.7571,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0021884",
-      "title": "Frankenstein",
-      "year": 1931,
-      "rating": 7.46,
-      "votes": 1920,
-      "score": 0.791,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0091064",
-      "title": "The Fly",
-      "year": 1986,
-      "rating": 7.457,
-      "votes": 5353,
-      "score": 0.838,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-32"
-      ]
-    },
-    {
-      "id": "tt4530422",
-      "title": "Overlord",
-      "year": 2018,
-      "rating": 6.726,
-      "votes": 3335,
-      "score": 0.7613,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt4972582",
-      "title": "Split",
-      "year": 2017,
-      "rating": 7.338,
-      "votes": 18988,
-      "score": 0.8278,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0021814",
-      "title": "Dracula",
-      "year": 1931,
-      "rating": 7.156,
-      "votes": 1468,
-      "score": 0.7702,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0097444",
-      "title": "Godzilla vs. Biollante",
-      "year": 1989,
-      "rating": 7.312,
-      "votes": 332,
-      "score": 0.7349,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0012364",
-      "title": "The Phantom Carriage",
-      "year": 1921,
-      "rating": 7.739,
-      "votes": 394,
-      "score": 0.7576,
+      "id": "tt0094332",
+      "title": "The Witches of Eastwick",
+      "year": 1987,
+      "rating": 6.533,
+      "votes": 1692,
+      "score": 0.7442,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -833,106 +633,110 @@
       "fan_sources": []
     },
     {
-      "id": "tt0114608",
-      "title": "Tales from the Crypt: Demon Knight",
-      "year": 1995,
-      "rating": 6.852,
-      "votes": 613,
-      "score": 0.7344,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt6246322",
-      "title": "Don't Breathe 2",
-      "year": 2021,
-      "rating": 6.941,
-      "votes": 2996,
-      "score": 0.7682,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0145531",
-      "title": "Stigmata",
-      "year": 1999,
-      "rating": 6.347,
-      "votes": 1370,
-      "score": 0.7308,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt1051904",
-      "title": "Goosebumps",
-      "year": 2015,
-      "rating": 6.319,
-      "votes": 4175,
-      "score": 0.7475,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt5215952",
-      "title": "The Wailing",
-      "year": 2016,
-      "rating": 7.401,
-      "votes": 2300,
-      "score": 0.7864,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt17526714",
-      "title": "The Substance",
-      "year": 2024,
-      "rating": 7.133,
-      "votes": 7011,
-      "score": 0.7946,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0016220",
-      "title": "The Phantom of the Opera",
-      "year": 1925,
-      "rating": 7.116,
-      "votes": 435,
-      "score": 0.7358,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0450385",
-      "title": "1408",
-      "year": 2007,
-      "rating": 6.702,
-      "votes": 5243,
-      "score": 0.7741,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt27534307",
-      "title": "Speak No Evil",
-      "year": 2024,
-      "rating": 7.074,
-      "votes": 2500,
-      "score": 0.7694,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0096119",
-      "title": "Sleepaway Camp III: Teenage Wasteland",
-      "year": 1989,
-      "rating": 5.383,
-      "votes": 260,
-      "score": 0.6709,
+      "id": "tt0082010",
+      "title": "An American Werewolf in London",
+      "year": 1981,
+      "rating": 7.394,
+      "votes": 2912,
+      "score": 0.8215,
       "fit_evidence": [],
       "fan_sources": [
-        "b:https://www.reddit.com/r/horror/comments/pns6b3"
+        "general:https://www.reddit.com/r/horror/comments/ufqeyz"
       ]
+    },
+    {
+      "id": "tt0381966",
+      "title": "Creep",
+      "year": 2004,
+      "rating": 6.009,
+      "votes": 888,
+      "score": 0.7052,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt7798634",
+      "title": "Ready or Not",
+      "year": 2019,
+      "rating": 7.088,
+      "votes": 6164,
+      "score": 0.8161,
+      "fit_evidence": [],
+      "fan_sources": [
+        "general:https://www.reddit.com/r/horror/comments/ufqeyz"
+      ]
+    },
+    {
+      "id": "tt0012364",
+      "title": "The Phantom Carriage",
+      "year": 1921,
+      "rating": 7.739,
+      "votes": 394,
+      "score": 0.7576,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt13345606",
+      "title": "Evil Dead Rise",
+      "year": 2023,
+      "rating": 6.944,
+      "votes": 4192,
+      "score": 0.7753,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt1288558",
+      "title": "Evil Dead",
+      "year": 2013,
+      "rating": 6.676,
+      "votes": 5533,
+      "score": 0.796,
+      "fit_evidence": [],
+      "fan_sources": [
+        "general:https://www.reddit.com/r/horror/comments/ufqeyz"
+      ]
+    },
+    {
+      "id": "tt33978029",
+      "title": "Ready or Not: Here I Come",
+      "year": 2026,
+      "rating": 7.4,
+      "votes": 1913,
+      "score": 0.7784,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt3775202",
+      "title": "I Am a Hero",
+      "year": 2016,
+      "rating": 7.474,
+      "votes": 550,
+      "score": 0.7522,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt2561546",
+      "title": "The Town That Dreaded Sundown",
+      "year": 2014,
+      "rating": 5.858,
+      "votes": 579,
+      "score": 0.6857,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt5814060",
+      "title": "The Nun",
+      "year": 2018,
+      "rating": 5.907,
+      "votes": 7470,
+      "score": 0.7383,
+      "fit_evidence": [],
+      "fan_sources": []
     },
     {
       "id": "tt0105665",
@@ -947,6 +751,78 @@
       ]
     },
     {
+      "id": "tt7390588",
+      "title": "Little Monsters",
+      "year": 2019,
+      "rating": 6.495,
+      "votes": 795,
+      "score": 0.7184,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0077402",
+      "title": "Dawn of the Dead",
+      "year": 1978,
+      "rating": 7.5,
+      "votes": 2463,
+      "score": 0.8228,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-38"
+      ]
+    },
+    {
+      "id": "tt0448134",
+      "title": "Sunshine",
+      "year": 2007,
+      "rating": 6.975,
+      "votes": 4635,
+      "score": 0.7853,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0094862",
+      "title": "Child's Play",
+      "year": 1988,
+      "rating": 6.788,
+      "votes": 3613,
+      "score": 0.7729,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0104070",
+      "title": "Death Becomes Her",
+      "year": 1992,
+      "rating": 6.8,
+      "votes": 3218,
+      "score": 0.771,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt1179891",
+      "title": "My Bloody Valentine",
+      "year": 2009,
+      "rating": 5.589,
+      "votes": 1392,
+      "score": 0.693,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt1001520",
+      "title": "The Last Voyage of the Demeter",
+      "year": 2023,
+      "rating": 6.709,
+      "votes": 2134,
+      "score": 0.7492,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
       "id": "tt0082782",
       "title": "My Bloody Valentine",
       "year": 1981,
@@ -957,62 +833,188 @@
       "fan_sources": []
     },
     {
-      "id": "tt0013442",
-      "title": "Nosferatu",
-      "year": 1922,
-      "rating": 7.634,
-      "votes": 2638,
-      "score": 0.8068,
+      "id": "tt0114608",
+      "title": "Tales from the Crypt: Demon Knight",
+      "year": 1995,
+      "rating": 6.852,
+      "votes": 613,
+      "score": 0.7344,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt1502407",
-      "title": "Halloween",
-      "year": 2018,
-      "rating": 6.557,
-      "votes": 5302,
-      "score": 0.7629,
+      "id": "tt0074285",
+      "title": "Carrie",
+      "year": 1976,
+      "rating": 7.344,
+      "votes": 4691,
+      "score": 0.8296,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-34"
+      ]
+    },
+    {
+      "id": "tt0118971",
+      "title": "The Devil's Advocate",
+      "year": 1997,
+      "rating": 7.485,
+      "votes": 7311,
+      "score": 0.8221,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt15474916",
-      "title": "Smile",
+      "id": "tt22796890",
+      "title": "Hell House LLC Origins: The Carmichael Manor",
+      "year": 2023,
+      "rating": 6.538,
+      "votes": 276,
+      "score": 0.6918,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt7133754",
+      "title": "Killer Sofa",
+      "year": 2019,
+      "rating": 4.668,
+      "votes": 131,
+      "score": 0.6333,
+      "fit_evidence": [],
+      "fan_sources": [
+        "b:https://www.reddit.com/r/horror/comments/1lizdvj"
+      ]
+    },
+    {
+      "id": "tt0021884",
+      "title": "Frankenstein",
+      "year": 1931,
+      "rating": 7.46,
+      "votes": 1920,
+      "score": 0.791,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt15791034",
+      "title": "Barbarian",
       "year": 2022,
-      "rating": 6.663,
-      "votes": 4492,
-      "score": 0.763,
+      "rating": 6.888,
+      "votes": 3840,
+      "score": 0.771,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt1179933",
-      "title": "10 Cloverfield Lane",
-      "year": 2016,
-      "rating": 7.012,
-      "votes": 9198,
-      "score": 0.7975,
+      "id": "tt2494362",
+      "title": "Bone Tomahawk",
+      "year": 2015,
+      "rating": 6.893,
+      "votes": 2736,
+      "score": 0.7667,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt0060955",
-      "title": "Seconds",
-      "year": 1966,
-      "rating": 7.369,
-      "votes": 480,
-      "score": 0.7492,
+      "id": "tt0133751",
+      "title": "The Faculty",
+      "year": 1998,
+      "rating": 6.581,
+      "votes": 2468,
+      "score": 0.7547,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt0061655",
-      "title": "The Fearless Vampire Killers",
-      "year": 1967,
-      "rating": 6.96,
-      "votes": 879,
-      "score": 0.7485,
+      "id": "tt1228987",
+      "title": "Let Me In",
+      "year": 2010,
+      "rating": 6.802,
+      "votes": 2330,
+      "score": 0.7608,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0094964",
+      "title": "Dead Ringers",
+      "year": 1988,
+      "rating": 7.128,
+      "votes": 1092,
+      "score": 0.7616,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0063759",
+      "title": "Hour of the Wolf",
+      "year": 1968,
+      "rating": 7.4,
+      "votes": 596,
+      "score": 0.7571,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0099052",
+      "title": "Arachnophobia",
+      "year": 1990,
+      "rating": 6.458,
+      "votes": 1620,
+      "score": 0.7397,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0053363",
+      "title": "The Tingler",
+      "year": 1959,
+      "rating": 6.379,
+      "votes": 214,
+      "score": 0.6878,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt18925334",
+      "title": "Pearl",
+      "year": 2022,
+      "rating": 7.22,
+      "votes": 2927,
+      "score": 0.7812,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0387564",
+      "title": "Saw",
+      "year": 2004,
+      "rating": 7.429,
+      "votes": 10642,
+      "score": 0.8504,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-31"
+      ]
+    },
+    {
+      "id": "tt32612507",
+      "title": "Lee Cronin's The Mummy",
+      "year": 2026,
+      "rating": 7.748,
+      "votes": 2962,
+      "score": 0.8054,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0022835",
+      "title": "Dr. Jekyll and Mr. Hyde",
+      "year": 1931,
+      "rating": 7.2,
+      "votes": 355,
+      "score": 0.7328,
       "fit_evidence": [],
       "fan_sources": []
     }
@@ -1024,7 +1026,7 @@
       "year": 2004,
       "rating": 7.546,
       "votes": 9979,
-      "score": 0.8545,
+      "score": 0.8549,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-30"
@@ -1036,7 +1038,7 @@
       "year": 2011,
       "rating": 6.957,
       "votes": 7867,
-      "score": 0.7936,
+      "score": 0.794,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1056,7 +1058,7 @@
       "year": 2013,
       "rating": 7.541,
       "votes": 13444,
-      "score": 0.8806,
+      "score": 0.881,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-19",
@@ -1089,7 +1091,7 @@
       "year": 2005,
       "rating": 6.992,
       "votes": 4752,
-      "score": 0.8111,
+      "score": 0.8115,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-17"
@@ -1114,7 +1116,7 @@
       "year": 2022,
       "rating": 6.663,
       "votes": 4492,
-      "score": 0.763,
+      "score": 0.7634,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1159,7 +1161,7 @@
       "year": 2012,
       "rating": 6.676,
       "votes": 9090,
-      "score": 0.8063,
+      "score": 0.8067,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-12"
@@ -1240,7 +1242,7 @@
       "year": 2010,
       "rating": 7.408,
       "votes": 3449,
-      "score": 0.7984,
+      "score": 0.7988,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1275,7 +1277,7 @@
       "year": 2012,
       "rating": 6.874,
       "votes": 6428,
-      "score": 0.8089,
+      "score": 0.8093,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-40"
@@ -1287,7 +1289,7 @@
       "year": 2003,
       "rating": 6.325,
       "votes": 3108,
-      "score": 0.7464,
+      "score": 0.7468,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1321,7 +1323,7 @@
       "year": 2006,
       "rating": 6.0,
       "votes": 4213,
-      "score": 0.7357,
+      "score": 0.7361,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1341,7 +1343,7 @@
       "year": 2019,
       "rating": 6.823,
       "votes": 10103,
-      "score": 0.7889,
+      "score": 0.7893,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1351,7 +1353,7 @@
       "year": 2004,
       "rating": 7.429,
       "votes": 10642,
-      "score": 0.85,
+      "score": 0.8504,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-31"
@@ -1363,7 +1365,7 @@
       "year": 2007,
       "rating": 7.225,
       "votes": 3311,
-      "score": 0.7898,
+      "score": 0.7902,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1373,7 +1375,7 @@
       "year": 2018,
       "rating": 7.296,
       "votes": 9265,
-      "score": 0.8349,
+      "score": 0.8353,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-5"
@@ -1409,7 +1411,7 @@
       "year": 2014,
       "rating": 6.537,
       "votes": 6712,
-      "score": 0.7924,
+      "score": 0.7928,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-23"
@@ -1421,7 +1423,7 @@
       "year": 2005,
       "rating": 6.719,
       "votes": 1651,
-      "score": 0.7508,
+      "score": 0.7512,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1431,7 +1433,7 @@
       "year": 2014,
       "rating": 6.552,
       "votes": 1609,
-      "score": 0.7387,
+      "score": 0.7391,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1441,7 +1443,7 @@
       "year": 2019,
       "rating": 7.1,
       "votes": 8804,
-      "score": 0.7998,
+      "score": 0.8002,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1473,7 +1475,7 @@
       "year": 2007,
       "rating": 7.236,
       "votes": 5196,
-      "score": 0.8242,
+      "score": 0.8246,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-35"
@@ -1495,7 +1497,7 @@
       "year": 2017,
       "rating": 7.2,
       "votes": 21067,
-      "score": 0.8469,
+      "score": 0.8473,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-24"
@@ -1519,7 +1521,7 @@
       "year": 2019,
       "rating": 7.088,
       "votes": 6164,
-      "score": 0.8157,
+      "score": 0.8161,
       "fit_evidence": [],
       "fan_sources": [
         "general:https://www.reddit.com/r/horror/comments/ufqeyz"
@@ -1531,7 +1533,7 @@
       "year": 2017,
       "rating": 7.626,
       "votes": 19898,
-      "score": 0.891,
+      "score": 0.8914,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-14",
@@ -1544,7 +1546,7 @@
       "year": 2002,
       "rating": 7.241,
       "votes": 9247,
-      "score": 0.8386,
+      "score": 0.839,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-16"
@@ -1594,8 +1596,8 @@
       "title": "Stranger Things",
       "year": 2016,
       "rating": 8.532,
-      "votes": 22408,
-      "score": 0.8908,
+      "votes": 22414,
+      "score": 0.8913,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1604,8 +1606,8 @@
       "title": "The Walking Dead",
       "year": 2010,
       "rating": 8.074,
-      "votes": 18507,
-      "score": 0.8666,
+      "votes": 18510,
+      "score": 0.8671,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1614,8 +1616,8 @@
       "title": "The Vampire Diaries",
       "year": 2009,
       "rating": 8.292,
-      "votes": 9897,
-      "score": 0.8652,
+      "votes": 9898,
+      "score": 0.8656,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1624,8 +1626,8 @@
       "title": "Supernatural",
       "year": 2005,
       "rating": 8.315,
-      "votes": 8921,
-      "score": 0.8657,
+      "votes": 8922,
+      "score": 0.8661,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1635,7 +1637,7 @@
       "year": 2013,
       "rating": 8.578,
       "votes": 3720,
-      "score": 0.8559,
+      "score": 0.8563,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1645,7 +1647,7 @@
       "year": 2022,
       "rating": 8.5,
       "votes": 4594,
-      "score": 0.8534,
+      "score": 0.8538,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1653,9 +1655,9 @@
       "id": "tt1844624",
       "title": "American Horror Story",
       "year": 2011,
-      "rating": 8.07,
-      "votes": 6366,
-      "score": 0.8439,
+      "rating": 8.069,
+      "votes": 6368,
+      "score": 0.8443,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1663,9 +1665,9 @@
       "id": "tt14169960",
       "title": "All of Us Are Dead",
       "year": 2022,
-      "rating": 8.287,
-      "votes": 4556,
-      "score": 0.8427,
+      "rating": 8.286,
+      "votes": 4558,
+      "score": 0.8431,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1674,7 +1676,7 @@
       "title": "Twin Peaks",
       "year": 1990,
       "rating": 8.3,
-      "votes": 2824,
+      "votes": 2825,
       "score": 0.8406,
       "fit_evidence": [],
       "fan_sources": []
@@ -1684,8 +1686,8 @@
       "title": "Legacies",
       "year": 2018,
       "rating": 8.406,
-      "votes": 3079,
-      "score": 0.841,
+      "votes": 3080,
+      "score": 0.8414,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1693,9 +1695,9 @@
       "id": "tt2243973",
       "title": "Hannibal",
       "year": 2013,
-      "rating": 8.259,
-      "votes": 3199,
-      "score": 0.8368,
+      "rating": 8.258,
+      "votes": 3200,
+      "score": 0.8371,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1705,7 +1707,7 @@
       "year": 2018,
       "rating": 8.094,
       "votes": 2988,
-      "score": 0.8252,
+      "score": 0.8256,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1725,7 +1727,7 @@
       "year": 2025,
       "rating": 8.264,
       "votes": 1861,
-      "score": 0.8188,
+      "score": 0.8192,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1735,7 +1737,7 @@
       "year": 2021,
       "rating": 7.805,
       "votes": 4251,
-      "score": 0.818,
+      "score": 0.8184,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1745,7 +1747,7 @@
       "year": 2013,
       "rating": 8.037,
       "votes": 1880,
-      "score": 0.8131,
+      "score": 0.8135,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1755,7 +1757,7 @@
       "year": 2019,
       "rating": 8.2,
       "votes": 1317,
-      "score": 0.8088,
+      "score": 0.8092,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1763,9 +1765,9 @@
       "id": "tt4145384",
       "title": "Scream Queens",
       "year": 2015,
-      "rating": 7.84,
+      "rating": 7.8,
       "votes": 1845,
-      "score": 0.8024,
+      "score": 0.8009,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1773,9 +1775,9 @@
       "id": "tt0096708",
       "title": "Tales from the Crypt",
       "year": 1989,
-      "rating": 8.0,
-      "votes": 1041,
-      "score": 0.8001,
+      "rating": 7.983,
+      "votes": 1042,
+      "score": 0.7994,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1785,7 +1787,7 @@
       "year": 2015,
       "rating": 7.763,
       "votes": 1858,
-      "score": 0.799,
+      "score": 0.7994,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1795,7 +1797,7 @@
       "year": 2008,
       "rating": 7.609,
       "votes": 2219,
-      "score": 0.7988,
+      "score": 0.7992,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1805,7 +1807,7 @@
       "year": 2014,
       "rating": 7.799,
       "votes": 1619,
-      "score": 0.7976,
+      "score": 0.798,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1815,7 +1817,7 @@
       "year": 2023,
       "rating": 8.0,
       "votes": 960,
-      "score": 0.789,
+      "score": 0.7894,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1823,9 +1825,9 @@
       "id": "tt2654620",
       "title": "The Strain",
       "year": 2014,
-      "rating": 7.452,
-      "votes": 2116,
-      "score": 0.7877,
+      "rating": 7.451,
+      "votes": 2117,
+      "score": 0.7881,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1833,9 +1835,9 @@
       "id": "tt11540908",
       "title": "Carrie",
       "year": 2026,
-      "rating": 8.2,
-      "votes": 695,
-      "score": 0.7866,
+      "rating": 8.211,
+      "votes": 696,
+      "score": 0.7875,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1845,7 +1847,7 @@
       "year": 2020,
       "rating": 8.4,
       "votes": 506,
-      "score": 0.7862,
+      "score": 0.7866,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1855,7 +1857,7 @@
       "year": 2016,
       "rating": 7.643,
       "votes": 1276,
-      "score": 0.7833,
+      "score": 0.7837,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1863,9 +1865,9 @@
       "id": "tt10970552",
       "title": "The Haunting of Bly Manor",
       "year": 2020,
-      "rating": 7.5,
+      "rating": 7.524,
       "votes": 1549,
-      "score": 0.78,
+      "score": 0.7815,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1875,7 +1877,7 @@
       "year": 2023,
       "rating": 7.9,
       "votes": 840,
-      "score": 0.7805,
+      "score": 0.7809,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1885,7 +1887,7 @@
       "year": 2021,
       "rating": 7.566,
       "votes": 1407,
-      "score": 0.7803,
+      "score": 0.7807,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1893,9 +1895,9 @@
       "id": "tt23148340",
       "title": "Crystal Lake",
       "year": 2026,
-      "rating": 8.4,
-      "votes": 441,
-      "score": 0.7785,
+      "rating": 8.436,
+      "votes": 442,
+      "score": 0.7805,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1905,7 +1907,7 @@
       "year": 2021,
       "rating": 7.725,
       "votes": 1023,
-      "score": 0.7791,
+      "score": 0.7795,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1913,9 +1915,9 @@
       "id": "tt0099864",
       "title": "It",
       "year": 1990,
-      "rating": 6.9,
-      "votes": 3446,
-      "score": 0.7773,
+      "rating": 6.927,
+      "votes": 3448,
+      "score": 0.7786,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1924,8 +1926,8 @@
       "title": "Widow's Bay",
       "year": 2026,
       "rating": 8.002,
-      "votes": 690,
-      "score": 0.7777,
+      "votes": 692,
+      "score": 0.7782,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1935,7 +1937,7 @@
       "year": 2023,
       "rating": 7.552,
       "votes": 965,
-      "score": 0.7688,
+      "score": 0.7692,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1945,7 +1947,7 @@
       "year": 2019,
       "rating": 7.402,
       "votes": 1102,
-      "score": 0.7672,
+      "score": 0.7676,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1955,7 +1957,7 @@
       "year": 2022,
       "rating": 7.41,
       "votes": 1126,
-      "score": 0.7669,
+      "score": 0.7673,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1965,7 +1967,7 @@
       "year": 2020,
       "rating": 7.3,
       "votes": 1245,
-      "score": 0.7652,
+      "score": 0.7656,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1975,7 +1977,7 @@
       "year": 2017,
       "rating": 7.429,
       "votes": 909,
-      "score": 0.764,
+      "score": 0.7644,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1985,7 +1987,7 @@
       "year": 2019,
       "rating": 7.6,
       "votes": 622,
-      "score": 0.7598,
+      "score": 0.7602,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1995,7 +1997,7 @@
       "year": 2016,
       "rating": 7.303,
       "votes": 782,
-      "score": 0.7547,
+      "score": 0.7551,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -2003,9 +2005,9 @@
       "id": "tt3960394",
       "title": "Interview with the Vampire",
       "year": 2022,
-      "rating": 7.6,
-      "votes": 471,
-      "score": 0.7497,
+      "rating": 7.631,
+      "votes": 472,
+      "score": 0.7514,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -2015,7 +2017,7 @@
       "year": 2018,
       "rating": 7.221,
       "votes": 743,
-      "score": 0.7488,
+      "score": 0.7492,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -2023,9 +2025,9 @@
       "id": "tt9764386",
       "title": "30 Coins",
       "year": 2020,
-      "rating": 7.3,
+      "rating": 7.276,
       "votes": 682,
-      "score": 0.7491,
+      "score": 0.7485,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -2035,7 +2037,7 @@
       "year": 2022,
       "rating": 7.198,
       "votes": 794,
-      "score": 0.748,
+      "score": 0.7484,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -2045,7 +2047,7 @@
       "year": 2015,
       "rating": 6.876,
       "votes": 1214,
-      "score": 0.747,
+      "score": 0.7474,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -2055,7 +2057,7 @@
       "year": 2020,
       "rating": 7.121,
       "votes": 829,
-      "score": 0.7466,
+      "score": 0.747,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -2065,7 +2067,7 @@
       "year": 2025,
       "rating": 8.0,
       "votes": 230,
-      "score": 0.7365,
+      "score": 0.7369,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -2075,7 +2077,7 @@
       "year": 2019,
       "rating": 7.392,
       "votes": 369,
-      "score": 0.7344,
+      "score": 0.7348,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -2085,7 +2087,7 @@
       "year": 2018,
       "rating": 8.149,
       "votes": 3872,
-      "score": 0.7339,
+      "score": 0.7343,
       "fit_evidence": [],
       "fan_sources": []
     }
@@ -2504,8 +2506,8 @@
       "id": "tt0034587",
       "title": "Cat People",
       "year": 1942,
-      "rating": 6.91,
-      "votes": 727,
+      "rating": 6.909,
+      "votes": 728,
       "score": 0.5548,
       "fit_evidence": [],
       "fan_sources": []
@@ -3162,9 +3164,9 @@
       "id": "tt0076162",
       "title": "House",
       "year": 1977,
-      "rating": 7.322,
-      "votes": 892,
-      "score": 0.5915,
+      "rating": 7.319,
+      "votes": 895,
+      "score": 0.5914,
       "fit_evidence": [],
       "fan_sources": []
     }
@@ -3202,7 +3204,7 @@
       "year": 2006,
       "rating": 7.77,
       "votes": 12064,
-      "score": 0.7591,
+      "score": 0.7599,
       "fit_evidence": [],
       "fan_sources": [
         "general:https://www.reddit.com/r/horror/comments/ufqeyz"
@@ -3214,7 +3216,7 @@
       "year": 2004,
       "rating": 7.546,
       "votes": 9979,
-      "score": 0.7381,
+      "score": 0.7389,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-30"
@@ -3226,7 +3228,7 @@
       "year": 2004,
       "rating": 7.429,
       "votes": 10642,
-      "score": 0.7304,
+      "score": 0.7312,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-31"
@@ -3238,7 +3240,7 @@
       "year": 2002,
       "rating": 7.241,
       "votes": 9247,
-      "score": 0.7135,
+      "score": 0.7143,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-16"
@@ -3250,7 +3252,7 @@
       "year": 2007,
       "rating": 7.236,
       "votes": 5196,
-      "score": 0.6933,
+      "score": 0.6941,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-35"
@@ -3285,7 +3287,7 @@
       "year": 2005,
       "rating": 6.992,
       "votes": 4752,
-      "score": 0.6733,
+      "score": 0.6741,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-17"
@@ -3307,7 +3309,7 @@
       "year": 2002,
       "rating": 6.712,
       "votes": 7068,
-      "score": 0.6644,
+      "score": 0.6652,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-36"
@@ -3319,7 +3321,7 @@
       "year": 2009,
       "rating": 7.257,
       "votes": 13850,
-      "score": 0.6614,
+      "score": 0.6622,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3341,7 +3343,7 @@
       "year": 2007,
       "rating": 6.995,
       "votes": 2239,
-      "score": 0.6504,
+      "score": 0.6512,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-29"
@@ -3353,7 +3355,7 @@
       "year": 2005,
       "rating": 7.22,
       "votes": 8875,
-      "score": 0.6503,
+      "score": 0.6511,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3373,7 +3375,7 @@
       "year": 2008,
       "rating": 7.539,
       "votes": 3469,
-      "score": 0.6466,
+      "score": 0.6474,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3383,7 +3385,7 @@
       "year": 2007,
       "rating": 7.175,
       "votes": 6665,
-      "score": 0.6374,
+      "score": 0.6382,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3403,7 +3405,7 @@
       "year": 2008,
       "rating": 7.293,
       "votes": 3246,
-      "score": 0.6255,
+      "score": 0.6263,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3413,7 +3415,7 @@
       "year": 2004,
       "rating": 7.098,
       "votes": 4903,
-      "score": 0.6252,
+      "score": 0.626,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3423,7 +3425,7 @@
       "year": 2002,
       "rating": 7.053,
       "votes": 5027,
-      "score": 0.624,
+      "score": 0.6248,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3443,7 +3445,7 @@
       "year": 2007,
       "rating": 7.225,
       "votes": 3311,
-      "score": 0.6216,
+      "score": 0.6224,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3463,7 +3465,7 @@
       "year": 2007,
       "rating": 6.965,
       "votes": 6307,
-      "score": 0.6193,
+      "score": 0.6201,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3473,7 +3475,7 @@
       "year": 2009,
       "rating": 6.991,
       "votes": 5912,
-      "score": 0.618,
+      "score": 0.6188,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3503,7 +3505,7 @@
       "year": 2007,
       "rating": 6.975,
       "votes": 4635,
-      "score": 0.6116,
+      "score": 0.6124,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3513,7 +3515,7 @@
       "year": 2007,
       "rating": 6.698,
       "votes": 4098,
-      "score": 0.6116,
+      "score": 0.6124,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3543,7 +3545,7 @@
       "year": 2002,
       "rating": 6.738,
       "votes": 6774,
-      "score": 0.6073,
+      "score": 0.6081,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3553,7 +3555,7 @@
       "year": 2004,
       "rating": 7.32,
       "votes": 1503,
-      "score": 0.607,
+      "score": 0.6078,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3563,7 +3565,7 @@
       "year": 2002,
       "rating": 6.685,
       "votes": 7443,
-      "score": 0.6057,
+      "score": 0.6065,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3573,7 +3575,7 @@
       "year": 2006,
       "rating": 6.976,
       "votes": 3373,
-      "score": 0.6036,
+      "score": 0.6044,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3601,9 +3603,9 @@
       "id": "tt1187064",
       "title": "Triangle",
       "year": 2009,
-      "rating": 6.916,
-      "votes": 3274,
-      "score": 0.5957,
+      "rating": 6.917,
+      "votes": 3276,
+      "score": 0.5966,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3613,7 +3615,7 @@
       "year": 2007,
       "rating": 6.702,
       "votes": 5243,
-      "score": 0.5936,
+      "score": 0.5944,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3623,7 +3625,7 @@
       "year": 2005,
       "rating": 6.614,
       "votes": 6221,
-      "score": 0.5929,
+      "score": 0.5937,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3643,7 +3645,7 @@
       "year": 2003,
       "rating": 7.102,
       "votes": 1466,
-      "score": 0.5907,
+      "score": 0.5915,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3653,7 +3655,7 @@
       "year": 2006,
       "rating": 6.641,
       "votes": 5264,
-      "score": 0.5897,
+      "score": 0.5905,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3663,7 +3665,7 @@
       "year": 2002,
       "rating": 6.578,
       "votes": 5590,
-      "score": 0.5896,
+      "score": 0.5904,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3673,7 +3675,7 @@
       "year": 2007,
       "rating": 6.589,
       "votes": 6111,
-      "score": 0.5888,
+      "score": 0.5896,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3683,7 +3685,7 @@
       "year": 2008,
       "rating": 6.118,
       "votes": 2828,
-      "score": 0.5887,
+      "score": 0.5895,
       "fit_evidence": [],
       "fan_sources": [
         "general:https://www.reddit.com/r/horror/comments/ufqeyz"
@@ -3695,7 +3697,7 @@
       "year": 2002,
       "rating": 6.716,
       "votes": 1092,
-      "score": 0.5865,
+      "score": 0.5873,
       "fit_evidence": [],
       "fan_sources": [
         "b-editorial:https://guides.justwatch.com/us/enjoyable-b-horror-movies"
@@ -3709,7 +3711,7 @@
       "year": 2017,
       "rating": 7.626,
       "votes": 19898,
-      "score": 0.8094,
+      "score": 0.8102,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-14",
@@ -3722,7 +3724,7 @@
       "year": 2013,
       "rating": 7.541,
       "votes": 13444,
-      "score": 0.796,
+      "score": 0.7968,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-19",
@@ -3735,7 +3737,7 @@
       "year": 2017,
       "rating": 7.2,
       "votes": 21067,
-      "score": 0.7189,
+      "score": 0.7197,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-24"
@@ -3747,7 +3749,7 @@
       "year": 2014,
       "rating": 7.546,
       "votes": 4245,
-      "score": 0.7062,
+      "score": 0.707,
       "fit_evidence": [],
       "fan_sources": [
         "general:https://www.reddit.com/r/horror/comments/ufqeyz"
@@ -3759,7 +3761,7 @@
       "year": 2018,
       "rating": 7.296,
       "votes": 9265,
-      "score": 0.7051,
+      "score": 0.7059,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-5"
@@ -3771,7 +3773,7 @@
       "year": 2026,
       "rating": 8.128,
       "votes": 7178,
-      "score": 0.6994,
+      "score": 0.7002,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3781,7 +3783,7 @@
       "year": 2010,
       "rating": 7.686,
       "votes": 16253,
-      "score": 0.6987,
+      "score": 0.6995,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3791,7 +3793,7 @@
       "year": 2016,
       "rating": 7.745,
       "votes": 9082,
-      "score": 0.6837,
+      "score": 0.6845,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3801,7 +3803,7 @@
       "year": 2019,
       "rating": 7.088,
       "votes": 6164,
-      "score": 0.6768,
+      "score": 0.6776,
       "fit_evidence": [],
       "fan_sources": [
         "general:https://www.reddit.com/r/horror/comments/ufqeyz"
@@ -3813,7 +3815,7 @@
       "year": 2017,
       "rating": 7.338,
       "votes": 18988,
-      "score": 0.6693,
+      "score": 0.6701,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3823,7 +3825,7 @@
       "year": 2018,
       "rating": 7.392,
       "votes": 16137,
-      "score": 0.6687,
+      "score": 0.6695,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3833,7 +3835,7 @@
       "year": 2012,
       "rating": 6.874,
       "votes": 6428,
-      "score": 0.6666,
+      "score": 0.6674,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-40"
@@ -3845,7 +3847,7 @@
       "year": 2010,
       "rating": 7.805,
       "votes": 3302,
-      "score": 0.6642,
+      "score": 0.665,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3855,7 +3857,7 @@
       "year": 2012,
       "rating": 6.676,
       "votes": 9090,
-      "score": 0.6603,
+      "score": 0.6611,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-12"
@@ -3867,7 +3869,7 @@
       "year": 2026,
       "rating": 8.122,
       "votes": 1758,
-      "score": 0.6552,
+      "score": 0.656,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3877,7 +3879,7 @@
       "year": 2021,
       "rating": 7.419,
       "votes": 7908,
-      "score": 0.6501,
+      "score": 0.6509,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3887,7 +3889,7 @@
       "year": 2016,
       "rating": 7.296,
       "votes": 9646,
-      "score": 0.6497,
+      "score": 0.6505,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3897,7 +3899,7 @@
       "year": 2011,
       "rating": 7.479,
       "votes": 4863,
-      "score": 0.6493,
+      "score": 0.6501,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3907,7 +3909,7 @@
       "year": 2022,
       "rating": 7.491,
       "votes": 6312,
-      "score": 0.6487,
+      "score": 0.6495,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3917,7 +3919,7 @@
       "year": 2025,
       "rating": 7.52,
       "votes": 5853,
-      "score": 0.6465,
+      "score": 0.6473,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3927,7 +3929,7 @@
       "year": 2013,
       "rating": 6.676,
       "votes": 5533,
-      "score": 0.6462,
+      "score": 0.647,
       "fit_evidence": [],
       "fan_sources": [
         "general:https://www.reddit.com/r/horror/comments/ufqeyz"
@@ -3939,7 +3941,7 @@
       "year": 2023,
       "rating": 7.635,
       "votes": 3877,
-      "score": 0.6453,
+      "score": 0.6461,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3949,7 +3951,7 @@
       "year": 2015,
       "rating": 6.579,
       "votes": 7369,
-      "score": 0.6446,
+      "score": 0.6454,
       "fit_evidence": [],
       "fan_sources": [
         "general:https://www.reddit.com/r/horror/comments/ufqeyz"
@@ -3961,7 +3963,7 @@
       "year": 2014,
       "rating": 6.759,
       "votes": 4108,
-      "score": 0.6438,
+      "score": 0.6446,
       "fit_evidence": [],
       "fan_sources": [
         "general:https://www.reddit.com/r/horror/comments/ufqeyz"
@@ -3973,7 +3975,7 @@
       "year": 2026,
       "rating": 7.748,
       "votes": 2962,
-      "score": 0.6436,
+      "score": 0.6444,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3983,7 +3985,7 @@
       "year": 2025,
       "rating": 7.579,
       "votes": 4252,
-      "score": 0.6421,
+      "score": 0.6429,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -3993,7 +3995,7 @@
       "year": 2014,
       "rating": 6.537,
       "votes": 6712,
-      "score": 0.6397,
+      "score": 0.6405,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-23"
@@ -4005,7 +4007,7 @@
       "year": 2021,
       "rating": 7.311,
       "votes": 6870,
-      "score": 0.6377,
+      "score": 0.6385,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -4015,7 +4017,7 @@
       "year": 2013,
       "rating": 6.9,
       "votes": 17485,
-      "score": 0.6356,
+      "score": 0.6364,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -4025,7 +4027,7 @@
       "year": 2010,
       "rating": 7.408,
       "votes": 3449,
-      "score": 0.6346,
+      "score": 0.6354,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -4035,7 +4037,7 @@
       "year": 2019,
       "rating": 7.1,
       "votes": 8804,
-      "score": 0.6294,
+      "score": 0.6302,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -4045,7 +4047,7 @@
       "year": 2022,
       "rating": 7.175,
       "votes": 7079,
-      "score": 0.627,
+      "score": 0.6278,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -4055,7 +4057,7 @@
       "year": 2016,
       "rating": 7.012,
       "votes": 9198,
-      "score": 0.626,
+      "score": 0.6268,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -4063,9 +4065,9 @@
       "id": "tt35538033",
       "title": "Resident Evil",
       "year": 2026,
-      "rating": 7.493,
-      "votes": 3201,
-      "score": 0.6262,
+      "rating": 7.49,
+      "votes": 3217,
+      "score": 0.6269,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -4075,7 +4077,7 @@
       "year": 2016,
       "rating": 7.018,
       "votes": 8333,
-      "score": 0.6238,
+      "score": 0.6246,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -4085,7 +4087,7 @@
       "year": 2016,
       "rating": 7.009,
       "votes": 8176,
-      "score": 0.6226,
+      "score": 0.6234,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -4095,7 +4097,7 @@
       "year": 2023,
       "rating": 7.225,
       "votes": 5357,
-      "score": 0.6225,
+      "score": 0.6233,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -4105,7 +4107,7 @@
       "year": 2024,
       "rating": 7.133,
       "votes": 7011,
-      "score": 0.6218,
+      "score": 0.6226,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -4115,7 +4117,7 @@
       "year": 2011,
       "rating": 6.957,
       "votes": 7867,
-      "score": 0.6214,
+      "score": 0.6222,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -4125,7 +4127,7 @@
       "year": 2018,
       "rating": 7.389,
       "votes": 2819,
-      "score": 0.6208,
+      "score": 0.6216,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -4135,7 +4137,7 @@
       "year": 2019,
       "rating": 7.152,
       "votes": 5209,
-      "score": 0.6192,
+      "score": 0.62,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -4145,7 +4147,7 @@
       "year": 2020,
       "rating": 7.075,
       "votes": 6651,
-      "score": 0.619,
+      "score": 0.6198,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -4155,7 +4157,7 @@
       "year": 2024,
       "rating": 7.2,
       "votes": 5201,
-      "score": 0.6189,
+      "score": 0.6197,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -4165,7 +4167,7 @@
       "year": 2021,
       "rating": 7.244,
       "votes": 4200,
-      "score": 0.6187,
+      "score": 0.6195,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -4175,7 +4177,7 @@
       "year": 2025,
       "rating": 7.245,
       "votes": 4549,
-      "score": 0.6179,
+      "score": 0.6187,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -4185,7 +4187,7 @@
       "year": 2016,
       "rating": 7.401,
       "votes": 2300,
-      "score": 0.6171,
+      "score": 0.6179,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -4193,9 +4195,9 @@
       "id": "tt34890576",
       "title": "Clayface",
       "year": 2026,
-      "rating": 7.718,
-      "votes": 1386,
-      "score": 0.6165,
+      "rating": 7.713,
+      "votes": 1404,
+      "score": 0.6173,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -4205,7 +4207,7 @@
       "year": 2019,
       "rating": 6.931,
       "votes": 8541,
-      "score": 0.6152,
+      "score": 0.616,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -4215,7 +4217,7 @@
       "year": 2017,
       "rating": 6.938,
       "votes": 7440,
-      "score": 0.6136,
+      "score": 0.6144,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -4225,7 +4227,7 @@
       "year": 2018,
       "rating": 6.811,
       "votes": 11085,
-      "score": 0.6133,
+      "score": 0.6141,
       "fit_evidence": [],
       "fan_sources": []
     }
@@ -4237,7 +4239,7 @@
       "year": 2009,
       "rating": 4.46,
       "votes": 25,
-      "score": 0.537,
+      "score": 0.5378,
       "fit_evidence": [
         "b movie",
         "creature feature"
@@ -4262,7 +4264,7 @@
       "year": 2008,
       "rating": 5.699,
       "votes": 352,
-      "score": 0.5699,
+      "score": 0.5707,
       "fit_evidence": [
         "campy"
       ],
@@ -4310,7 +4312,7 @@
       "year": 2012,
       "rating": 5.655,
       "votes": 484,
-      "score": 0.5443,
+      "score": 0.5451,
       "fit_evidence": [
         "campy"
       ],
@@ -4334,7 +4336,7 @@
       "year": 2002,
       "rating": 3.957,
       "votes": 128,
-      "score": 0.5226,
+      "score": 0.5234,
       "fit_evidence": [
         "exploitation"
       ],
@@ -4346,7 +4348,7 @@
       "year": 2007,
       "rating": 6.2,
       "votes": 860,
-      "score": 0.5842,
+      "score": 0.585,
       "fit_evidence": [
         "exploitation"
       ],
@@ -4358,7 +4360,7 @@
       "year": 2020,
       "rating": 6.0,
       "votes": 475,
-      "score": 0.5666,
+      "score": 0.5674,
       "fit_evidence": [
         "campy"
       ],
@@ -4396,7 +4398,7 @@
       "year": 2025,
       "rating": 6.047,
       "votes": 681,
-      "score": 0.5839,
+      "score": 0.5847,
       "fit_evidence": [
         "campy",
         "killer clown"
@@ -4471,7 +4473,7 @@
       "year": 2015,
       "rating": 5.008,
       "votes": 261,
-      "score": 0.5289,
+      "score": 0.5297,
       "fit_evidence": [
         "campy"
       ],
@@ -4493,8 +4495,8 @@
       "id": "tt0076162",
       "title": "House",
       "year": 1977,
-      "rating": 7.322,
-      "votes": 892,
+      "rating": 7.319,
+      "votes": 895,
       "score": 0.5815,
       "fit_evidence": [
         "campy"
@@ -4505,9 +4507,9 @@
       "id": "tt0049646",
       "title": "The Quatermass Xperiment",
       "year": 1955,
-      "rating": 6.5,
-      "votes": 248,
-      "score": 0.5598,
+      "rating": 6.484,
+      "votes": 249,
+      "score": 0.5596,
       "fit_evidence": [
         "campy"
       ],
@@ -4553,9 +4555,9 @@
       "id": "tt0053363",
       "title": "The Tingler",
       "year": 1959,
-      "rating": 6.376,
-      "votes": 213,
-      "score": 0.5809,
+      "rating": 6.379,
+      "votes": 214,
+      "score": 0.581,
       "fit_evidence": [
         "campy"
       ],
@@ -4579,7 +4581,7 @@
       "year": 2007,
       "rating": 4.9,
       "votes": 273,
-      "score": 0.5582,
+      "score": 0.559,
       "fit_evidence": [
         "campy"
       ],
@@ -4699,7 +4701,7 @@
       "year": 2011,
       "rating": 5.743,
       "votes": 1314,
-      "score": 0.5428,
+      "score": 0.5436,
       "fit_evidence": [
         "editorial B Horror crossover"
       ],
@@ -4711,7 +4713,7 @@
       "year": 2003,
       "rating": 4.836,
       "votes": 235,
-      "score": 0.5356,
+      "score": 0.5364,
       "fit_evidence": [
         "campy"
       ],
@@ -4761,7 +4763,7 @@
       "year": 2009,
       "rating": 3.961,
       "votes": 64,
-      "score": 0.5398,
+      "score": 0.5406,
       "fit_evidence": [
         "exploitation"
       ],
@@ -4785,7 +4787,7 @@
       "year": 2017,
       "rating": 5.558,
       "votes": 138,
-      "score": 0.5305,
+      "score": 0.5313,
       "fit_evidence": [
         "exploitation"
       ],
@@ -4892,7 +4894,7 @@
       "year": 2002,
       "rating": 7.053,
       "votes": 5027,
-      "score": 0.7725,
+      "score": 0.7729,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -4902,7 +4904,7 @@
       "year": 2007,
       "rating": 6.268,
       "votes": 2535,
-      "score": 0.7378,
+      "score": 0.7382,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -4946,7 +4948,7 @@
       "year": 2011,
       "rating": 6.5,
       "votes": 4443,
-      "score": 0.7392,
+      "score": 0.7396,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -4956,7 +4958,7 @@
       "year": 2022,
       "rating": 6.7,
       "votes": 4176,
-      "score": 0.7433,
+      "score": 0.7437,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -4966,7 +4968,7 @@
       "year": 2023,
       "rating": 6.9,
       "votes": 3482,
-      "score": 0.7487,
+      "score": 0.7491,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -4976,7 +4978,7 @@
       "year": 2026,
       "rating": 6.2,
       "votes": 1516,
-      "score": 0.6961,
+      "score": 0.6965,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -4986,7 +4988,7 @@
       "year": 2004,
       "rating": 7.429,
       "votes": 10642,
-      "score": 0.83,
+      "score": 0.8304,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-31"
@@ -4998,7 +5000,7 @@
       "year": 2005,
       "rating": 6.614,
       "votes": 6221,
-      "score": 0.7542,
+      "score": 0.7546,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -5008,7 +5010,7 @@
       "year": 2006,
       "rating": 6.42,
       "votes": 5223,
-      "score": 0.7406,
+      "score": 0.741,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -5018,7 +5020,7 @@
       "year": 2007,
       "rating": 6.176,
       "votes": 4347,
-      "score": 0.7245,
+      "score": 0.7249,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -5028,7 +5030,7 @@
       "year": 2008,
       "rating": 6.18,
       "votes": 4021,
-      "score": 0.7227,
+      "score": 0.7231,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -5038,7 +5040,7 @@
       "year": 2009,
       "rating": 6.298,
       "votes": 3703,
-      "score": 0.7263,
+      "score": 0.7267,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -5048,7 +5050,7 @@
       "year": 2010,
       "rating": 5.983,
       "votes": 3485,
-      "score": 0.7094,
+      "score": 0.7098,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -5058,7 +5060,7 @@
       "year": 2017,
       "rating": 6.205,
       "votes": 4158,
-      "score": 0.721,
+      "score": 0.7214,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -5068,7 +5070,7 @@
       "year": 2021,
       "rating": 5.851,
       "votes": 2460,
-      "score": 0.6915,
+      "score": 0.6919,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -5078,7 +5080,7 @@
       "year": 2023,
       "rating": 7.135,
       "votes": 2597,
-      "score": 0.7536,
+      "score": 0.754,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -5141,7 +5143,7 @@
       "year": 2018,
       "rating": 6.557,
       "votes": 5302,
-      "score": 0.7429,
+      "score": 0.7433,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -5151,7 +5153,7 @@
       "year": 2021,
       "rating": 6.393,
       "votes": 3098,
-      "score": 0.7224,
+      "score": 0.7228,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -5161,7 +5163,7 @@
       "year": 2022,
       "rating": 6.003,
       "votes": 2190,
-      "score": 0.696,
+      "score": 0.6964,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -5213,7 +5215,7 @@
       "year": 2003,
       "rating": 6.325,
       "votes": 3108,
-      "score": 0.7264,
+      "score": 0.7268,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -5223,7 +5225,7 @@
       "year": 2006,
       "rating": 6.177,
       "votes": 2079,
-      "score": 0.7097,
+      "score": 0.7101,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -5233,7 +5235,7 @@
       "year": 2013,
       "rating": 5.491,
       "votes": 1909,
-      "score": 0.6925,
+      "score": 0.6929,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -5243,7 +5245,7 @@
       "year": 2017,
       "rating": 5.572,
       "votes": 1512,
-      "score": 0.6702,
+      "score": 0.6706,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -5253,7 +5255,7 @@
       "year": 2022,
       "rating": 5.147,
       "votes": 1779,
-      "score": 0.6712,
+      "score": 0.6716,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -5307,7 +5309,7 @@
       "year": 2012,
       "rating": 6.618,
       "votes": 13978,
-      "score": 0.768,
+      "score": 0.7684,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -5317,7 +5319,7 @@
       "year": 2017,
       "rating": 6.199,
       "votes": 9932,
-      "score": 0.7385,
+      "score": 0.7389,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -5327,7 +5329,7 @@
       "year": 2024,
       "rating": 7.2,
       "votes": 5201,
-      "score": 0.7716,
+      "score": 0.772,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -5361,7 +5363,7 @@
       "year": 2004,
       "rating": 5.971,
       "votes": 5310,
-      "score": 0.7197,
+      "score": 0.7201,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -5371,7 +5373,7 @@
       "year": 2007,
       "rating": 5.166,
       "votes": 3552,
-      "score": 0.6912,
+      "score": 0.6916,
       "fit_evidence": [],
       "fan_sources": []
     }
@@ -5456,7 +5458,7 @@
       "year": 2023,
       "rating": 6.9,
       "votes": 3482,
-      "score": 0.7687,
+      "score": 0.7691,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -5480,7 +5482,7 @@
       "year": 2022,
       "rating": 6.7,
       "votes": 4176,
-      "score": 0.7633,
+      "score": 0.7637,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -5492,7 +5494,7 @@
       "year": 2018,
       "rating": 6.557,
       "votes": 5302,
-      "score": 0.7629,
+      "score": 0.7633,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -5504,7 +5506,7 @@
       "year": 2011,
       "rating": 6.5,
       "votes": 4443,
-      "score": 0.7592,
+      "score": 0.7596,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -5540,7 +5542,7 @@
       "year": 2022,
       "rating": 6.645,
       "votes": 2698,
-      "score": 0.7513,
+      "score": 0.7517,
       "fit_evidence": [
         "slasher",
         "killer clown"
@@ -5553,7 +5555,7 @@
       "year": 2024,
       "rating": 6.743,
       "votes": 2145,
-      "score": 0.7502,
+      "score": 0.7506,
       "fit_evidence": [
         "slasher",
         "killer clown"
@@ -5566,7 +5568,7 @@
       "year": 2021,
       "rating": 6.393,
       "votes": 3098,
-      "score": 0.7424,
+      "score": 0.7428,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -5578,7 +5580,7 @@
       "year": 2018,
       "rating": 6.283,
       "votes": 3205,
-      "score": 0.739,
+      "score": 0.7394,
       "fit_evidence": [
         "slasher",
         "killer clown"
@@ -5603,7 +5605,7 @@
       "year": 2007,
       "rating": 6.245,
       "votes": 2711,
-      "score": 0.7381,
+      "score": 0.7385,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -5627,7 +5629,7 @@
       "year": 2023,
       "rating": 6.45,
       "votes": 1756,
-      "score": 0.7322,
+      "score": 0.7326,
       "fit_evidence": [
         "slasher",
         "masked killer"
@@ -5678,7 +5680,7 @@
       "year": 2009,
       "rating": 5.788,
       "votes": 3039,
-      "score": 0.7175,
+      "score": 0.7179,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -5688,9 +5690,9 @@
       "id": "tt0082118",
       "title": "The Burning",
       "year": 1981,
-      "rating": 6.228,
+      "rating": 6.2,
       "votes": 486,
-      "score": 0.7162,
+      "score": 0.7151,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -5704,7 +5706,7 @@
       "year": 2026,
       "rating": 6.2,
       "votes": 1516,
-      "score": 0.7161,
+      "score": 0.7165,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -5716,7 +5718,7 @@
       "year": 2022,
       "rating": 6.003,
       "votes": 2190,
-      "score": 0.716,
+      "score": 0.7164,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -5728,7 +5730,7 @@
       "year": 2010,
       "rating": 5.522,
       "votes": 3056,
-      "score": 0.7044,
+      "score": 0.7048,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -5740,7 +5742,7 @@
       "year": 2009,
       "rating": 5.589,
       "votes": 1392,
-      "score": 0.6926,
+      "score": 0.693,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -5752,7 +5754,7 @@
       "year": 2025,
       "rating": 6.047,
       "votes": 681,
-      "score": 0.6924,
+      "score": 0.6928,
       "fit_evidence": [
         "slasher",
         "killer clown"
@@ -5765,7 +5767,7 @@
       "year": 2014,
       "rating": 5.858,
       "votes": 579,
-      "score": 0.6853,
+      "score": 0.6857,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -5777,7 +5779,7 @@
       "year": 2013,
       "rating": 5.7,
       "votes": 690,
-      "score": 0.6824,
+      "score": 0.6828,
       "fit_evidence": [
         "slasher",
         "killer clown"
@@ -5804,7 +5806,7 @@
       "year": 2022,
       "rating": 7.22,
       "votes": 2927,
-      "score": 0.6788,
+      "score": 0.6792,
       "fit_evidence": [
         "slasher"
       ],
@@ -5828,7 +5830,7 @@
       "year": 2021,
       "rating": 7.2,
       "votes": 2421,
-      "score": 0.674,
+      "score": 0.6744,
       "fit_evidence": [
         "slasher"
       ],
@@ -5840,7 +5842,7 @@
       "year": 2017,
       "rating": 6.656,
       "votes": 6852,
-      "score": 0.6715,
+      "score": 0.6719,
       "fit_evidence": [
         "slasher"
       ],
@@ -5876,7 +5878,7 @@
       "year": 2016,
       "rating": 6.723,
       "votes": 5072,
-      "score": 0.6689,
+      "score": 0.6693,
       "fit_evidence": [
         "slasher"
       ],
@@ -5888,7 +5890,7 @@
       "year": 2019,
       "rating": 6.32,
       "votes": 3831,
-      "score": 0.6681,
+      "score": 0.6685,
       "fit_evidence": [
         "slasher",
         "masked killer"
@@ -5901,7 +5903,7 @@
       "year": 2022,
       "rating": 6.685,
       "votes": 4343,
-      "score": 0.6614,
+      "score": 0.6618,
       "fit_evidence": [
         "slasher"
       ],
@@ -5925,7 +5927,7 @@
       "year": 2008,
       "rating": 6.118,
       "votes": 2828,
-      "score": 0.6544,
+      "score": 0.6548,
       "fit_evidence": [
         "slasher"
       ],
@@ -5939,7 +5941,7 @@
       "year": 2006,
       "rating": 6.488,
       "votes": 3597,
-      "score": 0.6542,
+      "score": 0.6546,
       "fit_evidence": [
         "slasher"
       ],
@@ -5963,7 +5965,7 @@
       "year": 2021,
       "rating": 6.664,
       "votes": 2868,
-      "score": 0.6519,
+      "score": 0.6523,
       "fit_evidence": [
         "slasher"
       ],
@@ -5975,7 +5977,7 @@
       "year": 2003,
       "rating": 6.41,
       "votes": 3223,
-      "score": 0.6493,
+      "score": 0.6497,
       "fit_evidence": [
         "slasher"
       ],
@@ -5987,7 +5989,7 @@
       "year": 2009,
       "rating": 6.634,
       "votes": 1803,
-      "score": 0.6451,
+      "score": 0.6455,
       "fit_evidence": [
         "slasher"
       ],
@@ -5999,7 +6001,7 @@
       "year": 2025,
       "rating": 6.234,
       "votes": 1726,
-      "score": 0.6449,
+      "score": 0.6453,
       "fit_evidence": [
         "slasher",
         "masked killer"
@@ -6029,7 +6031,7 @@
       "year": 2013,
       "rating": 7.541,
       "votes": 13444,
-      "score": 0.8806,
+      "score": 0.881,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -6058,7 +6060,7 @@
       "year": 2018,
       "rating": 7.296,
       "votes": 9265,
-      "score": 0.8349,
+      "score": 0.8353,
       "fit_evidence": [
         "demonic possession",
         "demon"
@@ -6113,7 +6115,7 @@
       "year": 2016,
       "rating": 7.296,
       "votes": 9646,
-      "score": 0.8126,
+      "score": 0.813,
       "fit_evidence": [
         "ghost",
         "demonic possession",
@@ -6128,7 +6130,7 @@
       "year": 2005,
       "rating": 7.22,
       "votes": 8875,
-      "score": 0.8115,
+      "score": 0.8119,
       "fit_evidence": [
         "demon",
         "exorcism"
@@ -6157,7 +6159,7 @@
       "year": 2012,
       "rating": 6.874,
       "votes": 6428,
-      "score": 0.8089,
+      "score": 0.8093,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -6171,7 +6173,7 @@
       "year": 2002,
       "rating": 6.712,
       "votes": 7068,
-      "score": 0.8069,
+      "score": 0.8073,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -6185,7 +6187,7 @@
       "year": 2026,
       "rating": 7.748,
       "votes": 2962,
-      "score": 0.805,
+      "score": 0.8054,
       "fit_evidence": [
         "supernatural horror",
         "demon",
@@ -6199,7 +6201,7 @@
       "year": 2021,
       "rating": 7.311,
       "votes": 6870,
-      "score": 0.8042,
+      "score": 0.8046,
       "fit_evidence": [
         "demonic possession",
         "exorcism",
@@ -6243,7 +6245,7 @@
       "year": 2013,
       "rating": 6.676,
       "votes": 5533,
-      "score": 0.7956,
+      "score": 0.796,
       "fit_evidence": [
         "demon",
         "evil spirit"
@@ -6258,7 +6260,7 @@
       "year": 2011,
       "rating": 6.957,
       "votes": 7867,
-      "score": 0.7936,
+      "score": 0.794,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -6270,7 +6272,7 @@
       "year": 2025,
       "rating": 7.245,
       "votes": 4549,
-      "score": 0.7905,
+      "score": 0.7909,
       "fit_evidence": [
         "supernatural horror",
         "witchcraft"
@@ -6283,7 +6285,7 @@
       "year": 2016,
       "rating": 7.401,
       "votes": 2300,
-      "score": 0.7864,
+      "score": 0.7868,
       "fit_evidence": [
         "ghost",
         "demon",
@@ -6296,9 +6298,9 @@
       "id": "tt31170389",
       "title": "Evil Dead Burn",
       "year": 2026,
-      "rating": 7.5,
-      "votes": 2083,
-      "score": 0.7848,
+      "rating": 7.492,
+      "votes": 2085,
+      "score": 0.7849,
       "fit_evidence": [
         "supernatural horror",
         "demonic possession",
@@ -6310,9 +6312,9 @@
       "id": "tt32393988",
       "title": "Insidious: Out of the Further",
       "year": 2026,
-      "rating": 7.576,
-      "votes": 1220,
-      "score": 0.775,
+      "rating": 7.574,
+      "votes": 1222,
+      "score": 0.7754,
       "fit_evidence": [
         "supernatural horror",
         "demon",
@@ -6326,7 +6328,7 @@
       "year": 2023,
       "rating": 6.944,
       "votes": 4192,
-      "score": 0.7749,
+      "score": 0.7753,
       "fit_evidence": [
         "supernatural horror",
         "demonic possession",
@@ -6340,7 +6342,7 @@
       "year": 2007,
       "rating": 6.702,
       "votes": 5243,
-      "score": 0.7741,
+      "score": 0.7745,
       "fit_evidence": [
         "supernatural horror",
         "ghost",
@@ -6355,7 +6357,7 @@
       "year": 2021,
       "rating": 7.2,
       "votes": 2421,
-      "score": 0.776,
+      "score": 0.7764,
       "fit_evidence": [
         "witchcraft",
         "curse"
@@ -6368,7 +6370,7 @@
       "year": 2006,
       "rating": 6.641,
       "votes": 5264,
-      "score": 0.7716,
+      "score": 0.772,
       "fit_evidence": [
         "supernatural horror",
         "ghost",
@@ -6382,7 +6384,7 @@
       "year": 2013,
       "rating": 6.707,
       "votes": 4930,
-      "score": 0.7707,
+      "score": 0.7711,
       "fit_evidence": [
         "supernatural horror",
         "ghost",
@@ -6398,7 +6400,7 @@
       "year": 2015,
       "rating": 6.661,
       "votes": 5478,
-      "score": 0.7699,
+      "score": 0.7703,
       "fit_evidence": [
         "ghost",
         "haunted house"
@@ -6411,7 +6413,7 @@
       "year": 2024,
       "rating": 7.615,
       "votes": 897,
-      "score": 0.7692,
+      "score": 0.7696,
       "fit_evidence": [
         "ghost",
         "exorcism",
@@ -6426,7 +6428,7 @@
       "year": 2017,
       "rating": 6.608,
       "votes": 6221,
-      "score": 0.7691,
+      "score": 0.7695,
       "fit_evidence": [
         "ghost",
         "demonic possession",
@@ -6441,7 +6443,7 @@
       "year": 2024,
       "rating": 7.063,
       "votes": 2492,
-      "score": 0.7688,
+      "score": 0.7692,
       "fit_evidence": [
         "supernatural horror",
         "demonic possession",
@@ -6455,7 +6457,7 @@
       "year": 2024,
       "rating": 6.9,
       "votes": 3538,
-      "score": 0.7687,
+      "score": 0.7691,
       "fit_evidence": [
         "ghost",
         "haunted house",
@@ -6469,7 +6471,7 @@
       "year": 2018,
       "rating": 7.679,
       "votes": 702,
-      "score": 0.7673,
+      "score": 0.7677,
       "fit_evidence": [
         "demon",
         "exorcism"
@@ -6482,7 +6484,7 @@
       "year": 2023,
       "rating": 6.877,
       "votes": 3396,
-      "score": 0.7671,
+      "score": 0.7675,
       "fit_evidence": [
         "supernatural horror",
         "demonic possession",
@@ -6496,7 +6498,7 @@
       "year": 2021,
       "rating": 7.061,
       "votes": 2150,
-      "score": 0.7666,
+      "score": 0.767,
       "fit_evidence": [
         "witchcraft",
         "curse"
@@ -6509,7 +6511,7 @@
       "year": 2018,
       "rating": 6.891,
       "votes": 2933,
-      "score": 0.7666,
+      "score": 0.767,
       "fit_evidence": [
         "demon",
         "paranormal",
@@ -6536,8 +6538,8 @@
       "id": "tt0076162",
       "title": "House",
       "year": 1977,
-      "rating": 7.322,
-      "votes": 892,
+      "rating": 7.319,
+      "votes": 895,
       "score": 0.7651,
       "fit_evidence": [
         "ghost",
@@ -6551,7 +6553,7 @@
       "year": 2022,
       "rating": 6.663,
       "votes": 4492,
-      "score": 0.763,
+      "score": 0.7634,
       "fit_evidence": [
         "supernatural horror",
         "curse"
@@ -6564,7 +6566,7 @@
       "year": 2018,
       "rating": 7.284,
       "votes": 1110,
-      "score": 0.7623,
+      "score": 0.7627,
       "fit_evidence": [
         "ghost",
         "paranormal"
@@ -6577,7 +6579,7 @@
       "year": 2025,
       "rating": 6.938,
       "votes": 2328,
-      "score": 0.7609,
+      "score": 0.7613,
       "fit_evidence": [
         "supernatural horror",
         "ghost",
@@ -6593,7 +6595,7 @@
       "year": 2005,
       "rating": 6.605,
       "votes": 3234,
-      "score": 0.76,
+      "score": 0.7604,
       "fit_evidence": [
         "exorcism"
       ],
@@ -6618,7 +6620,7 @@
       "year": 2021,
       "rating": 6.664,
       "votes": 2868,
-      "score": 0.7539,
+      "score": 0.7543,
       "fit_evidence": [
         "witchcraft",
         "curse"
@@ -6631,7 +6633,7 @@
       "year": 2026,
       "rating": 7.186,
       "votes": 1067,
-      "score": 0.7536,
+      "score": 0.754,
       "fit_evidence": [
         "supernatural horror",
         "evil spirit"
@@ -6644,7 +6646,7 @@
       "year": 2022,
       "rating": 7.085,
       "votes": 1195,
-      "score": 0.7534,
+      "score": 0.7538,
       "fit_evidence": [
         "demon",
         "exorcism",
@@ -6658,7 +6660,7 @@
       "year": 2014,
       "rating": 6.499,
       "votes": 3393,
-      "score": 0.7523,
+      "score": 0.7527,
       "fit_evidence": [
         "ghost",
         "haunted house"
@@ -6671,7 +6673,7 @@
       "year": 2016,
       "rating": 6.386,
       "votes": 4362,
-      "score": 0.7512,
+      "score": 0.7516,
       "fit_evidence": [
         "supernatural horror",
         "ghost",
@@ -6716,7 +6718,7 @@
       "year": 2014,
       "rating": 7.546,
       "votes": 4245,
-      "score": 0.8321,
+      "score": 0.8325,
       "fit_evidence": [
         "found footage",
         "mockumentary"
@@ -6731,7 +6733,7 @@
       "year": 2007,
       "rating": 7.236,
       "votes": 5196,
-      "score": 0.8242,
+      "score": 0.8246,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -6760,7 +6762,7 @@
       "year": 2018,
       "rating": 7.284,
       "votes": 1110,
-      "score": 0.7623,
+      "score": 0.7627,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -6772,7 +6774,7 @@
       "year": 2009,
       "rating": 6.631,
       "votes": 2327,
-      "score": 0.7526,
+      "score": 0.753,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -6784,7 +6786,7 @@
       "year": 2010,
       "rating": 6.71,
       "votes": 1868,
-      "score": 0.7511,
+      "score": 0.7515,
       "fit_evidence": [
         "found footage",
         "mockumentary"
@@ -6795,9 +6797,9 @@
       "id": "tt1179904",
       "title": "Paranormal Activity",
       "year": 2009,
-      "rating": 6.062,
-      "votes": 5726,
-      "score": 0.7437,
+      "rating": 6.06,
+      "votes": 5733,
+      "score": 0.7441,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -6809,7 +6811,7 @@
       "year": 2014,
       "rating": 6.552,
       "votes": 1609,
-      "score": 0.7387,
+      "score": 0.7391,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -6821,7 +6823,7 @@
       "year": 2014,
       "rating": 6.415,
       "votes": 1822,
-      "score": 0.735,
+      "score": 0.7354,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -6833,7 +6835,7 @@
       "year": 2011,
       "rating": 6.348,
       "votes": 1792,
-      "score": 0.7327,
+      "score": 0.7331,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -6845,7 +6847,7 @@
       "year": 2018,
       "rating": 6.277,
       "votes": 1765,
-      "score": 0.7262,
+      "score": 0.7266,
       "fit_evidence": [
         "found footage",
         "screenlife"
@@ -6858,7 +6860,7 @@
       "year": 2012,
       "rating": 6.095,
       "votes": 1833,
-      "score": 0.7207,
+      "score": 0.7211,
       "fit_evidence": [
         "found footage",
         "handheld camera"
@@ -6871,7 +6873,7 @@
       "year": 2011,
       "rating": 5.921,
       "votes": 2503,
-      "score": 0.7192,
+      "score": 0.7196,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -6883,7 +6885,7 @@
       "year": 2017,
       "rating": 6.372,
       "votes": 1006,
-      "score": 0.7187,
+      "score": 0.7191,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -6895,7 +6897,7 @@
       "year": 2015,
       "rating": 6.488,
       "votes": 748,
-      "score": 0.7179,
+      "score": 0.7183,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -6907,7 +6909,7 @@
       "year": 2010,
       "rating": 5.797,
       "votes": 2778,
-      "score": 0.7158,
+      "score": 0.7162,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -6919,7 +6921,7 @@
       "year": 2006,
       "rating": 6.4,
       "votes": 550,
-      "score": 0.7104,
+      "score": 0.7108,
       "fit_evidence": [
         "found footage",
         "mockumentary"
@@ -6932,7 +6934,7 @@
       "year": 2014,
       "rating": 5.557,
       "votes": 3671,
-      "score": 0.7081,
+      "score": 0.7085,
       "fit_evidence": [
         "found footage",
         "screenlife"
@@ -6945,7 +6947,7 @@
       "year": 2011,
       "rating": 6.128,
       "votes": 900,
-      "score": 0.7076,
+      "score": 0.708,
       "fit_evidence": [
         "found footage",
         "screenlife"
@@ -6958,7 +6960,7 @@
       "year": 2020,
       "rating": 6.4,
       "votes": 608,
-      "score": 0.7071,
+      "score": 0.7075,
       "fit_evidence": [
         "found footage",
         "screenlife"
@@ -6971,7 +6973,7 @@
       "year": 2004,
       "rating": 6.009,
       "votes": 888,
-      "score": 0.7048,
+      "score": 0.7052,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -6983,7 +6985,7 @@
       "year": 2021,
       "rating": 6.107,
       "votes": 845,
-      "score": 0.7013,
+      "score": 0.7017,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -6995,7 +6997,7 @@
       "year": 2022,
       "rating": 6.294,
       "votes": 452,
-      "score": 0.6949,
+      "score": 0.6953,
       "fit_evidence": [
         "found footage",
         "screenlife"
@@ -7008,7 +7010,7 @@
       "year": 2023,
       "rating": 6.538,
       "votes": 276,
-      "score": 0.6914,
+      "score": 0.6918,
       "fit_evidence": [
         "found footage",
         "mockumentary"
@@ -7021,7 +7023,7 @@
       "year": 2014,
       "rating": 6.759,
       "votes": 4108,
-      "score": 0.691,
+      "score": 0.6914,
       "fit_evidence": [
         "found footage"
       ],
@@ -7035,7 +7037,7 @@
       "year": 2013,
       "rating": 6.068,
       "votes": 413,
-      "score": 0.6872,
+      "score": 0.6876,
       "fit_evidence": [
         "found footage",
         "screenlife"
@@ -7048,7 +7050,7 @@
       "year": 2012,
       "rating": 5.569,
       "votes": 1080,
-      "score": 0.6856,
+      "score": 0.686,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -7060,7 +7062,7 @@
       "year": 2013,
       "rating": 6.05,
       "votes": 308,
-      "score": 0.68,
+      "score": 0.6804,
       "fit_evidence": [
         "found footage",
         "mockumentary"
@@ -7073,7 +7075,7 @@
       "year": 2017,
       "rating": 7.602,
       "votes": 1107,
-      "score": 0.6753,
+      "score": 0.6757,
       "fit_evidence": [
         "found footage"
       ],
@@ -7085,7 +7087,7 @@
       "year": 2024,
       "rating": 7.063,
       "votes": 2492,
-      "score": 0.6668,
+      "score": 0.6672,
       "fit_evidence": [
         "found footage"
       ],
@@ -7097,7 +7099,7 @@
       "year": 2025,
       "rating": 6.534,
       "votes": 117,
-      "score": 0.6662,
+      "score": 0.6666,
       "fit_evidence": [
         "found footage",
         "mockumentary"
@@ -7110,7 +7112,7 @@
       "year": 2018,
       "rating": 5.772,
       "votes": 248,
-      "score": 0.6632,
+      "score": 0.6636,
       "fit_evidence": [
         "found footage",
         "handheld camera"
@@ -7123,7 +7125,7 @@
       "year": 2023,
       "rating": 6.177,
       "votes": 133,
-      "score": 0.6605,
+      "score": 0.6609,
       "fit_evidence": [
         "found footage",
         "screenlife"
@@ -7136,7 +7138,7 @@
       "year": 2026,
       "rating": 5.971,
       "votes": 156,
-      "score": 0.6569,
+      "score": 0.6573,
       "fit_evidence": [
         "found footage",
         "screenlife"
@@ -7149,7 +7151,7 @@
       "year": 2015,
       "rating": 6.316,
       "votes": 5430,
-      "score": 0.6507,
+      "score": 0.6511,
       "fit_evidence": [
         "found footage"
       ],
@@ -7161,7 +7163,7 @@
       "year": 2013,
       "rating": 5.937,
       "votes": 2160,
-      "score": 0.6402,
+      "score": 0.6406,
       "fit_evidence": [
         "found footage"
       ],
@@ -7173,7 +7175,7 @@
       "year": 2013,
       "rating": 5.754,
       "votes": 65,
-      "score": 0.6386,
+      "score": 0.639,
       "fit_evidence": [
         "found footage",
         "mockumentary"
@@ -7186,7 +7188,7 @@
       "year": 2021,
       "rating": 7.007,
       "votes": 806,
-      "score": 0.6383,
+      "score": 0.6387,
       "fit_evidence": [
         "found footage"
       ],
@@ -7198,7 +7200,7 @@
       "year": 2017,
       "rating": 5.659,
       "votes": 66,
-      "score": 0.6354,
+      "score": 0.6358,
       "fit_evidence": [
         "found footage",
         "handheld camera"
@@ -7211,7 +7213,7 @@
       "year": 2022,
       "rating": 6.851,
       "votes": 947,
-      "score": 0.635,
+      "score": 0.6354,
       "fit_evidence": [
         "found footage"
       ],
@@ -7235,7 +7237,7 @@
       "year": 2005,
       "rating": 6.887,
       "votes": 490,
-      "score": 0.6262,
+      "score": 0.6266,
       "fit_evidence": [
         "found footage"
       ],
@@ -7247,7 +7249,7 @@
       "year": 2007,
       "rating": 6.498,
       "votes": 863,
-      "score": 0.6229,
+      "score": 0.6233,
       "fit_evidence": [
         "found footage"
       ],
@@ -7271,7 +7273,7 @@
       "year": 2014,
       "rating": 6.195,
       "votes": 1655,
-      "score": 0.6205,
+      "score": 0.6209,
       "fit_evidence": [
         "found footage"
       ],
@@ -7283,7 +7285,7 @@
       "year": 2013,
       "rating": 6.23,
       "votes": 1275,
-      "score": 0.617,
+      "score": 0.6174,
       "fit_evidence": [
         "found footage"
       ],
@@ -7295,7 +7297,7 @@
       "year": 2014,
       "rating": 6.421,
       "votes": 681,
-      "score": 0.6111,
+      "score": 0.6115,
       "fit_evidence": [
         "found footage"
       ],
@@ -7319,7 +7321,7 @@
       "year": 2009,
       "rating": 6.153,
       "votes": 775,
-      "score": 0.6043,
+      "score": 0.6047,
       "fit_evidence": [
         "found footage"
       ],
@@ -7331,7 +7333,7 @@
       "year": 2013,
       "rating": 6.388,
       "votes": 482,
-      "score": 0.6019,
+      "score": 0.6023,
       "fit_evidence": [
         "found footage"
       ],
@@ -7391,7 +7393,7 @@
       "year": 2014,
       "rating": 7.546,
       "votes": 4245,
-      "score": 0.8321,
+      "score": 0.8325,
       "fit_evidence": [
         "werewolf",
         "vampire"
@@ -7406,7 +7408,7 @@
       "year": 2018,
       "rating": 7.392,
       "votes": 16137,
-      "score": 0.8268,
+      "score": 0.8272,
       "fit_evidence": [
         "monster",
         "creature"
@@ -7446,7 +7448,7 @@
       "year": 2021,
       "rating": 7.419,
       "votes": 7908,
-      "score": 0.8125,
+      "score": 0.8129,
       "fit_evidence": [
         "monster",
         "creature"
@@ -7459,7 +7461,7 @@
       "year": 2023,
       "rating": 7.635,
       "votes": 3877,
-      "score": 0.8069,
+      "score": 0.8073,
       "fit_evidence": [
         "monster",
         "giant monster"
@@ -7472,7 +7474,7 @@
       "year": 2012,
       "rating": 6.676,
       "votes": 9090,
-      "score": 0.8063,
+      "score": 0.8067,
       "fit_evidence": [
         "werewolf",
         "creature"
@@ -7487,7 +7489,7 @@
       "year": 2025,
       "rating": 7.579,
       "votes": 4252,
-      "score": 0.8054,
+      "score": 0.8058,
       "fit_evidence": [
         "monster",
         "creature"
@@ -7500,7 +7502,7 @@
       "year": 2007,
       "rating": 6.995,
       "votes": 2239,
-      "score": 0.794,
+      "score": 0.7944,
       "fit_evidence": [
         "monster",
         "werewolf"
@@ -7515,7 +7517,7 @@
       "year": 2007,
       "rating": 6.965,
       "votes": 6307,
-      "score": 0.7909,
+      "score": 0.7913,
       "fit_evidence": [
         "monster",
         "giant monster",
@@ -7545,7 +7547,7 @@
       "year": 2016,
       "rating": 7.26,
       "votes": 1771,
-      "score": 0.7736,
+      "score": 0.774,
       "fit_evidence": [
         "monster",
         "giant monster"
@@ -7558,7 +7560,7 @@
       "year": 2006,
       "rating": 6.641,
       "votes": 5264,
-      "score": 0.7716,
+      "score": 0.772,
       "fit_evidence": [
         "monster",
         "creature"
@@ -7571,7 +7573,7 @@
       "year": 2017,
       "rating": 7.2,
       "votes": 21067,
-      "score": 0.7709,
+      "score": 0.7713,
       "fit_evidence": [
         "monster",
         "creature"
@@ -7599,7 +7601,7 @@
       "year": 2004,
       "rating": 6.434,
       "votes": 7047,
-      "score": 0.7683,
+      "score": 0.7687,
       "fit_evidence": [
         "monster",
         "werewolf",
@@ -7613,7 +7615,7 @@
       "year": 2014,
       "rating": 6.469,
       "votes": 6760,
-      "score": 0.7652,
+      "score": 0.7656,
       "fit_evidence": [
         "monster",
         "vampire"
@@ -7665,7 +7667,7 @@
       "year": 2016,
       "rating": 6.348,
       "votes": 5522,
-      "score": 0.7542,
+      "score": 0.7546,
       "fit_evidence": [
         "shark",
         "creature"
@@ -7678,7 +7680,7 @@
       "year": 2007,
       "rating": 6.45,
       "votes": 3286,
-      "score": 0.752,
+      "score": 0.7524,
       "fit_evidence": [
         "vampire",
         "creature"
@@ -7691,7 +7693,7 @@
       "year": 2012,
       "rating": 6.333,
       "votes": 4562,
-      "score": 0.7512,
+      "score": 0.7516,
       "fit_evidence": [
         "werewolf",
         "vampire"
@@ -7704,7 +7706,7 @@
       "year": 2023,
       "rating": 6.709,
       "votes": 2134,
-      "score": 0.7488,
+      "score": 0.7492,
       "fit_evidence": [
         "monster",
         "vampire"
@@ -7717,7 +7719,7 @@
       "year": 2023,
       "rating": 7.5,
       "votes": 479,
-      "score": 0.7457,
+      "score": 0.7461,
       "fit_evidence": [
         "monster",
         "vampire"
@@ -7743,7 +7745,7 @@
       "year": 2020,
       "rating": 6.318,
       "votes": 3775,
-      "score": 0.7433,
+      "score": 0.7437,
       "fit_evidence": [
         "monster",
         "creature feature",
@@ -7756,9 +7758,9 @@
       "id": "tt34384661",
       "title": "Godzilla Minus Zero",
       "year": 2026,
-      "rating": 7.614,
-      "votes": 395,
-      "score": 0.7427,
+      "rating": 7.626,
+      "votes": 397,
+      "score": 0.7438,
       "fit_evidence": [
         "monster",
         "giant monster"
@@ -7785,7 +7787,7 @@
       "year": 2026,
       "rating": 6.7,
       "votes": 1678,
-      "score": 0.7419,
+      "score": 0.7423,
       "fit_evidence": [
         "monster",
         "creature"
@@ -7865,7 +7867,7 @@
       "year": 2003,
       "rating": 6.23,
       "votes": 1959,
-      "score": 0.7322,
+      "score": 0.7326,
       "fit_evidence": [
         "monster",
         "creature"
@@ -7916,7 +7918,7 @@
       "year": 2016,
       "rating": 5.921,
       "votes": 4099,
-      "score": 0.7272,
+      "score": 0.7276,
       "fit_evidence": [
         "werewolf",
         "vampire"
@@ -7968,7 +7970,7 @@
       "year": 2025,
       "rating": 6.234,
       "votes": 1726,
-      "score": 0.7209,
+      "score": 0.7213,
       "fit_evidence": [
         "creature feature",
         "creature"
@@ -7981,7 +7983,7 @@
       "year": 2012,
       "rating": 5.781,
       "votes": 3745,
-      "score": 0.7202,
+      "score": 0.7206,
       "fit_evidence": [
         "vampire",
         "creature"
@@ -7994,7 +7996,7 @@
       "year": 2010,
       "rating": 5.876,
       "votes": 2595,
-      "score": 0.7182,
+      "score": 0.7186,
       "fit_evidence": [
         "monster",
         "creature"
@@ -8038,7 +8040,7 @@
       "year": 2004,
       "rating": 7.429,
       "votes": 10642,
-      "score": 0.85,
+      "score": 0.8504,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8134,7 +8136,7 @@
       "year": 2013,
       "rating": 6.676,
       "votes": 5533,
-      "score": 0.7956,
+      "score": 0.796,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8148,7 +8150,7 @@
       "year": 2024,
       "rating": 7.133,
       "votes": 7011,
-      "score": 0.7946,
+      "score": 0.795,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8160,7 +8162,7 @@
       "year": 2008,
       "rating": 7.293,
       "votes": 3246,
-      "score": 0.7923,
+      "score": 0.7927,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8170,9 +8172,9 @@
       "id": "tt31170389",
       "title": "Evil Dead Burn",
       "year": 2026,
-      "rating": 7.5,
-      "votes": 2083,
-      "score": 0.7848,
+      "rating": 7.492,
+      "votes": 2085,
+      "score": 0.7849,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8184,7 +8186,7 @@
       "year": 2023,
       "rating": 6.944,
       "votes": 4192,
-      "score": 0.7749,
+      "score": 0.7753,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8196,7 +8198,7 @@
       "year": 2005,
       "rating": 6.614,
       "votes": 6221,
-      "score": 0.7742,
+      "score": 0.7746,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8208,7 +8210,7 @@
       "year": 2023,
       "rating": 7.135,
       "votes": 2597,
-      "score": 0.7736,
+      "score": 0.774,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8220,7 +8222,7 @@
       "year": 2015,
       "rating": 6.893,
       "votes": 2736,
-      "score": 0.7663,
+      "score": 0.7667,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8232,7 +8234,7 @@
       "year": 2023,
       "rating": 7.152,
       "votes": 1682,
-      "score": 0.7644,
+      "score": 0.7648,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8244,7 +8246,7 @@
       "year": 2006,
       "rating": 6.42,
       "votes": 5223,
-      "score": 0.7606,
+      "score": 0.761,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8256,7 +8258,7 @@
       "year": 2003,
       "rating": 6.8,
       "votes": 1576,
-      "score": 0.7543,
+      "score": 0.7547,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8280,7 +8282,7 @@
       "year": 2003,
       "rating": 6.41,
       "votes": 3223,
-      "score": 0.7513,
+      "score": 0.7517,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8292,7 +8294,7 @@
       "year": 2022,
       "rating": 6.645,
       "votes": 2698,
-      "score": 0.7513,
+      "score": 0.7517,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8304,7 +8306,7 @@
       "year": 2010,
       "rating": 6.525,
       "votes": 2766,
-      "score": 0.7508,
+      "score": 0.7512,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8316,7 +8318,7 @@
       "year": 2005,
       "rating": 6.719,
       "votes": 1651,
-      "score": 0.7508,
+      "score": 0.7512,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8328,7 +8330,7 @@
       "year": 2024,
       "rating": 6.743,
       "votes": 2145,
-      "score": 0.7502,
+      "score": 0.7506,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8340,7 +8342,7 @@
       "year": 2009,
       "rating": 6.634,
       "votes": 1803,
-      "score": 0.7471,
+      "score": 0.7475,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8352,7 +8354,7 @@
       "year": 2003,
       "rating": 6.325,
       "votes": 3108,
-      "score": 0.7464,
+      "score": 0.7468,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8364,7 +8366,7 @@
       "year": 2009,
       "rating": 6.298,
       "votes": 3703,
-      "score": 0.7463,
+      "score": 0.7467,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8390,7 +8392,7 @@
       "year": 2021,
       "rating": 6.842,
       "votes": 1310,
-      "score": 0.7448,
+      "score": 0.7452,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8402,7 +8404,7 @@
       "year": 2009,
       "rating": 6.515,
       "votes": 2077,
-      "score": 0.7446,
+      "score": 0.745,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8414,7 +8416,7 @@
       "year": 2007,
       "rating": 6.176,
       "votes": 4347,
-      "score": 0.7445,
+      "score": 0.7449,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8438,7 +8440,7 @@
       "year": 2011,
       "rating": 6.274,
       "votes": 3442,
-      "score": 0.7429,
+      "score": 0.7433,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8450,7 +8452,7 @@
       "year": 2008,
       "rating": 6.18,
       "votes": 4021,
-      "score": 0.7427,
+      "score": 0.7431,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8462,7 +8464,7 @@
       "year": 2007,
       "rating": 6.75,
       "votes": 1010,
-      "score": 0.74,
+      "score": 0.7404,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8474,7 +8476,7 @@
       "year": 2018,
       "rating": 6.283,
       "votes": 3205,
-      "score": 0.739,
+      "score": 0.7394,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8498,7 +8500,7 @@
       "year": 2006,
       "rating": 6.0,
       "votes": 4213,
-      "score": 0.7357,
+      "score": 0.7361,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8510,7 +8512,7 @@
       "year": 2010,
       "rating": 6.7,
       "votes": 912,
-      "score": 0.7341,
+      "score": 0.7345,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8534,7 +8536,7 @@
       "year": 2007,
       "rating": 6.664,
       "votes": 842,
-      "score": 0.7317,
+      "score": 0.7321,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8546,7 +8548,7 @@
       "year": 2003,
       "rating": 6.2,
       "votes": 1896,
-      "score": 0.73,
+      "score": 0.7304,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8558,7 +8560,7 @@
       "year": 2006,
       "rating": 6.177,
       "votes": 2079,
-      "score": 0.7297,
+      "score": 0.7301,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8570,7 +8572,7 @@
       "year": 2010,
       "rating": 5.983,
       "votes": 3485,
-      "score": 0.7294,
+      "score": 0.7298,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8582,7 +8584,7 @@
       "year": 2012,
       "rating": 6.4,
       "votes": 1232,
-      "score": 0.7265,
+      "score": 0.7269,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8594,7 +8596,7 @@
       "year": 2013,
       "rating": 6.309,
       "votes": 1509,
-      "score": 0.7263,
+      "score": 0.7267,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8606,7 +8608,7 @@
       "year": 2007,
       "rating": 6.192,
       "votes": 1674,
-      "score": 0.7254,
+      "score": 0.7258,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8618,7 +8620,7 @@
       "year": 2007,
       "rating": 6.498,
       "votes": 863,
-      "score": 0.7249,
+      "score": 0.7253,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8630,7 +8632,7 @@
       "year": 2005,
       "rating": 6.235,
       "votes": 1371,
-      "score": 0.724,
+      "score": 0.7244,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8681,7 +8683,7 @@
       "year": 2018,
       "rating": 7.392,
       "votes": 16137,
-      "score": 0.8068,
+      "score": 0.8072,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -8691,7 +8693,7 @@
       "year": 2021,
       "rating": 7.419,
       "votes": 7908,
-      "score": 0.7925,
+      "score": 0.7929,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -8701,7 +8703,7 @@
       "year": 2023,
       "rating": 7.635,
       "votes": 3877,
-      "score": 0.7869,
+      "score": 0.7873,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -8711,7 +8713,7 @@
       "year": 2016,
       "rating": 7.012,
       "votes": 9198,
-      "score": 0.7775,
+      "score": 0.7779,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -8721,7 +8723,7 @@
       "year": 2024,
       "rating": 7.133,
       "votes": 7011,
-      "score": 0.7746,
+      "score": 0.775,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -8731,7 +8733,7 @@
       "year": 2020,
       "rating": 7.075,
       "votes": 6651,
-      "score": 0.7723,
+      "score": 0.7727,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -8741,7 +8743,7 @@
       "year": 2024,
       "rating": 7.2,
       "votes": 5201,
-      "score": 0.7716,
+      "score": 0.772,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -8761,7 +8763,7 @@
       "year": 2007,
       "rating": 6.965,
       "votes": 6307,
-      "score": 0.7709,
+      "score": 0.7713,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -8791,7 +8793,7 @@
       "year": 2012,
       "rating": 6.618,
       "votes": 13978,
-      "score": 0.768,
+      "score": 0.7684,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -8801,7 +8803,7 @@
       "year": 2007,
       "rating": 6.975,
       "votes": 4635,
-      "score": 0.7649,
+      "score": 0.7653,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -8809,9 +8811,9 @@
       "id": "tt34890576",
       "title": "Clayface",
       "year": 2026,
-      "rating": 7.718,
-      "votes": 1386,
-      "score": 0.765,
+      "rating": 7.713,
+      "votes": 1404,
+      "score": 0.7655,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -8821,7 +8823,7 @@
       "year": 2002,
       "rating": 6.738,
       "votes": 6774,
-      "score": 0.7633,
+      "score": 0.7637,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -8841,7 +8843,7 @@
       "year": 2022,
       "rating": 6.985,
       "votes": 5187,
-      "score": 0.7618,
+      "score": 0.7622,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -8871,7 +8873,7 @@
       "year": 2006,
       "rating": 6.976,
       "votes": 3373,
-      "score": 0.7585,
+      "score": 0.7589,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -8881,7 +8883,7 @@
       "year": 2026,
       "rating": 7.0,
       "votes": 4433,
-      "score": 0.7576,
+      "score": 0.758,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -8919,7 +8921,7 @@
       "year": 2022,
       "rating": 6.829,
       "votes": 5469,
-      "score": 0.7553,
+      "score": 0.7557,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -8929,7 +8931,7 @@
       "year": 2016,
       "rating": 7.26,
       "votes": 1771,
-      "score": 0.7536,
+      "score": 0.754,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -8949,7 +8951,7 @@
       "year": 2018,
       "rating": 6.458,
       "votes": 9925,
-      "score": 0.7509,
+      "score": 0.7513,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -8969,7 +8971,7 @@
       "year": 2017,
       "rating": 6.47,
       "votes": 8313,
-      "score": 0.7483,
+      "score": 0.7487,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -8979,7 +8981,7 @@
       "year": 2025,
       "rating": 6.98,
       "votes": 2913,
-      "score": 0.7479,
+      "score": 0.7483,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -9009,7 +9011,7 @@
       "year": 2018,
       "rating": 6.726,
       "votes": 3335,
-      "score": 0.7413,
+      "score": 0.7417,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -9029,7 +9031,7 @@
       "year": 2013,
       "rating": 6.243,
       "votes": 9213,
-      "score": 0.7407,
+      "score": 0.7411,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -9039,7 +9041,7 @@
       "year": 2017,
       "rating": 6.199,
       "votes": 9932,
-      "score": 0.7385,
+      "score": 0.7389,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -9049,7 +9051,7 @@
       "year": 2018,
       "rating": 6.24,
       "votes": 8580,
-      "score": 0.7371,
+      "score": 0.7375,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -9059,7 +9061,7 @@
       "year": 2024,
       "rating": 6.609,
       "votes": 3782,
-      "score": 0.7359,
+      "score": 0.7363,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -9069,7 +9071,7 @@
       "year": 2009,
       "rating": 6.605,
       "votes": 2864,
-      "score": 0.7358,
+      "score": 0.7362,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -9089,7 +9091,7 @@
       "year": 2025,
       "rating": 6.8,
       "votes": 2284,
-      "score": 0.7339,
+      "score": 0.7343,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -9139,7 +9141,7 @@
       "year": 2017,
       "rating": 6.355,
       "votes": 4397,
-      "score": 0.7295,
+      "score": 0.7299,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -9161,7 +9163,7 @@
       "year": 2004,
       "rating": 7.546,
       "votes": 9979,
-      "score": 0.8545,
+      "score": 0.8549,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -9190,7 +9192,7 @@
       "year": 2002,
       "rating": 7.241,
       "votes": 9247,
-      "score": 0.8386,
+      "score": 0.839,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -9204,7 +9206,7 @@
       "year": 2016,
       "rating": 7.745,
       "votes": 9082,
-      "score": 0.8335,
+      "score": 0.8339,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -9230,7 +9232,7 @@
       "year": 2009,
       "rating": 7.257,
       "votes": 13850,
-      "score": 0.8207,
+      "score": 0.8211,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -9257,7 +9259,7 @@
       "year": 2013,
       "rating": 6.9,
       "votes": 17485,
-      "score": 0.806,
+      "score": 0.8064,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -9267,9 +9269,9 @@
       "id": "tt35538033",
       "title": "Resident Evil",
       "year": 2026,
-      "rating": 7.493,
-      "votes": 3201,
-      "score": 0.7945,
+      "rating": 7.49,
+      "votes": 3217,
+      "score": 0.7948,
       "fit_evidence": [
         "zombie",
         "zombie apocalypse"
@@ -9282,7 +9284,7 @@
       "year": 2004,
       "rating": 7.098,
       "votes": 4903,
-      "score": 0.7933,
+      "score": 0.7937,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -9294,7 +9296,7 @@
       "year": 2019,
       "rating": 6.887,
       "votes": 6667,
-      "score": 0.7835,
+      "score": 0.7839,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -9306,7 +9308,7 @@
       "year": 2020,
       "rating": 7.183,
       "votes": 2181,
-      "score": 0.7732,
+      "score": 0.7736,
       "fit_evidence": [
         "zombie",
         "zombie apocalypse"
@@ -9319,7 +9321,7 @@
       "year": 2007,
       "rating": 6.589,
       "votes": 6111,
-      "score": 0.7718,
+      "score": 0.7722,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -9331,7 +9333,7 @@
       "year": 2013,
       "rating": 6.477,
       "votes": 6624,
-      "score": 0.7655,
+      "score": 0.7659,
       "fit_evidence": [
         "zombie",
         "zombie apocalypse"
@@ -9356,7 +9358,7 @@
       "year": 2026,
       "rating": 7.064,
       "votes": 2054,
-      "score": 0.7637,
+      "score": 0.7641,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -9381,7 +9383,7 @@
       "year": 2016,
       "rating": 7.474,
       "votes": 550,
-      "score": 0.7518,
+      "score": 0.7522,
       "fit_evidence": [
         "zombie",
         "zombie apocalypse"
@@ -9394,7 +9396,7 @@
       "year": 2025,
       "rating": 6.589,
       "votes": 3277,
-      "score": 0.7515,
+      "score": 0.7519,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -9418,7 +9420,7 @@
       "year": 2015,
       "rating": 6.599,
       "votes": 2273,
-      "score": 0.7482,
+      "score": 0.7486,
       "fit_evidence": [
         "zombie",
         "zombie apocalypse"
@@ -9445,7 +9447,7 @@
       "year": 2024,
       "rating": 6.74,
       "votes": 1408,
-      "score": 0.7405,
+      "score": 0.7409,
       "fit_evidence": [
         "zombie",
         "zombie apocalypse"
@@ -9458,7 +9460,7 @@
       "year": 2021,
       "rating": 6.171,
       "votes": 4689,
-      "score": 0.7402,
+      "score": 0.7406,
       "fit_evidence": [
         "zombie",
         "zombie apocalypse"
@@ -9471,7 +9473,7 @@
       "year": 2005,
       "rating": 6.277,
       "votes": 1965,
-      "score": 0.7337,
+      "score": 0.7341,
       "fit_evidence": [
         "zombie",
         "zombie apocalypse",
@@ -9485,7 +9487,7 @@
       "year": 2016,
       "rating": 6.168,
       "votes": 2420,
-      "score": 0.7284,
+      "score": 0.7288,
       "fit_evidence": [
         "zombie",
         "zombies"
@@ -9498,7 +9500,7 @@
       "year": 2017,
       "rating": 7.602,
       "votes": 1107,
-      "score": 0.7273,
+      "score": 0.7277,
       "fit_evidence": [
         "zombie",
         "zombies"
@@ -9525,7 +9527,7 @@
       "year": 2007,
       "rating": 7.236,
       "votes": 5196,
-      "score": 0.7222,
+      "score": 0.7226,
       "fit_evidence": [
         "zombie"
       ],
@@ -9539,7 +9541,7 @@
       "year": 2009,
       "rating": 6.5,
       "votes": 772,
-      "score": 0.7216,
+      "score": 0.722,
       "fit_evidence": [
         "zombie",
         "zombies",
@@ -9553,7 +9555,7 @@
       "year": 2019,
       "rating": 6.495,
       "votes": 795,
-      "score": 0.718,
+      "score": 0.7184,
       "fit_evidence": [
         "zombie",
         "zombies",
@@ -9567,7 +9569,7 @@
       "year": 2015,
       "rating": 6.34,
       "votes": 899,
-      "score": 0.7155,
+      "score": 0.7159,
       "fit_evidence": [
         "zombie",
         "zombie apocalypse"
@@ -9580,7 +9582,7 @@
       "year": 2023,
       "rating": 6.518,
       "votes": 655,
-      "score": 0.7128,
+      "score": 0.7132,
       "fit_evidence": [
         "zombie",
         "zombie apocalypse"
@@ -9593,7 +9595,7 @@
       "year": 2022,
       "rating": 6.643,
       "votes": 505,
-      "score": 0.712,
+      "score": 0.7124,
       "fit_evidence": [
         "zombie",
         "zombies",
@@ -9633,7 +9635,7 @@
       "year": 2026,
       "rating": 8.122,
       "votes": 1758,
-      "score": 0.7082,
+      "score": 0.7086,
       "fit_evidence": [
         "zombie"
       ],
@@ -9660,7 +9662,7 @@
       "year": 2002,
       "rating": 6.685,
       "votes": 7443,
-      "score": 0.7066,
+      "score": 0.707,
       "fit_evidence": [
         "zombie",
         "zombies"
@@ -9673,7 +9675,7 @@
       "year": 2018,
       "rating": 6.04,
       "votes": 865,
-      "score": 0.7,
+      "score": 0.7004,
       "fit_evidence": [
         "zombie",
         "zombie apocalypse",
@@ -9714,7 +9716,7 @@
       "year": 2014,
       "rating": 6.065,
       "votes": 553,
-      "score": 0.6931,
+      "score": 0.6935,
       "fit_evidence": [
         "zombie",
         "zombie apocalypse"
@@ -9727,7 +9729,7 @@
       "year": 2010,
       "rating": 6.0,
       "votes": 546,
-      "score": 0.6917,
+      "score": 0.6921,
       "fit_evidence": [
         "zombie",
         "zombie apocalypse"
@@ -9740,7 +9742,7 @@
       "year": 2019,
       "rating": 6.733,
       "votes": 204,
-      "score": 0.6912,
+      "score": 0.6916,
       "fit_evidence": [
         "zombie",
         "zombie apocalypse"
@@ -9753,7 +9755,7 @@
       "year": 2011,
       "rating": 6.259,
       "votes": 323,
-      "score": 0.6898,
+      "score": 0.6902,
       "fit_evidence": [
         "zombie",
         "zombies",
@@ -9767,7 +9769,7 @@
       "year": 2018,
       "rating": 6.0,
       "votes": 473,
-      "score": 0.6854,
+      "score": 0.6858,
       "fit_evidence": [
         "zombie",
         "zombie apocalypse"
@@ -9780,7 +9782,7 @@
       "year": 2012,
       "rating": 6.133,
       "votes": 331,
-      "score": 0.6852,
+      "score": 0.6856,
       "fit_evidence": [
         "zombie",
         "zombie apocalypse"
@@ -9809,7 +9811,7 @@
       "year": 2004,
       "rating": 6.379,
       "votes": 5133,
-      "score": 0.6831,
+      "score": 0.6835,
       "fit_evidence": [
         "zombie",
         "zombies"
@@ -9886,7 +9888,7 @@
       "year": 2017,
       "rating": 7.626,
       "votes": 19898,
-      "score": 0.843,
+      "score": 0.8434,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-14",
@@ -9925,7 +9927,7 @@
       "year": 2004,
       "rating": 7.429,
       "votes": 10642,
-      "score": 0.802,
+      "score": 0.8024,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-31"
@@ -9937,7 +9939,7 @@
       "year": 2010,
       "rating": 7.686,
       "votes": 16253,
-      "score": 0.7968,
+      "score": 0.7972,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -9947,7 +9949,7 @@
       "year": 2018,
       "rating": 7.296,
       "votes": 9265,
-      "score": 0.7869,
+      "score": 0.7873,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-5"
@@ -9969,7 +9971,7 @@
       "year": 2017,
       "rating": 7.338,
       "votes": 18988,
-      "score": 0.7798,
+      "score": 0.7802,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -9991,7 +9993,7 @@
       "year": 2007,
       "rating": 7.236,
       "votes": 5196,
-      "score": 0.7762,
+      "score": 0.7766,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-35"
@@ -10025,7 +10027,7 @@
       "year": 2010,
       "rating": 7.805,
       "votes": 3302,
-      "score": 0.7687,
+      "score": 0.7691,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -10035,7 +10037,7 @@
       "year": 2022,
       "rating": 7.491,
       "votes": 6312,
-      "score": 0.7629,
+      "score": 0.7633,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -10055,7 +10057,7 @@
       "year": 2011,
       "rating": 7.479,
       "votes": 4863,
-      "score": 0.761,
+      "score": 0.7614,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -10065,7 +10067,7 @@
       "year": 2012,
       "rating": 6.874,
       "votes": 6428,
-      "score": 0.7609,
+      "score": 0.7613,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-40"
@@ -10077,7 +10079,7 @@
       "year": 2002,
       "rating": 6.712,
       "votes": 7068,
-      "score": 0.7589,
+      "score": 0.7593,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-36"
@@ -10089,7 +10091,7 @@
       "year": 2012,
       "rating": 6.676,
       "votes": 9090,
-      "score": 0.7583,
+      "score": 0.7587,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-12"
@@ -10101,7 +10103,7 @@
       "year": 2026,
       "rating": 7.748,
       "votes": 2962,
-      "score": 0.757,
+      "score": 0.7574,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -10111,7 +10113,7 @@
       "year": 2021,
       "rating": 7.311,
       "votes": 6870,
-      "score": 0.7562,
+      "score": 0.7566,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -10121,7 +10123,7 @@
       "year": 2019,
       "rating": 7.1,
       "votes": 8804,
-      "score": 0.7518,
+      "score": 0.7522,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -10141,7 +10143,7 @@
       "year": 2015,
       "rating": 6.579,
       "votes": 7369,
-      "score": 0.748,
+      "score": 0.7484,
       "fit_evidence": [],
       "fan_sources": [
         "general:https://www.reddit.com/r/horror/comments/ufqeyz"
@@ -10163,7 +10165,7 @@
       "year": 2016,
       "rating": 7.009,
       "votes": 8176,
-      "score": 0.7469,
+      "score": 0.7473,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -10173,7 +10175,7 @@
       "year": 2023,
       "rating": 7.225,
       "votes": 5357,
-      "score": 0.7459,
+      "score": 0.7463,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -10183,7 +10185,7 @@
       "year": 2002,
       "rating": 7.053,
       "votes": 5027,
-      "score": 0.7445,
+      "score": 0.7449,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -10193,7 +10195,7 @@
       "year": 2019,
       "rating": 6.931,
       "votes": 8541,
-      "score": 0.7428,
+      "score": 0.7432,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -10203,7 +10205,7 @@
       "year": 2025,
       "rating": 7.245,
       "votes": 4549,
-      "score": 0.7425,
+      "score": 0.7429,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -10213,7 +10215,7 @@
       "year": 2021,
       "rating": 7.244,
       "votes": 4200,
-      "score": 0.7424,
+      "score": 0.7428,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -10223,7 +10225,7 @@
       "year": 2017,
       "rating": 6.938,
       "votes": 7440,
-      "score": 0.7411,
+      "score": 0.7415,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -10253,7 +10255,7 @@
       "year": 2012,
       "rating": 6.618,
       "votes": 13978,
-      "score": 0.74,
+      "score": 0.7404,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -10273,7 +10275,7 @@
       "year": 2016,
       "rating": 7.401,
       "votes": 2300,
-      "score": 0.7384,
+      "score": 0.7388,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -10303,7 +10305,7 @@
       "year": 2018,
       "rating": 7.11,
       "votes": 3250,
-      "score": 0.7314,
+      "score": 0.7318,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -10313,7 +10315,7 @@
       "year": 2026,
       "rating": 7.0,
       "votes": 4433,
-      "score": 0.7296,
+      "score": 0.73,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -10323,7 +10325,7 @@
       "year": 2016,
       "rating": 6.855,
       "votes": 5080,
-      "score": 0.7294,
+      "score": 0.7298,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -10333,7 +10335,7 @@
       "year": 2004,
       "rating": 7.32,
       "votes": 1503,
-      "score": 0.7292,
+      "score": 0.7296,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -10353,7 +10355,7 @@
       "year": 2017,
       "rating": 7.277,
       "votes": 1958,
-      "score": 0.7283,
+      "score": 0.7287,
       "fit_evidence": [],
       "fan_sources": []
     }
@@ -10396,7 +10398,7 @@
       "year": 2010,
       "rating": 7.686,
       "votes": 16253,
-      "score": 0.8448,
+      "score": 0.8452,
       "fit_evidence": [
         "psychological horror",
         "psychological thriller",
@@ -10411,7 +10413,7 @@
       "year": 2017,
       "rating": 7.338,
       "votes": 18988,
-      "score": 0.8278,
+      "score": 0.8282,
       "fit_evidence": [
         "psychological horror",
         "psychological thriller"
@@ -10452,7 +10454,7 @@
       "year": 2002,
       "rating": 7.053,
       "votes": 5027,
-      "score": 0.7925,
+      "score": 0.7929,
       "fit_evidence": [
         "psychological horror",
         "psychological thriller"
@@ -10465,7 +10467,7 @@
       "year": 2017,
       "rating": 7.626,
       "votes": 19898,
-      "score": 0.789,
+      "score": 0.7894,
       "fit_evidence": [
         "psychological thriller"
       ],
@@ -10562,7 +10564,7 @@
       "year": 2024,
       "rating": 7.074,
       "votes": 2500,
-      "score": 0.7694,
+      "score": 0.7698,
       "fit_evidence": [
         "psychological horror",
         "paranoia"
@@ -10575,7 +10577,7 @@
       "year": 2003,
       "rating": 7.102,
       "votes": 1466,
-      "score": 0.7668,
+      "score": 0.7672,
       "fit_evidence": [
         "psychological horror",
         "psychological thriller",
@@ -10602,7 +10604,7 @@
       "year": 2022,
       "rating": 6.663,
       "votes": 4492,
-      "score": 0.763,
+      "score": 0.7634,
       "fit_evidence": [
         "psychological horror",
         "paranoia"
@@ -10615,7 +10617,7 @@
       "year": 2008,
       "rating": 6.552,
       "votes": 2424,
-      "score": 0.7501,
+      "score": 0.7505,
       "fit_evidence": [
         "psychological horror",
         "psychological thriller"
@@ -10628,7 +10630,7 @@
       "year": 2024,
       "rating": 6.515,
       "votes": 3151,
-      "score": 0.7475,
+      "score": 0.7479,
       "fit_evidence": [
         "psychological horror",
         "psychological terror"
@@ -10641,7 +10643,7 @@
       "year": 2024,
       "rating": 6.596,
       "votes": 2525,
-      "score": 0.7467,
+      "score": 0.7471,
       "fit_evidence": [
         "psychological horror",
         "hallucination",
@@ -10655,7 +10657,7 @@
       "year": 2016,
       "rating": 6.42,
       "votes": 3058,
-      "score": 0.7455,
+      "score": 0.7459,
       "fit_evidence": [
         "psychological thriller",
         "paranoia"
@@ -10668,7 +10670,7 @@
       "year": 2026,
       "rating": 8.128,
       "votes": 7178,
-      "score": 0.7414,
+      "score": 0.7418,
       "fit_evidence": [
         "psychological horror"
       ],
@@ -10680,7 +10682,7 @@
       "year": 2007,
       "rating": 6.268,
       "votes": 2535,
-      "score": 0.7378,
+      "score": 0.7382,
       "fit_evidence": [
         "psychological horror",
         "psychological thriller"
@@ -10693,7 +10695,7 @@
       "year": 2022,
       "rating": 6.498,
       "votes": 1290,
-      "score": 0.7281,
+      "score": 0.7285,
       "fit_evidence": [
         "psychological thriller",
         "paranoia"
@@ -10706,7 +10708,7 @@
       "year": 2002,
       "rating": 6.229,
       "votes": 1357,
-      "score": 0.7247,
+      "score": 0.7251,
       "fit_evidence": [
         "paranoia",
         "hallucination"
@@ -10719,7 +10721,7 @@
       "year": 2017,
       "rating": 5.867,
       "votes": 2769,
-      "score": 0.7163,
+      "score": 0.7167,
       "fit_evidence": [
         "psychological horror",
         "paranoia"
@@ -10732,7 +10734,7 @@
       "year": 2019,
       "rating": 5.802,
       "votes": 2584,
-      "score": 0.711,
+      "score": 0.7114,
       "fit_evidence": [
         "psychological horror",
         "psychological thriller"
@@ -10757,7 +10759,7 @@
       "year": 2007,
       "rating": 6.1,
       "votes": 665,
-      "score": 0.7014,
+      "score": 0.7018,
       "fit_evidence": [
         "paranoia",
         "psychosis"
@@ -10770,7 +10772,7 @@
       "year": 2025,
       "rating": 6.081,
       "votes": 876,
-      "score": 0.6993,
+      "score": 0.6997,
       "fit_evidence": [
         "psychological horror",
         "psychological thriller"
@@ -10798,7 +10800,7 @@
       "year": 2015,
       "rating": 6.579,
       "votes": 7369,
-      "score": 0.694,
+      "score": 0.6944,
       "fit_evidence": [
         "psychological horror"
       ],
@@ -10810,9 +10812,9 @@
       "id": "tt9213874",
       "title": "Breeder",
       "year": 2026,
-      "rating": 6.997,
-      "votes": 191,
-      "score": 0.695,
+      "rating": 6.961,
+      "votes": 194,
+      "score": 0.6948,
       "fit_evidence": [
         "psychological horror",
         "psychological thriller"
@@ -10838,7 +10840,7 @@
       "year": 2019,
       "rating": 6.931,
       "votes": 8541,
-      "score": 0.6888,
+      "score": 0.6892,
       "fit_evidence": [
         "psychological thriller"
       ],
@@ -10850,7 +10852,7 @@
       "year": 2025,
       "rating": 7.245,
       "votes": 4549,
-      "score": 0.6885,
+      "score": 0.6889,
       "fit_evidence": [
         "psychological horror"
       ],
@@ -10862,7 +10864,7 @@
       "year": 2021,
       "rating": 7.244,
       "votes": 4200,
-      "score": 0.6884,
+      "score": 0.6888,
       "fit_evidence": [
         "psychological horror"
       ],
@@ -10874,7 +10876,7 @@
       "year": 2016,
       "rating": 6.258,
       "votes": 262,
-      "score": 0.6827,
+      "score": 0.6831,
       "fit_evidence": [
         "psychological horror",
         "paranoia",
@@ -10888,7 +10890,7 @@
       "year": 2022,
       "rating": 6.374,
       "votes": 235,
-      "score": 0.6816,
+      "score": 0.682,
       "fit_evidence": [
         "psychological horror",
         "psychological thriller"
@@ -10901,7 +10903,7 @@
       "year": 2015,
       "rating": 5.777,
       "votes": 573,
-      "score": 0.6812,
+      "score": 0.6816,
       "fit_evidence": [
         "psychological horror",
         "psychological thriller"
@@ -10914,7 +10916,7 @@
       "year": 2020,
       "rating": 7.186,
       "votes": 3069,
-      "score": 0.679,
+      "score": 0.6794,
       "fit_evidence": [
         "psychological horror"
       ],
@@ -10926,7 +10928,7 @@
       "year": 2026,
       "rating": 7.0,
       "votes": 4433,
-      "score": 0.6756,
+      "score": 0.676,
       "fit_evidence": [
         "psychological horror"
       ],
@@ -10938,7 +10940,7 @@
       "year": 2025,
       "rating": 7.306,
       "votes": 2173,
-      "score": 0.675,
+      "score": 0.6754,
       "fit_evidence": [
         "gaslighting"
       ],
@@ -10974,7 +10976,7 @@
       "year": 2024,
       "rating": 6.357,
       "votes": 164,
-      "score": 0.6708,
+      "score": 0.6712,
       "fit_evidence": [
         "psychological horror",
         "psychological thriller"
@@ -10987,7 +10989,7 @@
       "year": 2020,
       "rating": 6.46,
       "votes": 138,
-      "score": 0.6708,
+      "score": 0.6712,
       "fit_evidence": [
         "psychological horror",
         "psychological thriller"
@@ -11000,7 +11002,7 @@
       "year": 2025,
       "rating": 6.171,
       "votes": 199,
-      "score": 0.6693,
+      "score": 0.6697,
       "fit_evidence": [
         "psychological horror",
         "psychological thriller"
@@ -11013,7 +11015,7 @@
       "year": 2018,
       "rating": 6.458,
       "votes": 9925,
-      "score": 0.6689,
+      "score": 0.6693,
       "fit_evidence": [
         "psychological horror"
       ],
@@ -11027,7 +11029,7 @@
       "year": 2004,
       "rating": 7.546,
       "votes": 9979,
-      "score": 0.8345,
+      "score": 0.8349,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-30"
@@ -11051,7 +11053,7 @@
       "year": 2014,
       "rating": 7.546,
       "votes": 4245,
-      "score": 0.8121,
+      "score": 0.8125,
       "fit_evidence": [],
       "fan_sources": [
         "general:https://www.reddit.com/r/horror/comments/ufqeyz"
@@ -11075,7 +11077,7 @@
       "year": 2009,
       "rating": 7.257,
       "votes": 13850,
-      "score": 0.8007,
+      "score": 0.8011,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11085,7 +11087,7 @@
       "year": 2019,
       "rating": 7.088,
       "votes": 6164,
-      "score": 0.7957,
+      "score": 0.7961,
       "fit_evidence": [],
       "fan_sources": [
         "general:https://www.reddit.com/r/horror/comments/ufqeyz"
@@ -11155,7 +11157,7 @@
       "year": 2010,
       "rating": 7.408,
       "votes": 3449,
-      "score": 0.7784,
+      "score": 0.7788,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11165,7 +11167,7 @@
       "year": 2022,
       "rating": 7.175,
       "votes": 7079,
-      "score": 0.7777,
+      "score": 0.7781,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11185,7 +11187,7 @@
       "year": 2007,
       "rating": 6.995,
       "votes": 2239,
-      "score": 0.774,
+      "score": 0.7744,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-29"
@@ -11197,7 +11199,7 @@
       "year": 2019,
       "rating": 6.887,
       "votes": 6667,
-      "score": 0.7635,
+      "score": 0.7639,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11227,7 +11229,7 @@
       "year": 2026,
       "rating": 7.4,
       "votes": 1913,
-      "score": 0.758,
+      "score": 0.7584,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11237,7 +11239,7 @@
       "year": 2017,
       "rating": 7.602,
       "votes": 1107,
-      "score": 0.7573,
+      "score": 0.7577,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11265,7 +11267,7 @@
       "year": 2017,
       "rating": 6.656,
       "votes": 6852,
-      "score": 0.7535,
+      "score": 0.7539,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11305,7 +11307,7 @@
       "year": 2024,
       "rating": 6.9,
       "votes": 3538,
-      "score": 0.7487,
+      "score": 0.7491,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11315,7 +11317,7 @@
       "year": 2025,
       "rating": 7.334,
       "votes": 1440,
-      "score": 0.7484,
+      "score": 0.7488,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11335,7 +11337,7 @@
       "year": 2013,
       "rating": 6.477,
       "votes": 6624,
-      "score": 0.7455,
+      "score": 0.7459,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11345,7 +11347,7 @@
       "year": 2026,
       "rating": 6.976,
       "votes": 2666,
-      "score": 0.7454,
+      "score": 0.7458,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11353,8 +11355,8 @@
       "id": "tt0076162",
       "title": "House",
       "year": 1977,
-      "rating": 7.322,
-      "votes": 892,
+      "rating": 7.319,
+      "votes": 895,
       "score": 0.7451,
       "fit_evidence": [],
       "fan_sources": []
@@ -11378,7 +11380,7 @@
       "year": 2022,
       "rating": 6.937,
       "votes": 2053,
-      "score": 0.7392,
+      "score": 0.7396,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11428,7 +11430,7 @@
       "year": 2022,
       "rating": 6.701,
       "votes": 2378,
-      "score": 0.7312,
+      "score": 0.7316,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11438,7 +11440,7 @@
       "year": 2022,
       "rating": 7.0,
       "votes": 1208,
-      "score": 0.7298,
+      "score": 0.7302,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11458,7 +11460,7 @@
       "year": 2015,
       "rating": 6.599,
       "votes": 2273,
-      "score": 0.7282,
+      "score": 0.7286,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11468,7 +11470,7 @@
       "year": 2015,
       "rating": 6.319,
       "votes": 4175,
-      "score": 0.7275,
+      "score": 0.7279,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11488,7 +11490,7 @@
       "year": 2024,
       "rating": 6.64,
       "votes": 2360,
-      "score": 0.7273,
+      "score": 0.7277,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11498,7 +11500,7 @@
       "year": 2023,
       "rating": 7.5,
       "votes": 479,
-      "score": 0.7257,
+      "score": 0.7261,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11508,7 +11510,7 @@
       "year": 2006,
       "rating": 6.548,
       "votes": 1866,
-      "score": 0.725,
+      "score": 0.7254,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11528,7 +11530,7 @@
       "year": 2019,
       "rating": 6.32,
       "votes": 3831,
-      "score": 0.7241,
+      "score": 0.7245,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11538,7 +11540,7 @@
       "year": 2017,
       "rating": 6.632,
       "votes": 1764,
-      "score": 0.7234,
+      "score": 0.7238,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11548,7 +11550,7 @@
       "year": 2026,
       "rating": 6.845,
       "votes": 1306,
-      "score": 0.7229,
+      "score": 0.7233,
       "fit_evidence": [],
       "fan_sources": []
     }
@@ -11570,7 +11572,7 @@
       "year": 2009,
       "rating": 7.953,
       "votes": 9933,
-      "score": 0.8485,
+      "score": 0.8489,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11580,7 +11582,7 @@
       "year": 2012,
       "rating": 6.976,
       "votes": 9594,
-      "score": 0.7982,
+      "score": 0.7986,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11620,7 +11622,7 @@
       "year": 2012,
       "rating": 7.014,
       "votes": 3815,
-      "score": 0.7806,
+      "score": 0.781,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11630,7 +11632,7 @@
       "year": 2012,
       "rating": 7.064,
       "votes": 2972,
-      "score": 0.7776,
+      "score": 0.778,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11640,7 +11642,7 @@
       "year": 2006,
       "rating": 6.747,
       "votes": 4640,
-      "score": 0.7742,
+      "score": 0.7746,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11650,7 +11652,7 @@
       "year": 2024,
       "rating": 6.9,
       "votes": 3538,
-      "score": 0.7687,
+      "score": 0.7691,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11680,7 +11682,7 @@
       "year": 2015,
       "rating": 6.8,
       "votes": 6408,
-      "score": 0.756,
+      "score": 0.7564,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11700,7 +11702,7 @@
       "year": 2010,
       "rating": 7.719,
       "votes": 361,
-      "score": 0.7501,
+      "score": 0.7505,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11710,7 +11712,7 @@
       "year": 2019,
       "rating": 6.611,
       "votes": 2586,
-      "score": 0.7499,
+      "score": 0.7503,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11720,7 +11722,7 @@
       "year": 2015,
       "rating": 6.319,
       "votes": 4175,
-      "score": 0.7475,
+      "score": 0.7479,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11730,7 +11732,7 @@
       "year": 2019,
       "rating": 7.0,
       "votes": 980,
-      "score": 0.7458,
+      "score": 0.7462,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11750,7 +11752,7 @@
       "year": 2020,
       "rating": 6.328,
       "votes": 3119,
-      "score": 0.7398,
+      "score": 0.7402,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11770,7 +11772,7 @@
       "year": 2019,
       "rating": 7.8,
       "votes": 269,
-      "score": 0.7383,
+      "score": 0.7387,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11780,7 +11782,7 @@
       "year": 2008,
       "rating": 7.589,
       "votes": 291,
-      "score": 0.738,
+      "score": 0.7384,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11790,7 +11792,7 @@
       "year": 2018,
       "rating": 6.84,
       "votes": 4920,
-      "score": 0.7352,
+      "score": 0.7356,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11798,8 +11800,8 @@
       "id": "tt0192255",
       "title": "The Little Vampire",
       "year": 2000,
-      "rating": 6.991,
-      "votes": 504,
+      "rating": 6.989,
+      "votes": 505,
       "score": 0.7349,
       "fit_evidence": [],
       "fan_sources": []
@@ -11820,7 +11822,7 @@
       "year": 2022,
       "rating": 7.026,
       "votes": 3196,
-      "score": 0.7334,
+      "score": 0.7338,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11830,7 +11832,7 @@
       "year": 2018,
       "rating": 6.248,
       "votes": 2427,
-      "score": 0.7315,
+      "score": 0.7319,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11840,7 +11842,7 @@
       "year": 2003,
       "rating": 7.119,
       "votes": 374,
-      "score": 0.7305,
+      "score": 0.7309,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11850,7 +11852,7 @@
       "year": 2018,
       "rating": 7.93,
       "votes": 186,
-      "score": 0.7277,
+      "score": 0.7281,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11860,7 +11862,7 @@
       "year": 2017,
       "rating": 7.748,
       "votes": 210,
-      "score": 0.7272,
+      "score": 0.7276,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11870,7 +11872,7 @@
       "year": 2013,
       "rating": 7.5,
       "votes": 251,
-      "score": 0.7272,
+      "score": 0.7276,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11880,7 +11882,7 @@
       "year": 2012,
       "rating": 7.609,
       "votes": 224,
-      "score": 0.7271,
+      "score": 0.7275,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11890,7 +11892,7 @@
       "year": 2020,
       "rating": 7.7,
       "votes": 269,
-      "score": 0.7263,
+      "score": 0.7267,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11900,7 +11902,7 @@
       "year": 2014,
       "rating": 7.5,
       "votes": 229,
-      "score": 0.7234,
+      "score": 0.7238,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11910,7 +11912,7 @@
       "year": 2018,
       "rating": 6.087,
       "votes": 1710,
-      "score": 0.7165,
+      "score": 0.7169,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11920,7 +11922,7 @@
       "year": 2003,
       "rating": 5.685,
       "votes": 2241,
-      "score": 0.7089,
+      "score": 0.7093,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11930,7 +11932,7 @@
       "year": 2022,
       "rating": 6.7,
       "votes": 312,
-      "score": 0.7013,
+      "score": 0.7017,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11940,7 +11942,7 @@
       "year": 2006,
       "rating": 6.622,
       "votes": 649,
-      "score": 0.6999,
+      "score": 0.7003,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11950,7 +11952,7 @@
       "year": 2022,
       "rating": 6.896,
       "votes": 227,
-      "score": 0.6989,
+      "score": 0.6993,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11960,7 +11962,7 @@
       "year": 2010,
       "rating": 6.455,
       "votes": 320,
-      "score": 0.6975,
+      "score": 0.6979,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -11980,7 +11982,7 @@
       "year": 2015,
       "rating": 7.5,
       "votes": 210,
-      "score": 0.6956,
+      "score": 0.696,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -12010,7 +12012,7 @@
       "year": 2007,
       "rating": 6.672,
       "votes": 378,
-      "score": 0.6875,
+      "score": 0.6879,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -12020,7 +12022,7 @@
       "year": 2005,
       "rating": 6.749,
       "votes": 577,
-      "score": 0.6868,
+      "score": 0.6872,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -12040,7 +12042,7 @@
       "year": 2017,
       "rating": 5.996,
       "votes": 388,
-      "score": 0.6814,
+      "score": 0.6818,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -12050,7 +12052,7 @@
       "year": 2017,
       "rating": 6.097,
       "votes": 175,
-      "score": 0.6671,
+      "score": 0.6675,
       "fit_evidence": [],
       "fan_sources": []
     }
