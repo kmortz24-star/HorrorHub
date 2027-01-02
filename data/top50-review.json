@@ -4,19 +4,9 @@
       "id": "tt10946316",
       "title": "The Institute",
       "year": 2025,
-      "rating": 7.461,
-      "votes": 244,
-      "score": 0.7204,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt27808561",
-      "title": "The Designer",
-      "year": 2026,
-      "rating": 6.8,
-      "votes": 9,
-      "score": 0.6008,
+      "rating": 7.463,
+      "votes": 245,
+      "score": 0.7206,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -24,9 +14,9 @@
       "id": "tt34374553",
       "title": "Victorian Psycho",
       "year": 2026,
-      "rating": 6.232,
-      "votes": 69,
-      "score": 0.6447,
+      "rating": 6.151,
+      "votes": 73,
+      "score": 0.6444,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -74,9 +64,19 @@
       "id": "tt34890576",
       "title": "Clayface",
       "year": 2026,
-      "rating": 7.713,
-      "votes": 1404,
-      "score": 0.7855,
+      "rating": 7.711,
+      "votes": 1423,
+      "score": 0.7857,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt27808561",
+      "title": "The Designer",
+      "year": 2026,
+      "rating": 6.6,
+      "votes": 10,
+      "score": 0.6023,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -104,9 +104,9 @@
       "id": "tt23148340",
       "title": "Crystal Lake",
       "year": 2026,
-      "rating": 8.436,
-      "votes": 442,
-      "score": 0.7805,
+      "rating": 8.437,
+      "votes": 443,
+      "score": 0.7806,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -114,9 +114,9 @@
       "id": "tt36458668",
       "title": "Dead-End Job",
       "year": 2026,
-      "rating": 7.576,
-      "votes": 170,
-      "score": 0.7097,
+      "rating": 7.57,
+      "votes": 172,
+      "score": 0.71,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -124,9 +124,9 @@
       "id": "tt35538033",
       "title": "Resident Evil",
       "year": 2026,
-      "rating": 7.49,
-      "votes": 3217,
-      "score": 0.7948,
+      "rating": 7.489,
+      "votes": 3235,
+      "score": 0.7949,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -134,19 +134,9 @@
       "id": "tt9213874",
       "title": "Breeder",
       "year": 2026,
-      "rating": 6.961,
-      "votes": 194,
-      "score": 0.6948,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt37522541",
-      "title": "Apocalypse Z: New World",
-      "year": 2026,
-      "rating": 6.129,
-      "votes": 311,
-      "score": 0.6784,
+      "rating": 6.949,
+      "votes": 197,
+      "score": 0.6949,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -154,9 +144,9 @@
       "id": "tt11540908",
       "title": "Carrie",
       "year": 2026,
-      "rating": 8.211,
-      "votes": 696,
-      "score": 0.7875,
+      "rating": 8.21,
+      "votes": 701,
+      "score": 0.7877,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -164,9 +154,9 @@
       "id": "tt18546730",
       "title": "The Walking Dead: Dead City",
       "year": 2023,
-      "rating": 7.9,
-      "votes": 840,
-      "score": 0.7809,
+      "rating": 7.873,
+      "votes": 841,
+      "score": 0.7797,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -184,9 +174,9 @@
       "id": "tt40210362",
       "title": "The Last Temptation of Becky",
       "year": 2026,
-      "rating": 6.522,
-      "votes": 46,
-      "score": 0.6392,
+      "rating": 6.404,
+      "votes": 47,
+      "score": 0.6379,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -194,9 +184,9 @@
       "id": "tt36586020",
       "title": "Other Mommy",
       "year": 2026,
-      "rating": 6.593,
-      "votes": 847,
-      "score": 0.7215,
+      "rating": 6.591,
+      "votes": 853,
+      "score": 0.7216,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -204,9 +194,19 @@
       "id": "tt42192423",
       "title": "You Can't Leave",
       "year": 2026,
-      "rating": 6.8,
-      "votes": 12,
-      "score": 0.6074,
+      "rating": 6.615,
+      "votes": 13,
+      "score": 0.6082,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt27733119",
+      "title": "DreamQuil",
+      "year": 2026,
+      "rating": 6.0,
+      "votes": 25,
+      "score": 0.6179,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -231,42 +231,12 @@
       "fan_sources": []
     },
     {
-      "id": "tt27733119",
-      "title": "DreamQuil",
-      "year": 2026,
-      "rating": 6.043,
-      "votes": 23,
-      "score": 0.6166,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt14541160",
-      "title": "Devour",
-      "year": 2026,
-      "rating": 6.333,
-      "votes": 18,
-      "score": 0.6262,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
       "id": "tt46665146",
       "title": "Fresh Meat",
       "year": 2026,
       "rating": 6.688,
       "votes": 8,
       "score": 0.5979,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt43739386",
-      "title": "V/H/S/MIXTAPE",
-      "year": 2026,
-      "rating": 4.769,
-      "votes": 54,
-      "score": 0.6129,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -281,22 +251,22 @@
       "fan_sources": []
     },
     {
-      "id": "tt38984184",
-      "title": "418",
-      "year": 2026,
-      "rating": 6.0,
-      "votes": 14,
-      "score": 0.6061,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
       "id": "tt44071505",
       "title": "Ebenezer Scrooge: A Christmas Carol Horror",
       "year": 2026,
       "rating": 5.6,
       "votes": 5,
       "score": 0.586,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt38984184",
+      "title": "418",
+      "year": 2026,
+      "rating": 6.0,
+      "votes": 14,
+      "score": 0.6061,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -315,8 +285,8 @@
       "title": "Christmas at the Kringles",
       "year": 2026,
       "rating": 5.0,
-      "votes": 14,
-      "score": 0.6,
+      "votes": 15,
+      "score": 0.601,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -324,9 +294,9 @@
       "id": "tt32358390",
       "title": "The Cycle",
       "year": 2026,
-      "rating": 6.707,
-      "votes": 239,
-      "score": 0.6926,
+      "rating": 6.72,
+      "votes": 250,
+      "score": 0.6944,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -334,19 +304,19 @@
       "id": "tt32393988",
       "title": "Insidious: Out of the Further",
       "year": 2026,
-      "rating": 7.574,
-      "votes": 1222,
-      "score": 0.7754,
+      "rating": 7.571,
+      "votes": 1232,
+      "score": 0.7755,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt40902212",
-      "title": "R.L. Stine's Pumpkinhead 2",
+      "id": "tt37522541",
+      "title": "Apocalypse Z: New World",
       "year": 2026,
-      "rating": 5.833,
-      "votes": 12,
-      "score": 0.6022,
+      "rating": 6.121,
+      "votes": 313,
+      "score": 0.6782,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -354,8 +324,8 @@
       "id": "tt31170389",
       "title": "Evil Dead Burn",
       "year": 2026,
-      "rating": 7.492,
-      "votes": 2085,
+      "rating": 7.491,
+      "votes": 2092,
       "score": 0.7849,
       "fit_evidence": [],
       "fan_sources": []
@@ -364,9 +334,9 @@
       "id": "tt10377864",
       "title": "Beware Boiúna",
       "year": 2026,
-      "rating": 6.265,
-      "votes": 117,
-      "score": 0.6589,
+      "rating": 6.358,
+      "votes": 120,
+      "score": 0.6621,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -377,16 +347,6 @@
       "rating": 4.9,
       "votes": 5,
       "score": 0.5843,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt30671809",
-      "title": "Bunker Heights",
-      "year": 2026,
-      "rating": 7.667,
-      "votes": 6,
-      "score": 0.5948,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -411,6 +371,16 @@
       "fan_sources": []
     },
     {
+      "id": "tt30671809",
+      "title": "Bunker Heights",
+      "year": 2026,
+      "rating": 7.667,
+      "votes": 6,
+      "score": 0.5948,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
       "id": "tt32329539",
       "title": "Crawlers",
       "year": 2026,
@@ -421,32 +391,22 @@
       "fan_sources": []
     },
     {
+      "id": "tt32268156",
+      "title": "The Last House",
+      "year": 2026,
+      "rating": 6.704,
+      "votes": 1681,
+      "score": 0.7425,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
       "id": "tt32654916",
       "title": "Soulm8te",
       "year": 2026,
       "rating": 7.337,
-      "votes": 647,
-      "score": 0.7472,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt32268156",
-      "title": "The Last House",
-      "year": 2026,
-      "rating": 6.7,
-      "votes": 1678,
-      "score": 0.7423,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt32544507",
-      "title": "The Creep Tapes",
-      "year": 2024,
-      "rating": 6.346,
-      "votes": 52,
-      "score": 0.6404,
+      "votes": 649,
+      "score": 0.7473,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -454,9 +414,19 @@
       "id": "tt37281055",
       "title": "Buddy",
       "year": 2026,
-      "rating": 6.63,
-      "votes": 414,
-      "score": 0.7051,
+      "rating": 6.628,
+      "votes": 417,
+      "score": 0.7052,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt32544507",
+      "title": "The Creep Tapes",
+      "year": 2024,
+      "rating": 6.283,
+      "votes": 53,
+      "score": 0.6398,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -471,6 +441,26 @@
       "fan_sources": []
     },
     {
+      "id": "tt33253206",
+      "title": "The Last Kiss",
+      "year": 2026,
+      "rating": 6.295,
+      "votes": 39,
+      "score": 0.6316,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt35298123",
+      "title": "Teenage Sex and Death at Camp Miasma",
+      "year": 2026,
+      "rating": 6.208,
+      "votes": 503,
+      "score": 0.6926,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
       "id": "tt43640339",
       "title": "Resident Dead",
       "year": 2026,
@@ -481,74 +471,345 @@
       "fan_sources": []
     },
     {
-      "id": "tt35298123",
-      "title": "Teenage Sex and Death at Camp Miasma",
+      "id": "tt30834999",
+      "title": "Family",
       "year": 2026,
-      "rating": 6.211,
-      "votes": 498,
-      "score": 0.6925,
+      "rating": 6.058,
+      "votes": 26,
+      "score": 0.6194,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt33253206",
-      "title": "The Last Kiss",
+      "id": "tt29870331",
+      "title": "Appofeniacs",
       "year": 2026,
-      "rating": 6.303,
-      "votes": 38,
-      "score": 0.631,
+      "rating": 6.0,
+      "votes": 20,
+      "score": 0.6133,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt14538056",
+      "title": "The Night Driver",
+      "year": 2026,
+      "rating": 7.266,
+      "votes": 32,
+      "score": 0.6385,
       "fit_evidence": [],
       "fan_sources": []
     }
   ],
   "daily-shuffle": [
     {
-      "id": "tt0368410",
-      "title": "The Infernal Rapist",
-      "year": 1988,
-      "rating": 5.1,
-      "votes": 15,
-      "score": 0.6112,
+      "id": "tt0102690",
+      "title": "Popcorn",
+      "year": 1991,
+      "rating": 5.8,
+      "votes": 175,
+      "score": 0.664,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt11245972",
-      "title": "Scream",
-      "year": 2022,
-      "rating": 6.7,
-      "votes": 4176,
-      "score": 0.7637,
+      "id": "tt8119752",
+      "title": "Gonjiam: Haunted Asylum",
+      "year": 2018,
+      "rating": 7.284,
+      "votes": 1110,
+      "score": 0.7627,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt1560220",
-      "title": "Zombieland: Double Tap",
-      "year": 2019,
-      "rating": 6.887,
-      "votes": 6667,
-      "score": 0.7839,
+      "id": "tt0071222",
+      "title": "Black Christmas",
+      "year": 1974,
+      "rating": 6.965,
+      "votes": 1052,
+      "score": 0.7532,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt10954984",
-      "title": "Nope",
-      "year": 2022,
-      "rating": 6.829,
-      "votes": 5469,
-      "score": 0.7757,
+      "id": "tt0069019",
+      "title": "Don't Torture a Duckling",
+      "year": 1972,
+      "rating": 7.31,
+      "votes": 451,
+      "score": 0.7448,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt0094761",
-      "title": "The Blob",
-      "year": 1988,
-      "rating": 6.879,
-      "votes": 1177,
-      "score": 0.752,
+      "id": "tt1259521",
+      "title": "The Cabin in the Woods",
+      "year": 2012,
+      "rating": 6.676,
+      "votes": 9090,
+      "score": 0.8067,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-12"
+      ]
+    },
+    {
+      "id": "tt0073195",
+      "title": "Jaws",
+      "year": 1975,
+      "rating": 7.7,
+      "votes": 12206,
+      "score": 0.8674,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-28"
+      ]
+    },
+    {
+      "id": "tt10620868",
+      "title": "#Alive",
+      "year": 2020,
+      "rating": 7.183,
+      "votes": 2181,
+      "score": 0.7736,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0120082",
+      "title": "Scream 2",
+      "year": 1997,
+      "rating": 6.5,
+      "votes": 5071,
+      "score": 0.7659,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt10548174",
+      "title": "28 Years Later",
+      "year": 2025,
+      "rating": 6.589,
+      "votes": 3277,
+      "score": 0.7519,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt31170389",
+      "title": "Evil Dead Burn",
+      "year": 2026,
+      "rating": 7.491,
+      "votes": 2092,
+      "score": 0.7849,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0050539",
+      "title": "The Incredible Shrinking Man",
+      "year": 1957,
+      "rating": 7.484,
+      "votes": 606,
+      "score": 0.7612,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt23289160",
+      "title": "Godzilla Minus One",
+      "year": 2023,
+      "rating": 7.635,
+      "votes": 3877,
+      "score": 0.8073,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0116365",
+      "title": "The Frighteners",
+      "year": 1996,
+      "rating": 7.0,
+      "votes": 1891,
+      "score": 0.7688,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt2900624",
+      "title": "All Hallows' Eve",
+      "year": 2013,
+      "rating": 5.679,
+      "votes": 691,
+      "score": 0.6819,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt1156398",
+      "title": "Zombieland",
+      "year": 2009,
+      "rating": 7.257,
+      "votes": 13850,
+      "score": 0.8211,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt3467412",
+      "title": "Extinction",
+      "year": 2015,
+      "rating": 6.34,
+      "votes": 899,
+      "score": 0.7159,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0309593",
+      "title": "Final Destination 2",
+      "year": 2003,
+      "rating": 6.331,
+      "votes": 5229,
+      "score": 0.7579,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt1312221",
+      "title": "Frankenstein",
+      "year": 2025,
+      "rating": 7.579,
+      "votes": 4252,
+      "score": 0.8058,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0120611",
+      "title": "Blade",
+      "year": 1998,
+      "rating": 6.864,
+      "votes": 7216,
+      "score": 0.7912,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0093177",
+      "title": "Hellraiser",
+      "year": 1987,
+      "rating": 6.888,
+      "votes": 3141,
+      "score": 0.7987,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-25"
+      ]
+    },
+    {
+      "id": "tt0026138",
+      "title": "Bride of Frankenstein",
+      "year": 1935,
+      "rating": 7.485,
+      "votes": 1190,
+      "score": 0.7802,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt11426232",
+      "title": "Totally Killer",
+      "year": 2023,
+      "rating": 6.764,
+      "votes": 1283,
+      "score": 0.7403,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0884328",
+      "title": "The Mist",
+      "year": 2007,
+      "rating": 6.965,
+      "votes": 6307,
+      "score": 0.7913,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt5052448",
+      "title": "Get Out",
+      "year": 2017,
+      "rating": 7.626,
+      "votes": 19898,
+      "score": 0.8914,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-14",
+        "general:https://www.reddit.com/r/horror/comments/ufqeyz"
+      ]
+    },
+    {
+      "id": "tt0055018",
+      "title": "The Innocents",
+      "year": 1961,
+      "rating": 7.47,
+      "votes": 722,
+      "score": 0.7658,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt2400463",
+      "title": "The Invitation",
+      "year": 2016,
+      "rating": 6.42,
+      "votes": 3058,
+      "score": 0.7459,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt1396484",
+      "title": "IT",
+      "year": 2017,
+      "rating": 7.2,
+      "votes": 21067,
+      "score": 0.8473,
+      "fit_evidence": [],
+      "fan_sources": [
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-24"
+      ]
+    },
+    {
+      "id": "tt0054167",
+      "title": "Peeping Tom",
+      "year": 1960,
+      "rating": 7.441,
+      "votes": 969,
+      "score": 0.7727,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt1448754",
+      "title": "Thanksgiving",
+      "year": 2023,
+      "rating": 6.45,
+      "votes": 1756,
+      "score": 0.7326,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt1245112",
+      "title": "[REC]²",
+      "year": 2009,
+      "rating": 6.631,
+      "votes": 2327,
+      "score": 0.753,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -563,296 +824,58 @@
       "fan_sources": []
     },
     {
-      "id": "tt0046876",
-      "title": "Creature from the Black Lagoon",
-      "year": 1954,
-      "rating": 6.81,
-      "votes": 923,
-      "score": 0.7429,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0057129",
-      "title": "The Haunting",
-      "year": 1963,
-      "rating": 7.099,
-      "votes": 770,
-      "score": 0.7512,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt1778304",
-      "title": "Paranormal Activity 3",
-      "year": 2011,
-      "rating": 5.921,
-      "votes": 2503,
-      "score": 0.7196,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt31728330",
-      "title": "They Will Kill You",
-      "year": 2026,
-      "rating": 6.845,
-      "votes": 1306,
-      "score": 0.7433,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt3713166",
-      "title": "Unfriended",
-      "year": 2014,
-      "rating": 5.557,
-      "votes": 3671,
-      "score": 0.7085,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0094332",
-      "title": "The Witches of Eastwick",
-      "year": 1987,
-      "rating": 6.533,
-      "votes": 1692,
-      "score": 0.7442,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0010323",
-      "title": "The Cabinet of Dr. Caligari",
-      "year": 1920,
-      "rating": 7.919,
-      "votes": 1887,
-      "score": 0.8124,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0082010",
-      "title": "An American Werewolf in London",
-      "year": 1981,
-      "rating": 7.394,
-      "votes": 2912,
-      "score": 0.8215,
+      "id": "tt0063522",
+      "title": "Rosemary's Baby",
+      "year": 1968,
+      "rating": 7.817,
+      "votes": 4658,
+      "score": 0.8526,
       "fit_evidence": [],
       "fan_sources": [
-        "general:https://www.reddit.com/r/horror/comments/ufqeyz"
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-21"
       ]
     },
     {
-      "id": "tt0381966",
-      "title": "Creep",
+      "id": "tt7349950",
+      "title": "IT Chapter Two",
+      "year": 2019,
+      "rating": 6.823,
+      "votes": 10103,
+      "score": 0.7893,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0049366",
+      "title": "Invasion of the Body Snatchers",
+      "year": 1956,
+      "rating": 7.448,
+      "votes": 1290,
+      "score": 0.7806,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0365748",
+      "title": "Shaun of the Dead",
       "year": 2004,
-      "rating": 6.009,
-      "votes": 888,
-      "score": 0.7052,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt7798634",
-      "title": "Ready or Not",
-      "year": 2019,
-      "rating": 7.088,
-      "votes": 6164,
-      "score": 0.8161,
+      "rating": 7.546,
+      "votes": 9979,
+      "score": 0.8549,
       "fit_evidence": [],
       "fan_sources": [
-        "general:https://www.reddit.com/r/horror/comments/ufqeyz"
+        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-30"
       ]
     },
     {
-      "id": "tt0012364",
-      "title": "The Phantom Carriage",
-      "year": 1921,
-      "rating": 7.739,
-      "votes": 394,
-      "score": 0.7576,
+      "id": "tt0963794",
+      "title": "The Ruins",
+      "year": 2008,
+      "rating": 5.981,
+      "votes": 1548,
+      "score": 0.7139,
       "fit_evidence": [],
       "fan_sources": []
-    },
-    {
-      "id": "tt13345606",
-      "title": "Evil Dead Rise",
-      "year": 2023,
-      "rating": 6.944,
-      "votes": 4192,
-      "score": 0.7753,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt1288558",
-      "title": "Evil Dead",
-      "year": 2013,
-      "rating": 6.676,
-      "votes": 5533,
-      "score": 0.796,
-      "fit_evidence": [],
-      "fan_sources": [
-        "general:https://www.reddit.com/r/horror/comments/ufqeyz"
-      ]
-    },
-    {
-      "id": "tt33978029",
-      "title": "Ready or Not: Here I Come",
-      "year": 2026,
-      "rating": 7.4,
-      "votes": 1913,
-      "score": 0.7784,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt3775202",
-      "title": "I Am a Hero",
-      "year": 2016,
-      "rating": 7.474,
-      "votes": 550,
-      "score": 0.7522,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt2561546",
-      "title": "The Town That Dreaded Sundown",
-      "year": 2014,
-      "rating": 5.858,
-      "votes": 579,
-      "score": 0.6857,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt5814060",
-      "title": "The Nun",
-      "year": 2018,
-      "rating": 5.907,
-      "votes": 7470,
-      "score": 0.7383,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0105665",
-      "title": "Twin Peaks: Fire Walk with Me",
-      "year": 1992,
-      "rating": 7.461,
-      "votes": 2455,
-      "score": 0.8208,
-      "fit_evidence": [],
-      "fan_sources": [
-        "general:https://www.reddit.com/r/horror/comments/ufqeyz"
-      ]
-    },
-    {
-      "id": "tt7390588",
-      "title": "Little Monsters",
-      "year": 2019,
-      "rating": 6.495,
-      "votes": 795,
-      "score": 0.7184,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0077402",
-      "title": "Dawn of the Dead",
-      "year": 1978,
-      "rating": 7.5,
-      "votes": 2463,
-      "score": 0.8228,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-38"
-      ]
-    },
-    {
-      "id": "tt0448134",
-      "title": "Sunshine",
-      "year": 2007,
-      "rating": 6.975,
-      "votes": 4635,
-      "score": 0.7853,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0094862",
-      "title": "Child's Play",
-      "year": 1988,
-      "rating": 6.788,
-      "votes": 3613,
-      "score": 0.7729,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0104070",
-      "title": "Death Becomes Her",
-      "year": 1992,
-      "rating": 6.8,
-      "votes": 3218,
-      "score": 0.771,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt1179891",
-      "title": "My Bloody Valentine",
-      "year": 2009,
-      "rating": 5.589,
-      "votes": 1392,
-      "score": 0.693,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt1001520",
-      "title": "The Last Voyage of the Demeter",
-      "year": 2023,
-      "rating": 6.709,
-      "votes": 2134,
-      "score": 0.7492,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0082782",
-      "title": "My Bloody Valentine",
-      "year": 1981,
-      "rating": 6.5,
-      "votes": 594,
-      "score": 0.7185,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0114608",
-      "title": "Tales from the Crypt: Demon Knight",
-      "year": 1995,
-      "rating": 6.852,
-      "votes": 613,
-      "score": 0.7344,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0074285",
-      "title": "Carrie",
-      "year": 1976,
-      "rating": 7.344,
-      "votes": 4691,
-      "score": 0.8296,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-34"
-      ]
     },
     {
       "id": "tt0118971",
@@ -865,156 +888,136 @@
       "fan_sources": []
     },
     {
-      "id": "tt22796890",
-      "title": "Hell House LLC Origins: The Carmichael Manor",
-      "year": 2023,
-      "rating": 6.538,
-      "votes": 276,
-      "score": 0.6918,
+      "id": "tt0089175",
+      "title": "Fright Night",
+      "year": 1985,
+      "rating": 7.059,
+      "votes": 1678,
+      "score": 0.7688,
       "fit_evidence": [],
       "fan_sources": []
     },
     {
-      "id": "tt7133754",
-      "title": "Killer Sofa",
-      "year": 2019,
-      "rating": 4.668,
-      "votes": 131,
-      "score": 0.6333,
-      "fit_evidence": [],
-      "fan_sources": [
-        "b:https://www.reddit.com/r/horror/comments/1lizdvj"
-      ]
-    },
-    {
-      "id": "tt0021884",
-      "title": "Frankenstein",
-      "year": 1931,
-      "rating": 7.46,
-      "votes": 1920,
-      "score": 0.791,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt15791034",
-      "title": "Barbarian",
-      "year": 2022,
-      "rating": 6.888,
-      "votes": 3840,
-      "score": 0.771,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt2494362",
-      "title": "Bone Tomahawk",
-      "year": 2015,
-      "rating": 6.893,
-      "votes": 2736,
-      "score": 0.7667,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0133751",
-      "title": "The Faculty",
-      "year": 1998,
-      "rating": 6.581,
-      "votes": 2468,
-      "score": 0.7547,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt1228987",
-      "title": "Let Me In",
-      "year": 2010,
-      "rating": 6.802,
-      "votes": 2330,
-      "score": 0.7608,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0094964",
-      "title": "Dead Ringers",
-      "year": 1988,
-      "rating": 7.128,
-      "votes": 1092,
-      "score": 0.7616,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0063759",
-      "title": "Hour of the Wolf",
-      "year": 1968,
-      "rating": 7.4,
-      "votes": 596,
-      "score": 0.7571,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0099052",
-      "title": "Arachnophobia",
-      "year": 1990,
-      "rating": 6.458,
-      "votes": 1620,
-      "score": 0.7397,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0053363",
-      "title": "The Tingler",
-      "year": 1959,
-      "rating": 6.379,
-      "votes": 214,
-      "score": 0.6878,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt18925334",
-      "title": "Pearl",
-      "year": 2022,
-      "rating": 7.22,
-      "votes": 2927,
-      "score": 0.7812,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0387564",
-      "title": "Saw",
-      "year": 2004,
-      "rating": 7.429,
-      "votes": 10642,
-      "score": 0.8504,
-      "fit_evidence": [],
-      "fan_sources": [
-        "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-31"
-      ]
-    },
-    {
-      "id": "tt32612507",
-      "title": "Lee Cronin's The Mummy",
-      "year": 2026,
-      "rating": 7.748,
-      "votes": 2962,
-      "score": 0.8054,
-      "fit_evidence": [],
-      "fan_sources": []
-    },
-    {
-      "id": "tt0022835",
-      "title": "Dr. Jekyll and Mr. Hyde",
-      "year": 1931,
+      "id": "tt0054443",
+      "title": "Village of the Damned",
+      "year": 1960,
       "rating": 7.2,
-      "votes": 355,
-      "score": 0.7328,
+      "votes": 540,
+      "score": 0.7457,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0063633",
+      "title": "The Cremator",
+      "year": 1969,
+      "rating": 7.761,
+      "votes": 293,
+      "score": 0.7474,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0870984",
+      "title": "Antichrist",
+      "year": 2009,
+      "rating": 6.6,
+      "votes": 3007,
+      "score": 0.757,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt32393988",
+      "title": "Insidious: Out of the Further",
+      "year": 2026,
+      "rating": 7.571,
+      "votes": 1232,
+      "score": 0.7755,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt15474916",
+      "title": "Smile",
+      "year": 2022,
+      "rating": 6.663,
+      "votes": 4492,
+      "score": 0.7634,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt33763941",
+      "title": "Passenger",
+      "year": 2026,
+      "rating": 7.186,
+      "votes": 1067,
+      "score": 0.754,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt3654796",
+      "title": "Creep 2",
+      "year": 2017,
+      "rating": 6.372,
+      "votes": 1006,
+      "score": 0.7191,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt1413314",
+      "title": "Doctor Who: The Waters of Mars",
+      "year": 2009,
+      "rating": 7.9,
+      "votes": 244,
+      "score": 0.7423,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt14966898",
+      "title": "Late Night with the Devil",
+      "year": 2024,
+      "rating": 7.063,
+      "votes": 2492,
+      "score": 0.7692,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0093624",
+      "title": "Night of the Demons",
+      "year": 1988,
+      "rating": 6.27,
+      "votes": 433,
+      "score": 0.7323,
+      "fit_evidence": [],
+      "fan_sources": [
+        "b-editorial:https://guides.justwatch.com/us/enjoyable-b-horror-movies",
+        "b-fan:https://www.reddit.com/r/horror/comments/1ksfqx3",
+        "b-fan:https://www.reddit.com/r/horror/comments/db7is3"
+      ]
+    },
+    {
+      "id": "tt1727776",
+      "title": "Scouts Guide to the Zombie Apocalypse",
+      "year": 2015,
+      "rating": 6.599,
+      "votes": 2273,
+      "score": 0.7486,
+      "fit_evidence": [],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0116367",
+      "title": "From Dusk Till Dawn",
+      "year": 1996,
+      "rating": 7.052,
+      "votes": 6923,
+      "score": 0.7996,
       "fit_evidence": [],
       "fan_sources": []
     }
@@ -1409,8 +1412,8 @@
       "id": "tt2321549",
       "title": "The Babadook",
       "year": 2014,
-      "rating": 6.537,
-      "votes": 6712,
+      "rating": 6.538,
+      "votes": 6722,
       "score": 0.7928,
       "fit_evidence": [],
       "fan_sources": [
@@ -1595,9 +1598,9 @@
       "id": "tt4574334",
       "title": "Stranger Things",
       "year": 2016,
-      "rating": 8.532,
-      "votes": 22414,
-      "score": 0.8913,
+      "rating": 8.531,
+      "votes": 22427,
+      "score": 0.8912,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1606,7 +1609,7 @@
       "title": "The Walking Dead",
       "year": 2010,
       "rating": 8.074,
-      "votes": 18510,
+      "votes": 18517,
       "score": 0.8671,
       "fit_evidence": [],
       "fan_sources": []
@@ -1616,7 +1619,7 @@
       "title": "The Vampire Diaries",
       "year": 2009,
       "rating": 8.292,
-      "votes": 9898,
+      "votes": 9900,
       "score": 0.8656,
       "fit_evidence": [],
       "fan_sources": []
@@ -1626,8 +1629,8 @@
       "title": "Supernatural",
       "year": 2005,
       "rating": 8.315,
-      "votes": 8922,
-      "score": 0.8661,
+      "votes": 8927,
+      "score": 0.8662,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1635,8 +1638,8 @@
       "id": "tt2632424",
       "title": "The Originals",
       "year": 2013,
-      "rating": 8.578,
-      "votes": 3720,
+      "rating": 8.579,
+      "votes": 3722,
       "score": 0.8563,
       "fit_evidence": [],
       "fan_sources": []
@@ -1645,9 +1648,9 @@
       "id": "tt9813792",
       "title": "FROM",
       "year": 2022,
-      "rating": 8.5,
-      "votes": 4594,
-      "score": 0.8538,
+      "rating": 8.478,
+      "votes": 4605,
+      "score": 0.8527,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1665,8 +1668,8 @@
       "id": "tt14169960",
       "title": "All of Us Are Dead",
       "year": 2022,
-      "rating": 8.286,
-      "votes": 4558,
+      "rating": 8.285,
+      "votes": 4561,
       "score": 0.8431,
       "fit_evidence": [],
       "fan_sources": []
@@ -1676,7 +1679,7 @@
       "title": "Twin Peaks",
       "year": 1990,
       "rating": 8.3,
-      "votes": 2825,
+      "votes": 2827,
       "score": 0.8406,
       "fit_evidence": [],
       "fan_sources": []
@@ -1685,8 +1688,8 @@
       "id": "tt8103070",
       "title": "Legacies",
       "year": 2018,
-      "rating": 8.406,
-      "votes": 3080,
+      "rating": 8.405,
+      "votes": 3081,
       "score": 0.8414,
       "fit_evidence": [],
       "fan_sources": []
@@ -1696,8 +1699,8 @@
       "title": "Hannibal",
       "year": 2013,
       "rating": 8.258,
-      "votes": 3200,
-      "score": 0.8371,
+      "votes": 3204,
+      "score": 0.8372,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1706,7 +1709,7 @@
       "title": "The Haunting of Hill House",
       "year": 2018,
       "rating": 8.094,
-      "votes": 2988,
+      "votes": 2990,
       "score": 0.8256,
       "fit_evidence": [],
       "fan_sources": []
@@ -1715,8 +1718,8 @@
       "id": "tt0118276",
       "title": "Buffy the Vampire Slayer",
       "year": 1997,
-      "rating": 8.096,
-      "votes": 2143,
+      "rating": 8.095,
+      "votes": 2146,
       "score": 0.824,
       "fit_evidence": [],
       "fan_sources": []
@@ -1726,7 +1729,7 @@
       "title": "IT: Welcome to Derry",
       "year": 2025,
       "rating": 8.264,
-      "votes": 1861,
+      "votes": 1862,
       "score": 0.8192,
       "fit_evidence": [],
       "fan_sources": []
@@ -1745,9 +1748,9 @@
       "id": "tt2188671",
       "title": "Bates Motel",
       "year": 2013,
-      "rating": 8.037,
-      "votes": 1880,
-      "score": 0.8135,
+      "rating": 8.0,
+      "votes": 1881,
+      "score": 0.8117,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1755,9 +1758,9 @@
       "id": "tt6611916",
       "title": "Kingdom",
       "year": 2019,
-      "rating": 8.2,
-      "votes": 1317,
-      "score": 0.8092,
+      "rating": 8.188,
+      "votes": 1319,
+      "score": 0.8087,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1785,8 +1788,8 @@
       "id": "tt4189022",
       "title": "Ash vs Evil Dead",
       "year": 2015,
-      "rating": 7.763,
-      "votes": 1858,
+      "rating": 7.764,
+      "votes": 1860,
       "score": 0.7994,
       "fit_evidence": [],
       "fan_sources": []
@@ -1795,8 +1798,8 @@
       "id": "tt0844441",
       "title": "True Blood",
       "year": 2008,
-      "rating": 7.609,
-      "votes": 2219,
+      "rating": 7.61,
+      "votes": 2220,
       "score": 0.7992,
       "fit_evidence": [],
       "fan_sources": []
@@ -1806,7 +1809,7 @@
       "title": "Penny Dreadful",
       "year": 2014,
       "rating": 7.799,
-      "votes": 1619,
+      "votes": 1620,
       "score": 0.798,
       "fit_evidence": [],
       "fan_sources": []
@@ -1815,9 +1818,9 @@
       "id": "tt13062500",
       "title": "The Walking Dead: Daryl Dixon",
       "year": 2023,
-      "rating": 8.0,
-      "votes": 960,
-      "score": 0.7894,
+      "rating": 7.992,
+      "votes": 961,
+      "score": 0.789,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1825,9 +1828,9 @@
       "id": "tt2654620",
       "title": "The Strain",
       "year": 2014,
-      "rating": 7.451,
-      "votes": 2117,
-      "score": 0.7881,
+      "rating": 7.449,
+      "votes": 2119,
+      "score": 0.788,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1835,9 +1838,9 @@
       "id": "tt11540908",
       "title": "Carrie",
       "year": 2026,
-      "rating": 8.211,
-      "votes": 696,
-      "score": 0.7875,
+      "rating": 8.21,
+      "votes": 701,
+      "score": 0.7877,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1855,8 +1858,8 @@
       "id": "tt4145054",
       "title": "Shadowhunters",
       "year": 2016,
-      "rating": 7.643,
-      "votes": 1276,
+      "rating": 7.641,
+      "votes": 1279,
       "score": 0.7837,
       "fit_evidence": [],
       "fan_sources": []
@@ -1865,9 +1868,9 @@
       "id": "tt10970552",
       "title": "The Haunting of Bly Manor",
       "year": 2020,
-      "rating": 7.524,
-      "votes": 1549,
-      "score": 0.7815,
+      "rating": 7.523,
+      "votes": 1553,
+      "score": 0.7816,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1875,9 +1878,9 @@
       "id": "tt18546730",
       "title": "The Walking Dead: Dead City",
       "year": 2023,
-      "rating": 7.9,
-      "votes": 840,
-      "score": 0.7809,
+      "rating": 7.873,
+      "votes": 841,
+      "score": 0.7797,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1885,9 +1888,9 @@
       "id": "tt10574558",
       "title": "Midnight Mass",
       "year": 2021,
-      "rating": 7.566,
-      "votes": 1407,
-      "score": 0.7807,
+      "rating": 7.563,
+      "votes": 1411,
+      "score": 0.7806,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1895,9 +1898,9 @@
       "id": "tt23148340",
       "title": "Crystal Lake",
       "year": 2026,
-      "rating": 8.436,
-      "votes": 442,
-      "score": 0.7805,
+      "rating": 8.437,
+      "votes": 443,
+      "score": 0.7806,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1916,7 +1919,7 @@
       "title": "It",
       "year": 1990,
       "rating": 6.927,
-      "votes": 3448,
+      "votes": 3447,
       "score": 0.7786,
       "fit_evidence": [],
       "fan_sources": []
@@ -1925,9 +1928,9 @@
       "id": "tt33332385",
       "title": "Widow's Bay",
       "year": 2026,
-      "rating": 8.002,
-      "votes": 692,
-      "score": 0.7782,
+      "rating": 7.999,
+      "votes": 694,
+      "score": 0.7781,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1935,9 +1938,9 @@
       "id": "tt15567174",
       "title": "The Fall of the House of Usher",
       "year": 2023,
-      "rating": 7.552,
-      "votes": 965,
-      "score": 0.7692,
+      "rating": 7.554,
+      "votes": 967,
+      "score": 0.7694,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1946,7 +1949,7 @@
       "title": "Swamp Thing",
       "year": 2019,
       "rating": 7.402,
-      "votes": 1102,
+      "votes": 1103,
       "score": 0.7676,
       "fit_evidence": [],
       "fan_sources": []
@@ -1955,8 +1958,8 @@
       "id": "tt8415836",
       "title": "Guillermo del Toro's Cabinet of Curiosities",
       "year": 2022,
-      "rating": 7.41,
-      "votes": 1126,
+      "rating": 7.409,
+      "votes": 1127,
       "score": 0.7673,
       "fit_evidence": [],
       "fan_sources": []
@@ -1965,9 +1968,9 @@
       "id": "tt10148174",
       "title": "The Walking Dead: World Beyond",
       "year": 2020,
-      "rating": 7.3,
-      "votes": 1245,
-      "score": 0.7656,
+      "rating": 7.29,
+      "votes": 1246,
+      "score": 0.7652,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1975,9 +1978,9 @@
       "id": "tt5580540",
       "title": "Santa Clarita Diet",
       "year": 2017,
-      "rating": 7.429,
-      "votes": 909,
-      "score": 0.7644,
+      "rating": 7.428,
+      "votes": 913,
+      "score": 0.7645,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1985,9 +1988,9 @@
       "id": "tt10875696",
       "title": "Marianne",
       "year": 2019,
-      "rating": 7.6,
-      "votes": 622,
-      "score": 0.7602,
+      "rating": 7.59,
+      "votes": 623,
+      "score": 0.7598,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -1995,9 +1998,9 @@
       "id": "tt5368542",
       "title": "The Exorcist",
       "year": 2016,
-      "rating": 7.303,
-      "votes": 782,
-      "score": 0.7551,
+      "rating": 7.304,
+      "votes": 784,
+      "score": 0.7552,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -2015,9 +2018,9 @@
       "id": "tt6548228",
       "title": "Castle Rock",
       "year": 2018,
-      "rating": 7.221,
-      "votes": 743,
-      "score": 0.7492,
+      "rating": 7.225,
+      "votes": 745,
+      "score": 0.7495,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -2036,8 +2039,8 @@
       "title": "Archive 81",
       "year": 2022,
       "rating": 7.198,
-      "votes": 794,
-      "score": 0.7484,
+      "votes": 796,
+      "score": 0.7485,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -2055,9 +2058,9 @@
       "id": "tt6905686",
       "title": "Lovecraft Country",
       "year": 2020,
-      "rating": 7.121,
-      "votes": 829,
-      "score": 0.747,
+      "rating": 7.114,
+      "votes": 830,
+      "score": 0.7467,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -2065,9 +2068,9 @@
       "id": "tt32199328",
       "title": "Newtopia",
       "year": 2025,
-      "rating": 8.0,
+      "rating": 7.983,
       "votes": 230,
-      "score": 0.7369,
+      "score": 0.7364,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -2086,7 +2089,7 @@
       "title": "Chilling Adventures of Sabrina",
       "year": 2018,
       "rating": 8.149,
-      "votes": 3872,
+      "votes": 3874,
       "score": 0.7343,
       "fit_evidence": [],
       "fan_sources": []
@@ -3748,8 +3751,8 @@
       "title": "What We Do in the Shadows",
       "year": 2014,
       "rating": 7.546,
-      "votes": 4245,
-      "score": 0.707,
+      "votes": 4254,
+      "score": 0.7071,
       "fit_evidence": [],
       "fan_sources": [
         "general:https://www.reddit.com/r/horror/comments/ufqeyz"
@@ -3961,9 +3964,9 @@
       "id": "tt2870612",
       "title": "As Above, So Below",
       "year": 2014,
-      "rating": 6.759,
-      "votes": 4108,
-      "score": 0.6446,
+      "rating": 6.8,
+      "votes": 4112,
+      "score": 0.6478,
       "fit_evidence": [],
       "fan_sources": [
         "general:https://www.reddit.com/r/horror/comments/ufqeyz"
@@ -3993,9 +3996,9 @@
       "id": "tt2321549",
       "title": "The Babadook",
       "year": 2014,
-      "rating": 6.537,
-      "votes": 6712,
-      "score": 0.6405,
+      "rating": 6.538,
+      "votes": 6722,
+      "score": 0.6406,
       "fit_evidence": [],
       "fan_sources": [
         "fan-poll:https://www.reddit.com/r/horror/comments/9kbwrt/dreadits_top_100_horror_films_of_all_time/#rank-23"
@@ -4065,9 +4068,9 @@
       "id": "tt35538033",
       "title": "Resident Evil",
       "year": 2026,
-      "rating": 7.49,
-      "votes": 3217,
-      "score": 0.6269,
+      "rating": 7.489,
+      "votes": 3235,
+      "score": 0.627,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -4195,9 +4198,9 @@
       "id": "tt34890576",
       "title": "Clayface",
       "year": 2026,
-      "rating": 7.713,
-      "votes": 1404,
-      "score": 0.6173,
+      "rating": 7.711,
+      "votes": 1423,
+      "score": 0.6177,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -5588,18 +5591,6 @@
       "fan_sources": []
     },
     {
-      "id": "tt0134084",
-      "title": "Scream 3",
-      "year": 2000,
-      "rating": 6.0,
-      "votes": 4323,
-      "score": 0.7382,
-      "fit_evidence": [
-        "editorial genre match"
-      ],
-      "fan_sources": []
-    },
-    {
       "id": "tt0373883",
       "title": "Halloween",
       "year": 2007,
@@ -5612,12 +5603,12 @@
       "fan_sources": []
     },
     {
-      "id": "tt0095271",
-      "title": "Halloween 4: The Return of Michael Myers",
-      "year": 1988,
-      "rating": 6.172,
-      "votes": 2166,
-      "score": 0.7323,
+      "id": "tt0134084",
+      "title": "Scream 3",
+      "year": 2000,
+      "rating": 6.0,
+      "votes": 4323,
+      "score": 0.7382,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -5633,6 +5624,18 @@
       "fit_evidence": [
         "slasher",
         "masked killer"
+      ],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0095271",
+      "title": "Halloween 4: The Return of Michael Myers",
+      "year": 1988,
+      "rating": 6.172,
+      "votes": 2166,
+      "score": 0.7323,
+      "fit_evidence": [
+        "editorial genre match"
       ],
       "fan_sources": []
     },
@@ -5687,20 +5690,6 @@
       "fan_sources": []
     },
     {
-      "id": "tt0082118",
-      "title": "The Burning",
-      "year": 1981,
-      "rating": 6.2,
-      "votes": 486,
-      "score": 0.7151,
-      "fit_evidence": [
-        "editorial genre match"
-      ],
-      "fan_sources": [
-        "b-editorial:https://www.slashfilm.com/2170054/best-b-horror-movies-ranked/"
-      ]
-    },
-    {
       "id": "tt27047903",
       "title": "Scream 7",
       "year": 2026,
@@ -5723,6 +5712,20 @@
         "editorial genre match"
       ],
       "fan_sources": []
+    },
+    {
+      "id": "tt0082118",
+      "title": "The Burning",
+      "year": 1981,
+      "rating": 6.2,
+      "votes": 486,
+      "score": 0.7151,
+      "fit_evidence": [
+        "editorial genre match"
+      ],
+      "fan_sources": [
+        "b-editorial:https://www.slashfilm.com/2170054/best-b-horror-movies-ranked/"
+      ]
     },
     {
       "id": "tt1179056",
@@ -5774,19 +5777,6 @@
       "fan_sources": []
     },
     {
-      "id": "tt2900624",
-      "title": "All Hallows' Eve",
-      "year": 2013,
-      "rating": 5.7,
-      "votes": 690,
-      "score": 0.6828,
-      "fit_evidence": [
-        "slasher",
-        "killer clown"
-      ],
-      "fan_sources": []
-    },
-    {
       "id": "tt0093629",
       "title": "A Nightmare on Elm Street 3: Dream Warriors",
       "year": 1987,
@@ -5801,12 +5791,37 @@
       ]
     },
     {
+      "id": "tt2900624",
+      "title": "All Hallows' Eve",
+      "year": 2013,
+      "rating": 5.679,
+      "votes": 691,
+      "score": 0.6819,
+      "fit_evidence": [
+        "slasher",
+        "killer clown"
+      ],
+      "fan_sources": []
+    },
+    {
       "id": "tt18925334",
       "title": "Pearl",
       "year": 2022,
       "rating": 7.22,
       "votes": 2927,
       "score": 0.6792,
+      "fit_evidence": [
+        "slasher"
+      ],
+      "fan_sources": []
+    },
+    {
+      "id": "tt9701940",
+      "title": "Fear Street: 1978",
+      "year": 2021,
+      "rating": 7.2,
+      "votes": 2421,
+      "score": 0.6744,
       "fit_evidence": [
         "slasher"
       ],
@@ -5821,18 +5836,6 @@
       "score": 0.6742,
       "fit_evidence": [
         "editorial genre match"
-      ],
-      "fan_sources": []
-    },
-    {
-      "id": "tt9701940",
-      "title": "Fear Street: 1978",
-      "year": 2021,
-      "rating": 7.2,
-      "votes": 2421,
-      "score": 0.6744,
-      "fit_evidence": [
-        "slasher"
       ],
       "fan_sources": []
     },
@@ -5861,18 +5864,6 @@
       "fan_sources": []
     },
     {
-      "id": "tt0075342",
-      "title": "The Town That Dreaded Sundown",
-      "year": 1976,
-      "rating": 5.761,
-      "votes": 243,
-      "score": 0.6692,
-      "fit_evidence": [
-        "editorial genre match"
-      ],
-      "fan_sources": []
-    },
-    {
       "id": "tt5022702",
       "title": "Hush",
       "year": 2016,
@@ -5881,6 +5872,18 @@
       "score": 0.6693,
       "fit_evidence": [
         "slasher"
+      ],
+      "fan_sources": []
+    },
+    {
+      "id": "tt0075342",
+      "title": "The Town That Dreaded Sundown",
+      "year": 1976,
+      "rating": 5.761,
+      "votes": 243,
+      "score": 0.6692,
+      "fit_evidence": [
+        "editorial genre match"
       ],
       "fan_sources": []
     },
@@ -6298,8 +6301,8 @@
       "id": "tt31170389",
       "title": "Evil Dead Burn",
       "year": 2026,
-      "rating": 7.492,
-      "votes": 2085,
+      "rating": 7.491,
+      "votes": 2092,
       "score": 0.7849,
       "fit_evidence": [
         "supernatural horror",
@@ -6309,12 +6312,25 @@
       "fan_sources": []
     },
     {
+      "id": "tt9701940",
+      "title": "Fear Street: 1978",
+      "year": 2021,
+      "rating": 7.2,
+      "votes": 2421,
+      "score": 0.7764,
+      "fit_evidence": [
+        "witchcraft",
+        "curse"
+      ],
+      "fan_sources": []
+    },
+    {
       "id": "tt32393988",
       "title": "Insidious: Out of the Further",
       "year": 2026,
-      "rating": 7.574,
-      "votes": 1222,
-      "score": 0.7754,
+      "rating": 7.571,
+      "votes": 1232,
+      "score": 0.7755,
       "fit_evidence": [
         "supernatural horror",
         "demon",
@@ -6348,19 +6364,6 @@
         "ghost",
         "haunted house",
         "paranormal"
-      ],
-      "fan_sources": []
-    },
-    {
-      "id": "tt9701940",
-      "title": "Fear Street: 1978",
-      "year": 2021,
-      "rating": 7.2,
-      "votes": 2421,
-      "score": 0.7764,
-      "fit_evidence": [
-        "witchcraft",
-        "curse"
       ],
       "fan_sources": []
     },
@@ -6697,12 +6700,12 @@
       ]
     },
     {
-      "id": "tt0164181",
-      "title": "Stir of Echoes",
-      "year": 1999,
-      "rating": 6.707,
-      "votes": 1466,
-      "score": 0.7491,
+      "id": "tt2023587",
+      "title": "Mama",
+      "year": 2013,
+      "rating": 6.291,
+      "votes": 4590,
+      "score": 0.7492,
       "fit_evidence": [
         "ghost",
         "haunted house",
@@ -6717,8 +6720,8 @@
       "title": "What We Do in the Shadows",
       "year": 2014,
       "rating": 7.546,
-      "votes": 4245,
-      "score": 0.8325,
+      "votes": 4254,
+      "score": 0.8326,
       "fit_evidence": [
         "found footage",
         "mockumentary"
@@ -6821,9 +6824,9 @@
       "id": "tt2428170",
       "title": "Creep",
       "year": 2014,
-      "rating": 6.415,
-      "votes": 1822,
-      "score": 0.7354,
+      "rating": 6.413,
+      "votes": 1826,
+      "score": 0.7353,
       "fit_evidence": [
         "editorial genre match"
       ],
@@ -7021,9 +7024,9 @@
       "id": "tt2870612",
       "title": "As Above, So Below",
       "year": 2014,
-      "rating": 6.759,
-      "votes": 4108,
-      "score": 0.6914,
+      "rating": 6.8,
+      "votes": 4112,
+      "score": 0.6934,
       "fit_evidence": [
         "found footage"
       ],
@@ -7295,9 +7298,9 @@
       "id": "tt2309961",
       "title": "Afflicted",
       "year": 2014,
-      "rating": 6.421,
-      "votes": 681,
-      "score": 0.6115,
+      "rating": 6.422,
+      "votes": 683,
+      "score": 0.6116,
       "fit_evidence": [
         "found footage"
       ],
@@ -7331,8 +7334,8 @@
       "id": "tt2229511",
       "title": "Wer",
       "year": 2013,
-      "rating": 6.388,
-      "votes": 482,
+      "rating": 6.387,
+      "votes": 483,
       "score": 0.6023,
       "fit_evidence": [
         "found footage"
@@ -7392,8 +7395,8 @@
       "title": "What We Do in the Shadows",
       "year": 2014,
       "rating": 7.546,
-      "votes": 4245,
-      "score": 0.8325,
+      "votes": 4254,
+      "score": 0.8326,
       "fit_evidence": [
         "werewolf",
         "vampire"
@@ -7758,9 +7761,9 @@
       "id": "tt34384661",
       "title": "Godzilla Minus Zero",
       "year": 2026,
-      "rating": 7.626,
-      "votes": 397,
-      "score": 0.7438,
+      "rating": 7.629,
+      "votes": 398,
+      "score": 0.744,
       "fit_evidence": [
         "monster",
         "giant monster"
@@ -7785,9 +7788,9 @@
       "id": "tt32268156",
       "title": "The Last House",
       "year": 2026,
-      "rating": 6.7,
-      "votes": 1678,
-      "score": 0.7423,
+      "rating": 6.704,
+      "votes": 1681,
+      "score": 0.7425,
       "fit_evidence": [
         "monster",
         "creature"
@@ -8172,8 +8175,8 @@
       "id": "tt31170389",
       "title": "Evil Dead Burn",
       "year": 2026,
-      "rating": 7.492,
-      "votes": 2085,
+      "rating": 7.491,
+      "votes": 2092,
       "score": 0.7849,
       "fit_evidence": [
         "editorial gore/torture core"
@@ -8594,9 +8597,9 @@
       "id": "tt2537176",
       "title": "I Spit on Your Grave 2",
       "year": 2013,
-      "rating": 6.309,
-      "votes": 1509,
-      "score": 0.7267,
+      "rating": 6.306,
+      "votes": 1511,
+      "score": 0.7266,
       "fit_evidence": [
         "editorial gore/torture core"
       ],
@@ -8811,9 +8814,9 @@
       "id": "tt34890576",
       "title": "Clayface",
       "year": 2026,
-      "rating": 7.713,
-      "votes": 1404,
-      "score": 0.7655,
+      "rating": 7.711,
+      "votes": 1423,
+      "score": 0.7657,
       "fit_evidence": [],
       "fan_sources": []
     },
@@ -9269,9 +9272,9 @@
       "id": "tt35538033",
       "title": "Resident Evil",
       "year": 2026,
-      "rating": 7.49,
-      "votes": 3217,
-      "score": 0.7948,
+      "rating": 7.489,
+      "votes": 3235,
+      "score": 0.7949,
       "fit_evidence": [
         "zombie",
         "zombie apocalypse"
@@ -10812,9 +10815,9 @@
       "id": "tt9213874",
       "title": "Breeder",
       "year": 2026,
-      "rating": 6.961,
-      "votes": 194,
-      "score": 0.6948,
+      "rating": 6.949,
+      "votes": 197,
+      "score": 0.6949,
       "fit_evidence": [
         "psychological horror",
         "psychological thriller"
@@ -11052,8 +11055,8 @@
       "title": "What We Do in the Shadows",
       "year": 2014,
       "rating": 7.546,
-      "votes": 4245,
-      "score": 0.8125,
+      "votes": 4254,
+      "score": 0.8126,
       "fit_evidence": [],
       "fan_sources": [
         "general:https://www.reddit.com/r/horror/comments/ufqeyz"

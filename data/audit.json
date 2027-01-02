@@ -1,5 +1,5 @@
 {
-  "refresh_date": "2027-01-01",
+  "refresh_date": "2027-01-02",
   "weekly_key": "(2026, 53)",
   "weekly_reused": [
     "horror-series",
@@ -8,8 +8,6 @@
     "1995-2009",
     "2010-present",
     "b-horror",
-    "slasher",
-    "supernatural",
     "found-footage",
     "monsters",
     "gore",
@@ -22,7 +20,7 @@
     "must-watch"
   ],
   "scheduled_refresh": true,
-  "master": 4982,
+  "master": 4984,
   "global_exclusions": {
     "tt28535715": "Whalefall: survival thriller, not the intended horror viewing mood.",
     "tt0088263": "Michael Jackson's Thriller: music video, not a feature film."
@@ -47,9 +45,9 @@
     "cult": 5
   },
   "excluded_from_master": 0,
-  "unique_visible": 2560,
+  "unique_visible": 2558,
   "counts": {
-    "new-trending": 77,
+    "new-trending": 74,
     "daily-shuffle": 250,
     "must-watch": 166,
     "horror-series": 137,
@@ -59,7 +57,7 @@
     "2010-present": 650,
     "b-horror": 300,
     "franchises": 198,
-    "slasher": 172,
+    "slasher": 171,
     "supernatural": 400,
     "found-footage": 106,
     "monsters": 350,
@@ -74,7 +72,7 @@
   "b_fan_or_editorial": 44,
   "b_ranked_top50_fan_or_editorial": 40,
   "b_discovery_top50_fan_or_editorial": 4,
-  "b_shuffle_from_below_ranked_top22pct": 6,
+  "b_shuffle_from_below_ranked_top22pct": 5,
   "b_horror_weekly_rotation": true,
   "b_daily_shuffle_count": 13,
   "daily_shuffle_movie_only": true,
@@ -154,15 +152,15 @@
   "home_release_held": [
     "Werwulf",
     "Haunted Carnival",
+    "Pendulum",
     "Love Bite",
     "Inherit",
     "Mayan - Chapter 1",
     "Godzilla Minus Zero",
     "Dead Howling",
     "Species",
-    "Ferine",
     "The Nameless Ballad",
-    "No Rest for the Wicked",
+    "Ferine",
     "Kraken",
     "Pacific"
   ],
